@@ -1,0 +1,24 @@
+name: 报告数据问题 Report bad data
+description: 描述写错、仓库改名、许可证标错、工具已死……
+title: "[数据] "
+labels: ["data-correction"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: 哪条数据
+      placeholder: 工具名 或 tools-data.json 里的 id
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题是什么
+      placeholder: 例如：repo 已迁移到 newowner/newrepo；desc 里说的功能 2.0 已移除
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: 证据链接（可选）
+      placeholder: 仓库链接 / release 页面 / issue

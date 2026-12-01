@@ -1,0 +1,8495 @@
+[
+  {
+    "id": 1,
+    "name": "VS Code",
+    "cat": "dev",
+    "desc": "微软开源的代码编辑器，插件市场庞大，主流语言都能覆盖。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "microsoft/vscode",
+    "repo_url": "https://github.com/microsoft/vscode",
+    "official": "",
+    "tags": [
+      "编辑器",
+      "IDE",
+      "VSCode"
+    ],
+    "page": "https://kaibang.net/tools/vs-code.html"
+  },
+  {
+    "id": 2,
+    "name": "Neovim",
+    "cat": "dev",
+    "desc": "Vim 的深度重构分支，配置改用 Lua，插件系统更现代。",
+    "lang": "C",
+    "lic": "Apache-2.0",
+    "repo": "neovim/neovim",
+    "repo_url": "https://github.com/neovim/neovim",
+    "official": "",
+    "tags": [
+      "编辑器",
+      "TUI",
+      "终端"
+    ],
+    "page": "https://kaibang.net/tools/neovim.html"
+  },
+  {
+    "id": 3,
+    "name": "Zed",
+    "cat": "dev",
+    "desc": "Rust 编写的高性能编辑器，多人多光标协作是原生能力。",
+    "lang": "Rust",
+    "lic": "GPL-3.0",
+    "repo": "zed-industries/zed",
+    "repo_url": "https://github.com/zed-industries/zed",
+    "official": "",
+    "tags": [
+      "编辑器",
+      "Rust",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/zed.html"
+  },
+  {
+    "id": 4,
+    "name": "fzf",
+    "cat": "dev",
+    "desc": "命令行模糊查找器，列表、文件、历史记录都能秒筛。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "junegunn/fzf",
+    "repo_url": "https://github.com/junegunn/fzf",
+    "official": "",
+    "tags": [
+      "CLI",
+      "终端",
+      "模糊查找"
+    ],
+    "page": "https://kaibang.net/tools/fzf.html"
+  },
+  {
+    "id": 5,
+    "name": "ripgrep",
+    "cat": "dev",
+    "desc": "递归搜索文件，比 grep 快得多，默认尊重 .gitignore。",
+    "lang": "Rust",
+    "lic": "MIT / Apache-2.0",
+    "repo": "BurntSushi/ripgrep",
+    "repo_url": "https://github.com/BurntSushi/ripgrep",
+    "official": "",
+    "tags": [
+      "CLI",
+      "搜索",
+      "终端"
+    ],
+    "page": "https://kaibang.net/tools/ripgrep.html"
+  },
+  {
+    "id": 6,
+    "name": "Nushell",
+    "cat": "dev",
+    "desc": "以结构化数据为核心的现代 shell，管道里直接操作表格对象。",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "nushell/nushell",
+    "repo_url": "https://github.com/nushell/nushell",
+    "official": "",
+    "tags": [
+      "Shell",
+      "终端",
+      "数据"
+    ],
+    "page": "https://kaibang.net/tools/nushell.html"
+  },
+  {
+    "id": 7,
+    "name": "Lazygit",
+    "cat": "dev",
+    "desc": "终端里的 Git TUI，提交、变基这些操作按键就完成。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "jesseduffield/lazygit",
+    "repo_url": "https://github.com/jesseduffield/lazygit",
+    "official": "",
+    "tags": [
+      "CLI",
+      "Git",
+      "终端"
+    ],
+    "page": "https://kaibang.net/tools/lazygit.html"
+  },
+  {
+    "id": 8,
+    "name": "Ruff",
+    "cat": "dev",
+    "desc": "Python 代码检查与格式化，Rust 实现，跑一遍毫秒级。",
+    "lang": "Rust",
+    "lic": "MIT / Apache-2.0",
+    "repo": "astral-sh/ruff",
+    "repo_url": "https://github.com/astral-sh/ruff",
+    "official": "",
+    "tags": [
+      "Lint",
+      "Python",
+      "格式化"
+    ],
+    "page": "https://kaibang.net/tools/ruff.html"
+  },
+  {
+    "id": 9,
+    "name": "Bun",
+    "cat": "dev",
+    "desc": "JavaScript 运行时、打包器、包管理器三合一，速度很快。",
+    "lang": "Zig",
+    "lic": "MIT",
+    "repo": "oven-sh/bun",
+    "repo_url": "https://github.com/oven-sh/bun",
+    "official": "",
+    "tags": [
+      "Runtime",
+      "JS",
+      "打包器"
+    ],
+    "page": "https://kaibang.net/tools/bun.html"
+  },
+  {
+    "id": 10,
+    "name": "OBS Studio",
+    "cat": "media",
+    "desc": "开源免费的录屏与直播推流软件，跨平台。",
+    "lang": "C++",
+    "lic": "GPL-2.0",
+    "repo": "obsproject/obs-studio",
+    "repo_url": "https://github.com/obsproject/obs-studio",
+    "official": "",
+    "tags": [
+      "直播",
+      "录屏",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/obs-studio.html"
+  },
+  {
+    "id": 11,
+    "name": "Ollama",
+    "cat": "ai",
+    "desc": "本机一条命令跑开源大模型（Llama、Mistral 等），可离线。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "ollama/ollama",
+    "repo_url": "https://github.com/ollama/ollama",
+    "official": "",
+    "tags": [
+      "LLM",
+      "本地",
+      "推理"
+    ],
+    "page": "https://kaibang.net/tools/ollama.html"
+  },
+  {
+    "id": 12,
+    "name": "vLLM",
+    "cat": "ai",
+    "desc": "高吞吐 LLM 推理服务平台，PagedAttention 明显提速。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "vllm-project/vllm",
+    "repo_url": "https://github.com/vllm-project/vllm",
+    "official": "",
+    "tags": [
+      "推理",
+      "服务",
+      "LLM"
+    ],
+    "page": "https://kaibang.net/tools/vllm.html"
+  },
+  {
+    "id": 13,
+    "name": "LangChain",
+    "cat": "ai",
+    "desc": "搭建大模型应用的框架与工具集，把模型、数据、工具串起来。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "langchain-ai/langchain",
+    "repo_url": "https://github.com/langchain-ai/langchain",
+    "official": "",
+    "tags": [
+      "框架",
+      "LLM",
+      "Agent"
+    ],
+    "page": "https://kaibang.net/tools/langchain.html"
+  },
+  {
+    "id": 14,
+    "name": "Whisper",
+    "cat": "ai",
+    "desc": "OpenAI 开源的语音识别模型，多语言转写抗噪稳。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "openai/whisper",
+    "repo_url": "https://github.com/openai/whisper",
+    "official": "",
+    "tags": [
+      "语音",
+      "ASR",
+      "转写"
+    ],
+    "page": "https://kaibang.net/tools/whisper.html"
+  },
+  {
+    "id": 15,
+    "name": "HandBrake",
+    "cat": "media",
+    "desc": "开源视频转码器，常见视频格式都能转成通用格式。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "HandBrake/HandBrake",
+    "repo_url": "https://github.com/HandBrake/HandBrake",
+    "official": "",
+    "tags": [
+      "转码",
+      "视频",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/handbrake.html"
+  },
+  {
+    "id": 16,
+    "name": "Transformers",
+    "cat": "ai",
+    "desc": "Hugging Face 模型库，一行代码加载数千个预训练模型。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "huggingface/transformers",
+    "repo_url": "https://github.com/huggingface/transformers",
+    "official": "",
+    "tags": [
+      "模型库",
+      "NLP",
+      "预训练"
+    ],
+    "page": "https://kaibang.net/tools/transformers.html"
+  },
+  {
+    "id": 17,
+    "name": "ComfyUI",
+    "cat": "ai",
+    "desc": "节点工作流的扩散模型界面，生成流程可视化、好扩展。",
+    "lang": "Python",
+    "lic": "GPL-3.0",
+    "repo": "comfyanonymous/ComfyUI",
+    "repo_url": "https://github.com/comfyanonymous/ComfyUI",
+    "official": "",
+    "tags": [
+      "图像生成",
+      "工作流",
+      "节点"
+    ],
+    "page": "https://kaibang.net/tools/comfyui.html"
+  },
+  {
+    "id": 18,
+    "name": "LocalAI",
+    "cat": "ai",
+    "desc": "本地跑 AI 模型的运行时，接口兼容 OpenAI API。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "mudler/LocalAI",
+    "repo_url": "https://github.com/mudler/LocalAI",
+    "official": "",
+    "tags": [
+      "LLM",
+      "本地",
+      "兼容"
+    ],
+    "page": "https://kaibang.net/tools/localai.html"
+  },
+  {
+    "id": 19,
+    "name": "Penpot",
+    "cat": "design",
+    "desc": "开源在线协作设计工具，Figma 的开源替代，支持实时协作。",
+    "lang": "Clojure",
+    "lic": "MPL-2.0",
+    "repo": "penpot/penpot",
+    "repo_url": "https://github.com/penpot/penpot",
+    "official": "",
+    "tags": [
+      "UI设计",
+      "协作",
+      "Figma"
+    ],
+    "page": "https://kaibang.net/tools/penpot.html"
+  },
+  {
+    "id": 20,
+    "name": "Excalidraw",
+    "cat": "design",
+    "desc": "手绘风在线白板，画草图、流程图、示意图都顺手。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "excalidraw/excalidraw",
+    "repo_url": "https://github.com/excalidraw/excalidraw",
+    "official": "",
+    "tags": [
+      "白板",
+      "手绘",
+      "流程图"
+    ],
+    "page": "https://kaibang.net/tools/excalidraw.html"
+  },
+  {
+    "id": 21,
+    "name": "Gouache",
+    "cat": "design",
+    "desc": "开源矢量图形编辑器，做 UI 和品牌设计用。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "",
+    "repo_url": "",
+    "official": "https://gouache.com/",
+    "tags": [
+      "矢量",
+      "UI设计"
+    ],
+    "page": "https://kaibang.net/tools/gouache.html"
+  },
+  {
+    "id": 22,
+    "name": "GIMP",
+    "cat": "design",
+    "desc": "开源位图图像编辑器，图层蒙版俱全，Photoshop 的替代。",
+    "lang": "C",
+    "lic": "GPL-3.0",
+    "repo": "GNOME/gimp",
+    "repo_url": "https://github.com/GNOME/gimp",
+    "official": "",
+    "tags": [
+      "图像编辑",
+      "位图"
+    ],
+    "page": "https://kaibang.net/tools/gimp.html"
+  },
+  {
+    "id": 23,
+    "name": "Inkscape",
+    "cat": "design",
+    "desc": "开源 SVG 矢量编辑器，各类矢量图形都能建能改。",
+    "lang": "C++",
+    "lic": "GPL-3.0",
+    "repo": "inkscape/inkscape",
+    "repo_url": "https://github.com/inkscape/inkscape",
+    "official": "",
+    "tags": [
+      "矢量",
+      "SVG"
+    ],
+    "page": "https://kaibang.net/tools/inkscape.html"
+  },
+  {
+    "id": 24,
+    "name": "Blender",
+    "cat": "design",
+    "desc": "开源 3D 套件：建模、动画、渲染、视频剪辑全包。",
+    "lang": "C++",
+    "lic": "GPL-2.0",
+    "repo": "blender/blender",
+    "repo_url": "https://github.com/blender/blender",
+    "official": "",
+    "tags": [
+      "3D",
+      "动画",
+      "渲染"
+    ],
+    "page": "https://kaibang.net/tools/blender.html"
+  },
+  {
+    "id": 25,
+    "name": "Homebrew",
+    "cat": "sys",
+    "desc": "macOS 上的包管理器（Linux 也行），brew 一条命令装软件。",
+    "lang": "Ruby",
+    "lic": "Apache-2.0",
+    "repo": "Homebrew/brew",
+    "repo_url": "https://github.com/Homebrew/brew",
+    "official": "",
+    "tags": [
+      "包管理",
+      "macOS",
+      "brew"
+    ],
+    "page": "https://kaibang.net/tools/homebrew.html"
+  },
+  {
+    "id": 26,
+    "name": "Syncthing",
+    "cat": "host",
+    "desc": "开源跨设备文件同步，点对点传输，不经云端中转。",
+    "lang": "Go",
+    "lic": "MPL-2.0",
+    "repo": "syncthing/syncthing",
+    "repo_url": "https://github.com/syncthing/syncthing",
+    "official": "",
+    "tags": [
+      "同步",
+      "文件",
+      "P2P"
+    ],
+    "page": "https://kaibang.net/tools/syncthing.html"
+  },
+  {
+    "id": 27,
+    "name": "Tailscale",
+    "cat": "net",
+    "desc": "基于 WireGuard 的零配置组网，把设备连成私有网络。",
+    "lang": "Go",
+    "lic": "BSD-3-Clause",
+    "repo": "tailscale/tailscale",
+    "repo_url": "https://github.com/tailscale/tailscale",
+    "official": "",
+    "tags": [
+      "组网",
+      "VPN",
+      "WireGuard"
+    ],
+    "page": "https://kaibang.net/tools/tailscale.html"
+  },
+  {
+    "id": 28,
+    "name": "Caddy",
+    "cat": "host",
+    "desc": "零配置的现代 Web 服务器，HTTPS 证书自动签发续期。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "caddyserver/caddy",
+    "repo_url": "https://github.com/caddyserver/caddy",
+    "official": "",
+    "tags": [
+      "Web服务器",
+      "HTTPS"
+    ],
+    "page": "https://kaibang.net/tools/caddy.html"
+  },
+  {
+    "id": 29,
+    "name": "Ansible",
+    "cat": "sys",
+    "desc": "走 SSH 的无代理运维自动化，配置写成代码。",
+    "lang": "Python",
+    "lic": "GPL-3.0",
+    "repo": "ansible/ansible",
+    "repo_url": "https://github.com/ansible/ansible",
+    "official": "",
+    "tags": [
+      "自动化",
+      "运维",
+      "配置"
+    ],
+    "page": "https://kaibang.net/tools/ansible.html"
+  },
+  {
+    "id": 30,
+    "name": "Htop",
+    "cat": "sys",
+    "desc": "交互式进程监视器，比 top 直观，CPU、内存实时可见。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "htop-dev/htop",
+    "repo_url": "https://github.com/htop-dev/htop",
+    "official": "",
+    "tags": [
+      "进程",
+      "监控",
+      "终端"
+    ],
+    "page": "https://kaibang.net/tools/htop.html"
+  },
+  {
+    "id": 31,
+    "name": "Yazi",
+    "cat": "sys",
+    "desc": "Rust 写的终端文件管理器，预览快，还能装插件。",
+    "lang": "Rust",
+    "lic": "GPL-3.0",
+    "repo": "sxyazi/yazi",
+    "repo_url": "https://github.com/sxyazi/yazi",
+    "official": "",
+    "tags": [
+      "文件管理",
+      "TUI",
+      "终端"
+    ],
+    "page": "https://kaibang.net/tools/yazi.html"
+  },
+  {
+    "id": 32,
+    "name": "Nmap",
+    "cat": "net",
+    "desc": "网络探测与安全扫描：端口扫描、服务识别。",
+    "lang": "C",
+    "lic": "Nmap License",
+    "repo": "nmap/nmap",
+    "repo_url": "https://github.com/nmap/nmap",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "扫描"
+    ],
+    "page": "https://kaibang.net/tools/nmap.html"
+  },
+  {
+    "id": 33,
+    "name": "Tmux",
+    "cat": "dev",
+    "desc": "终端复用器：一个窗口多会话，能分屏，任务不掉线。",
+    "lang": "C",
+    "lic": "ISC",
+    "repo": "tmux/tmux",
+    "repo_url": "https://github.com/tmux/tmux",
+    "official": "",
+    "tags": [
+      "终端",
+      "复用器",
+      "TUI"
+    ],
+    "page": "https://kaibang.net/tools/tmux.html"
+  },
+  {
+    "id": 34,
+    "name": "pnpm",
+    "cat": "dev",
+    "desc": "快且省磁盘的 JS 包管理器，靠硬链接和内容寻址存储。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "pnpm/pnpm",
+    "repo_url": "https://github.com/pnpm/pnpm",
+    "official": "",
+    "tags": [
+      "包管理",
+      "JS",
+      "Monorepo"
+    ],
+    "page": "https://kaibang.net/tools/pnpm.html"
+  },
+  {
+    "id": 35,
+    "name": "Deno",
+    "cat": "dev",
+    "desc": "现代 JS/TS 运行时：零配置，工具链内置，带权限模型。",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "denoland/deno",
+    "repo_url": "https://github.com/denoland/deno",
+    "official": "",
+    "tags": [
+      "Runtime",
+      "JS",
+      "TS"
+    ],
+    "page": "https://kaibang.net/tools/deno.html"
+  },
+  {
+    "id": 36,
+    "name": "esbuild",
+    "cat": "dev",
+    "desc": "Go 写的 JS / TS 打包器与转译器，快一个数量级。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "evanw/esbuild",
+    "repo_url": "https://github.com/evanw/esbuild",
+    "official": "",
+    "tags": [
+      "打包器",
+      "JS",
+      "转译器"
+    ],
+    "page": "https://kaibang.net/tools/esbuild.html"
+  },
+  {
+    "id": 37,
+    "name": "Astro",
+    "cat": "dev",
+    "desc": "面向内容站点的 Web 框架，默认零 JS，UI 框架可混用。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "withastro/astro",
+    "repo_url": "https://github.com/withastro/astro",
+    "official": "",
+    "tags": [
+      "框架",
+      "SSG",
+      "内容"
+    ],
+    "page": "https://kaibang.net/tools/astro.html"
+  },
+  {
+    "id": 38,
+    "name": "Llama.cpp",
+    "cat": "ai",
+    "desc": "纯 C/C++ 的大模型推理，CPU、轻量硬件也能跑。",
+    "lang": "C++",
+    "lic": "MIT",
+    "repo": "ggml-org/llama.cpp",
+    "repo_url": "https://github.com/ggml-org/llama.cpp",
+    "official": "",
+    "tags": [
+      "LLM",
+      "本地",
+      "推理"
+    ],
+    "page": "https://kaibang.net/tools/llama-cpp.html"
+  },
+  {
+    "id": 39,
+    "name": "Qdrant",
+    "cat": "ai",
+    "desc": "高性能向量数据库，语义搜索与 RAG 的底座。",
+    "lang": "Rust",
+    "lic": "Apache-2.0",
+    "repo": "qdrant/qdrant",
+    "repo_url": "https://github.com/qdrant/qdrant",
+    "official": "",
+    "tags": [
+      "向量数据库",
+      "RAG",
+      "搜索"
+    ],
+    "page": "https://kaibang.net/tools/qdrant.html"
+  },
+  {
+    "id": 40,
+    "name": "Diffusers",
+    "cat": "ai",
+    "desc": "Hugging Face 扩散模型库，统一 API 做图像视频生成。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "huggingface/diffusers",
+    "repo_url": "https://github.com/huggingface/diffusers",
+    "official": "",
+    "tags": [
+      "图像生成",
+      "扩散",
+      "视频生成"
+    ],
+    "page": "https://kaibang.net/tools/diffusers.html"
+  },
+  {
+    "id": 41,
+    "name": "Gradio",
+    "cat": "ai",
+    "desc": "几行 Python 给 ML 模型套一个 Web 界面。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "gradio-app/gradio",
+    "repo_url": "https://github.com/gradio-app/gradio",
+    "official": "",
+    "tags": [
+      "ML",
+      "UI",
+      "原型"
+    ],
+    "page": "https://kaibang.net/tools/gradio.html"
+  },
+  {
+    "id": 42,
+    "name": "Krita",
+    "cat": "design",
+    "desc": "开源数字绘画软件，笔刷引擎专业，带动画功能。",
+    "lang": "C++",
+    "lic": "GPL-3.0",
+    "repo": "KDE/krita",
+    "repo_url": "https://github.com/KDE/krita",
+    "official": "",
+    "tags": [
+      "数字绘画",
+      "插画",
+      "动画"
+    ],
+    "page": "https://kaibang.net/tools/krita.html"
+  },
+  {
+    "id": 43,
+    "name": "Kdenlive",
+    "cat": "design",
+    "desc": "开源非线性视频剪辑：多轨、滤镜、关键帧动画。",
+    "lang": "C++",
+    "lic": "GPL-3.0",
+    "repo": "KDE/kdenlive",
+    "repo_url": "https://github.com/KDE/kdenlive",
+    "official": "",
+    "tags": [
+      "视频剪辑",
+      "NLE"
+    ],
+    "page": "https://kaibang.net/tools/kdenlive.html"
+  },
+  {
+    "id": 44,
+    "name": "draw.io",
+    "cat": "design",
+    "desc": "免费在线图表与流程图工具，支持 diagram-as-code，可自托管。",
+    "lang": "TypeScript",
+    "lic": "Apache-2.0",
+    "repo": "jgraph/drawio",
+    "repo_url": "https://github.com/jgraph/drawio",
+    "official": "",
+    "tags": [
+      "图表",
+      "流程图",
+      "UML"
+    ],
+    "page": "https://kaibang.net/tools/draw-io.html"
+  },
+  {
+    "id": 45,
+    "name": "Docker",
+    "cat": "host",
+    "desc": "容器引擎，应用连环境打包成镜像，到哪跑都一样。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "moby/moby",
+    "repo_url": "https://github.com/moby/moby",
+    "official": "",
+    "tags": [
+      "容器",
+      "DevOps",
+      "镜像"
+    ],
+    "page": "https://kaibang.net/tools/docker.html"
+  },
+  {
+    "id": 46,
+    "name": "Kubernetes",
+    "cat": "host",
+    "desc": "容器编排平台：自动部署、扩缩容、故障自愈。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "kubernetes/kubernetes",
+    "repo_url": "https://github.com/kubernetes/kubernetes",
+    "official": "",
+    "tags": [
+      "编排",
+      "云原生",
+      "DevOps"
+    ],
+    "page": "https://kaibang.net/tools/kubernetes.html"
+  },
+  {
+    "id": 47,
+    "name": "Prometheus",
+    "cat": "host",
+    "desc": "监控系统：时序库加 PromQL 查询，配告警。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "prometheus/prometheus",
+    "repo_url": "https://github.com/prometheus/prometheus",
+    "official": "",
+    "tags": [
+      "监控",
+      "告警",
+      "指标"
+    ],
+    "page": "https://kaibang.net/tools/prometheus.html"
+  },
+  {
+    "id": 48,
+    "name": "Grafana",
+    "cat": "host",
+    "desc": "开源可视化仪表盘，数据源接一大片。",
+    "lang": "TypeScript",
+    "lic": "AGPL-3.0",
+    "repo": "grafana/grafana",
+    "repo_url": "https://github.com/grafana/grafana",
+    "official": "",
+    "tags": [
+      "可视化",
+      "仪表盘",
+      "监控"
+    ],
+    "page": "https://kaibang.net/tools/grafana.html"
+  },
+  {
+    "id": 49,
+    "name": "Restic",
+    "cat": "host",
+    "desc": "加密去重增量备份，云端本地后端都收。",
+    "lang": "Go",
+    "lic": "BSD-2-Clause",
+    "repo": "restic/restic",
+    "repo_url": "https://github.com/restic/restic",
+    "official": "",
+    "tags": [
+      "备份",
+      "加密",
+      "云存储"
+    ],
+    "page": "https://kaibang.net/tools/restic.html"
+  },
+  {
+    "id": 50,
+    "name": "Uptime Kuma",
+    "cat": "host",
+    "desc": "自托管站点监控，状态页加多渠道告警。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "louislam/uptime-kuma",
+    "repo_url": "https://github.com/louislam/uptime-kuma",
+    "official": "",
+    "tags": [
+      "监控",
+      "在线状态",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/uptime-kuma.html"
+  },
+  {
+    "id": 51,
+    "name": "Joplin",
+    "cat": "prod",
+    "desc": "开源笔记与待办应用，端到端加密同步，全平台。",
+    "lang": "TypeScript",
+    "lic": "GPL-3.0",
+    "repo": "laurent22/joplin",
+    "repo_url": "https://github.com/laurent22/joplin",
+    "official": "",
+    "tags": [
+      "笔记",
+      "加密",
+      "跨平台"
+    ],
+    "page": "https://kaibang.net/tools/joplin.html"
+  },
+  {
+    "id": 52,
+    "name": "Bitwarden",
+    "cat": "net",
+    "desc": "开源密码管理器，服务器可自托管，全平台同步。",
+    "lang": "TypeScript",
+    "lic": "GPL-3.0",
+    "repo": "bitwarden/server",
+    "repo_url": "https://github.com/bitwarden/server",
+    "official": "",
+    "tags": [
+      "密码管理",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/bitwarden.html"
+  },
+  {
+    "id": 53,
+    "name": "VLC",
+    "cat": "media",
+    "desc": "开源媒体播放器，常见音视频格式基本都能直接播。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "videolan/vlc",
+    "repo_url": "https://github.com/videolan/vlc",
+    "official": "",
+    "tags": [
+      "播放器",
+      "媒体",
+      "跨平台"
+    ],
+    "page": "https://kaibang.net/tools/vlc.html"
+  },
+  {
+    "id": 54,
+    "name": "mpv",
+    "cat": "media",
+    "desc": "命令行驱动的高性能播放器，画质好、占用低。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "mpv-player/mpv",
+    "repo_url": "https://github.com/mpv-player/mpv",
+    "official": "",
+    "tags": [
+      "播放器",
+      "命令行",
+      "画质"
+    ],
+    "page": "https://kaibang.net/tools/mpv.html"
+  },
+  {
+    "id": 55,
+    "name": "Jellyfin",
+    "cat": "host",
+    "desc": "开源家庭媒体服务器，自建一套流媒体。",
+    "lang": "C#",
+    "lic": "GPL-3.0",
+    "repo": "jellyfin/jellyfin",
+    "repo_url": "https://github.com/jellyfin/jellyfin",
+    "official": "",
+    "tags": [
+      "媒体服务器",
+      "自托管",
+      "影音库"
+    ],
+    "page": "https://kaibang.net/tools/jellyfin.html"
+  },
+  {
+    "id": 56,
+    "name": "Nextcloud",
+    "cat": "host",
+    "desc": "自托管网盘与协作平台，Google Drive 的开源替代。",
+    "lang": "PHP",
+    "lic": "AGPL-3.0",
+    "repo": "nextcloud/server",
+    "repo_url": "https://github.com/nextcloud/server",
+    "official": "",
+    "tags": [
+      "网盘",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/nextcloud.html"
+  },
+  {
+    "id": 57,
+    "name": "DBeaver",
+    "cat": "dev",
+    "desc": "开源通用数据库客户端，几十种数据库都能连。",
+    "lang": "Java",
+    "lic": "Apache-2.0",
+    "repo": "dbeaver/dbeaver",
+    "repo_url": "https://github.com/dbeaver/dbeaver",
+    "official": "",
+    "tags": [
+      "数据库",
+      "DBA",
+      "SQL"
+    ],
+    "page": "https://kaibang.net/tools/dbeaver.html"
+  },
+  {
+    "id": 58,
+    "name": "Wireshark",
+    "cat": "net",
+    "desc": "业界标准的网络抓包分析器，逐包排查问题。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "wireshark/wireshark",
+    "repo_url": "https://github.com/wireshark/wireshark",
+    "official": "",
+    "tags": [
+      "抓包",
+      "网络分析",
+      "安全"
+    ],
+    "page": "https://kaibang.net/tools/wireshark.html"
+  },
+  {
+    "id": 59,
+    "name": "OPNsense",
+    "cat": "net",
+    "desc": "FreeBSD 上的开源防火墙与路由器，网络边界防护。",
+    "lang": "PHP",
+    "lic": "MIT",
+    "repo": "opnsense/core",
+    "repo_url": "https://github.com/opnsense/core",
+    "official": "",
+    "tags": [
+      "防火墙",
+      "路由器",
+      "网络防护"
+    ],
+    "page": "https://kaibang.net/tools/opnsense.html"
+  },
+  {
+    "id": 60,
+    "name": "Bruno",
+    "cat": "dev",
+    "desc": "开源 API 测试客户端，Git 友好，Postman 的替代。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "usebruno/bruno",
+    "repo_url": "https://github.com/usebruno/bruno",
+    "official": "",
+    "tags": [
+      "API测试",
+      "Postman",
+      "开发者工具"
+    ],
+    "page": "https://kaibang.net/tools/bruno.html"
+  },
+  {
+    "id": 61,
+    "name": "Metabase",
+    "cat": "ai",
+    "desc": "开源 BI 平台，不懂 SQL 的业务人员也能自助查数。",
+    "lang": "Clojure",
+    "lic": "AGPL-3.0",
+    "repo": "metabase/metabase",
+    "repo_url": "https://github.com/metabase/metabase",
+    "official": "",
+    "tags": [
+      "数据可视化",
+      "BI",
+      "自助分析"
+    ],
+    "page": "https://kaibang.net/tools/metabase.html"
+  },
+  {
+    "id": 62,
+    "name": "Stable Diffusion WebUI",
+    "cat": "ai",
+    "desc": "Stable Diffusion 的图形化文生图界面，本地 AI 绘画主力。",
+    "lang": "Python",
+    "lic": "GPL-3.0",
+    "repo": "AUTOMATIC1111/stable-diffusion-webui",
+    "repo_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "official": "",
+    "tags": [
+      "AI绘画",
+      "文生图",
+      "Stable Diffusion"
+    ],
+    "page": "https://kaibang.net/tools/stable-diffusion-webui.html"
+  },
+  {
+    "id": 63,
+    "name": "Git",
+    "cat": "dev",
+    "desc": "分布式版本控制，软件协作的事实标准。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "git/git",
+    "repo_url": "https://github.com/git/git",
+    "official": "",
+    "tags": [
+      "版本控制",
+      "VCS",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/git.html"
+  },
+  {
+    "id": 64,
+    "name": "Python",
+    "cat": "dev",
+    "desc": "通用编程语言，语法好读，脚本到 AI 都能写。",
+    "lang": "C",
+    "lic": "PSF",
+    "repo": "python/cpython",
+    "repo_url": "https://github.com/python/cpython",
+    "official": "",
+    "tags": [
+      "编程语言",
+      "解释器",
+      "AI"
+    ],
+    "page": "https://kaibang.net/tools/python.html"
+  },
+  {
+    "id": 65,
+    "name": "Node.js",
+    "cat": "dev",
+    "desc": "V8 驱动的 JavaScript 运行时，JS 能跑服务器了。",
+    "lang": "C++",
+    "lic": "MIT",
+    "repo": "nodejs/node",
+    "repo_url": "https://github.com/nodejs/node",
+    "official": "",
+    "tags": [
+      "运行时",
+      "JavaScript",
+      "后端"
+    ],
+    "page": "https://kaibang.net/tools/node-js.html"
+  },
+  {
+    "id": 66,
+    "name": "npm",
+    "cat": "dev",
+    "desc": "Node.js 自带包管理器，全球最大软件注册表。",
+    "lang": "JavaScript",
+    "lic": "ISC",
+    "repo": "npm/cli",
+    "repo_url": "https://github.com/npm/cli",
+    "official": "",
+    "tags": [
+      "包管理",
+      "JavaScript",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/npm.html"
+  },
+  {
+    "id": 67,
+    "name": "Rust",
+    "cat": "dev",
+    "desc": "系统级语言，内存安全和性能都过硬。",
+    "lang": "Rust",
+    "lic": "MIT OR Apache-2.0",
+    "repo": "rust-lang/rust",
+    "repo_url": "https://github.com/rust-lang/rust",
+    "official": "",
+    "tags": [
+      "编程语言",
+      "系统编程",
+      "安全"
+    ],
+    "page": "https://kaibang.net/tools/rust.html"
+  },
+  {
+    "id": 68,
+    "name": "Go",
+    "cat": "dev",
+    "desc": "谷歌出品，简单高效，云原生时代的基石。",
+    "lang": "Go",
+    "lic": "BSD-3-Clause",
+    "repo": "golang/go",
+    "repo_url": "https://github.com/golang/go",
+    "official": "",
+    "tags": [
+      "编程语言",
+      "云原生",
+      "并发"
+    ],
+    "page": "https://kaibang.net/tools/go.html"
+  },
+  {
+    "id": 69,
+    "name": "PostgreSQL",
+    "cat": "dev",
+    "desc": "老牌开源关系数据库，守标准、够可靠。",
+    "lang": "C",
+    "lic": "PostgreSQL",
+    "repo": "postgres/postgres",
+    "repo_url": "https://github.com/postgres/postgres",
+    "official": "",
+    "tags": [
+      "数据库",
+      "SQL",
+      "关系型"
+    ],
+    "page": "https://kaibang.net/tools/postgresql.html"
+  },
+  {
+    "id": 70,
+    "name": "MySQL",
+    "cat": "dev",
+    "desc": "部署量最大的开源关系数据库，Web 后端基石。",
+    "lang": "C++",
+    "lic": "GPL-2.0",
+    "repo": "mysql/mysql-server",
+    "repo_url": "https://github.com/mysql/mysql-server",
+    "official": "",
+    "tags": [
+      "数据库",
+      "SQL",
+      "关系型"
+    ],
+    "page": "https://kaibang.net/tools/mysql.html"
+  },
+  {
+    "id": 71,
+    "name": "Redis",
+    "cat": "dev",
+    "desc": "内存键值存储，做缓存、存会话常选它。",
+    "lang": "C",
+    "lic": "BSD-3-Clause",
+    "repo": "redis/redis",
+    "repo_url": "https://github.com/redis/redis",
+    "official": "",
+    "tags": [
+      "缓存",
+      "键值",
+      "内存"
+    ],
+    "page": "https://kaibang.net/tools/redis.html"
+  },
+  {
+    "id": 72,
+    "name": "MongoDB",
+    "cat": "dev",
+    "desc": "文档数据库，schema 灵活，能水平扩。",
+    "lang": "C++",
+    "lic": "SSPL-1.0",
+    "repo": "mongodb/mongo",
+    "repo_url": "https://github.com/mongodb/mongo",
+    "official": "",
+    "tags": [
+      "数据库",
+      "NoSQL",
+      "文档型"
+    ],
+    "page": "https://kaibang.net/tools/mongodb.html"
+  },
+  {
+    "id": 73,
+    "name": "SQLite",
+    "cat": "dev",
+    "desc": "嵌入式关系数据库，一个文件就是一个库。",
+    "lang": "C",
+    "lic": "Public Domain",
+    "repo": "sqlite/sqlite",
+    "repo_url": "https://github.com/sqlite/sqlite",
+    "official": "",
+    "tags": [
+      "数据库",
+      "嵌入式",
+      "SQL"
+    ],
+    "page": "https://kaibang.net/tools/sqlite.html"
+  },
+  {
+    "id": 74,
+    "name": "Jupyter Notebook",
+    "cat": "dev",
+    "desc": "交互式计算笔记本，数据科学的标准工作台。",
+    "lang": "Python",
+    "lic": "BSD-3-Clause",
+    "repo": "jupyter/notebook",
+    "repo_url": "https://github.com/jupyter/notebook",
+    "official": "",
+    "tags": [
+      "数据科学",
+      "笔记本",
+      "交互式"
+    ],
+    "page": "https://kaibang.net/tools/jupyter-notebook.html"
+  },
+  {
+    "id": 75,
+    "name": "Vite",
+    "cat": "dev",
+    "desc": "前端构建工具，开发时热更新是秒级的。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "vitejs/vite",
+    "repo_url": "https://github.com/vitejs/vite",
+    "official": "",
+    "tags": [
+      "构建工具",
+      "前端",
+      "打包"
+    ],
+    "page": "https://kaibang.net/tools/vite.html"
+  },
+  {
+    "id": 76,
+    "name": "Webpack",
+    "cat": "dev",
+    "desc": "模块打包器，前端工程的老牌底座。",
+    "lang": "JavaScript",
+    "lic": "MIT",
+    "repo": "webpack/webpack",
+    "repo_url": "https://github.com/webpack/webpack",
+    "official": "",
+    "tags": [
+      "构建工具",
+      "前端",
+      "打包"
+    ],
+    "page": "https://kaibang.net/tools/webpack.html"
+  },
+  {
+    "id": 77,
+    "name": "Jest",
+    "cat": "dev",
+    "desc": "Facebook 的 JavaScript 测试框架，装完就能写测试。",
+    "lang": "JavaScript",
+    "lic": "MIT",
+    "repo": "jestjs/jest",
+    "repo_url": "https://github.com/jestjs/jest",
+    "official": "",
+    "tags": [
+      "测试",
+      "JavaScript",
+      "单元测试"
+    ],
+    "page": "https://kaibang.net/tools/jest.html"
+  },
+  {
+    "id": 78,
+    "name": "Playwright",
+    "cat": "dev",
+    "desc": "微软的端到端浏览器自动化框架。",
+    "lang": "TypeScript",
+    "lic": "Apache-2.0",
+    "repo": "microsoft/playwright",
+    "repo_url": "https://github.com/microsoft/playwright",
+    "official": "",
+    "tags": [
+      "测试",
+      "E2E",
+      "浏览器自动化"
+    ],
+    "page": "https://kaibang.net/tools/playwright.html"
+  },
+  {
+    "id": 79,
+    "name": "TypeScript",
+    "cat": "dev",
+    "desc": "JS 超集，静态类型托住大型项目。",
+    "lang": "TypeScript",
+    "lic": "Apache-2.0",
+    "repo": "microsoft/TypeScript",
+    "repo_url": "https://github.com/microsoft/TypeScript",
+    "official": "",
+    "tags": [
+      "编程语言",
+      "类型",
+      "JavaScript"
+    ],
+    "page": "https://kaibang.net/tools/typescript.html"
+  },
+  {
+    "id": 80,
+    "name": "GraphQL",
+    "cat": "dev",
+    "desc": "API 查询语言，客户端要什么字段拿什么。",
+    "lang": "JavaScript",
+    "lic": "MIT",
+    "repo": "graphql/graphql-js",
+    "repo_url": "https://github.com/graphql/graphql-js",
+    "official": "",
+    "tags": [
+      "API",
+      "查询语言",
+      "后端"
+    ],
+    "page": "https://kaibang.net/tools/graphql.html"
+  },
+  {
+    "id": 81,
+    "name": "Vim",
+    "cat": "dev",
+    "desc": "经典模态编辑器，键盘流效率标杆。",
+    "lang": "C",
+    "lic": "Vim",
+    "repo": "vim/vim",
+    "repo_url": "https://github.com/vim/vim",
+    "official": "",
+    "tags": [
+      "编辑器",
+      "TUI",
+      "模态"
+    ],
+    "page": "https://kaibang.net/tools/vim.html"
+  },
+  {
+    "id": 82,
+    "name": "Emacs",
+    "cat": "dev",
+    "desc": "可扩展编辑器，号称能编程的操作系统。",
+    "lang": "C",
+    "lic": "GPL-3.0",
+    "repo": "emacs/emacs",
+    "repo_url": "https://github.com/emacs/emacs",
+    "official": "",
+    "tags": [
+      "编辑器",
+      "可编程",
+      "Lisp"
+    ],
+    "page": "https://kaibang.net/tools/emacs.html"
+  },
+  {
+    "id": 83,
+    "name": "Docker Compose",
+    "cat": "dev",
+    "desc": "一个 YAML 定义并跑起多容器应用。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "docker/compose",
+    "repo_url": "https://github.com/docker/compose",
+    "official": "",
+    "tags": [
+      "容器",
+      "编排",
+      "开发环境"
+    ],
+    "page": "https://kaibang.net/tools/docker-compose.html"
+  },
+  {
+    "id": 84,
+    "name": "Jenkins",
+    "cat": "dev",
+    "desc": "老牌 CI/CD 服务器，插件多到数不过来。",
+    "lang": "Java",
+    "lic": "MIT",
+    "repo": "jenkinsci/jenkins",
+    "repo_url": "https://github.com/jenkinsci/jenkins",
+    "official": "",
+    "tags": [
+      "CI/CD",
+      "自动化",
+      "构建"
+    ],
+    "page": "https://kaibang.net/tools/jenkins.html"
+  },
+  {
+    "id": 85,
+    "name": "GitLab CE",
+    "cat": "dev",
+    "desc": "DevOps 一体化平台，从代码托管管到部署。",
+    "lang": "Ruby",
+    "lic": "MIT",
+    "repo": "",
+    "repo_url": "",
+    "official": "https://gitlab.com/gitlab-org/gitlab",
+    "tags": [
+      "DevOps",
+      "代码托管",
+      "CI/CD"
+    ],
+    "page": "https://kaibang.net/tools/gitlab-ce.html"
+  },
+  {
+    "id": 86,
+    "name": "Gradle",
+    "cat": "dev",
+    "desc": "Java/Android 构建工具，Kotlin DSL 顺手。",
+    "lang": "Kotlin",
+    "lic": "Apache-2.0",
+    "repo": "gradle/gradle",
+    "repo_url": "https://github.com/gradle/gradle",
+    "official": "",
+    "tags": [
+      "构建工具",
+      "JVM",
+      "Android"
+    ],
+    "page": "https://kaibang.net/tools/gradle.html"
+  },
+  {
+    "id": 87,
+    "name": "Maven",
+    "cat": "dev",
+    "desc": "Java 构建与依赖管理，约定优于配置。",
+    "lang": "Java",
+    "lic": "Apache-2.0",
+    "repo": "apache/maven",
+    "repo_url": "https://github.com/apache/maven",
+    "official": "",
+    "tags": [
+      "构建工具",
+      "依赖管理",
+      "Java"
+    ],
+    "page": "https://kaibang.net/tools/maven.html"
+  },
+  {
+    "id": 88,
+    "name": "Poetry",
+    "cat": "dev",
+    "desc": "Python 包与依赖管理，poetry.lock 保可复现。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "python-poetry/poetry",
+    "repo_url": "https://github.com/python-poetry/poetry",
+    "official": "",
+    "tags": [
+      "包管理",
+      "Python",
+      "依赖"
+    ],
+    "page": "https://kaibang.net/tools/poetry.html"
+  },
+  {
+    "id": 89,
+    "name": "Pandoc",
+    "cat": "dev",
+    "desc": "文档转换器，Markdown 变 PDF、DOCX 都行。",
+    "lang": "Haskell",
+    "lic": "GPL-2.0",
+    "repo": "jgm/pandoc",
+    "repo_url": "https://github.com/jgm/pandoc",
+    "official": "",
+    "tags": [
+      "文档",
+      "转换",
+      "Markdown"
+    ],
+    "page": "https://kaibang.net/tools/pandoc.html"
+  },
+  {
+    "id": 90,
+    "name": "Helix",
+    "cat": "dev",
+    "desc": "现代模态编辑器，LSP 和 Tree-sitter 内置。",
+    "lang": "Rust",
+    "lic": "MPL-2.0",
+    "repo": "helix-editor/helix",
+    "repo_url": "https://github.com/helix-editor/helix",
+    "official": "",
+    "tags": [
+      "编辑器",
+      "TUI",
+      "模态"
+    ],
+    "page": "https://kaibang.net/tools/helix.html"
+  },
+  {
+    "id": 91,
+    "name": "Zsh",
+    "cat": "dev",
+    "desc": "增强型 Unix shell，Oh-My-Zsh 生态繁荣。",
+    "lang": "C",
+    "lic": "MIT",
+    "repo": "zsh-users/zsh",
+    "repo_url": "https://github.com/zsh-users/zsh",
+    "official": "",
+    "tags": [
+      "Shell",
+      "终端",
+      "Unix"
+    ],
+    "page": "https://kaibang.net/tools/zsh.html"
+  },
+  {
+    "id": 92,
+    "name": "Bash",
+    "cat": "dev",
+    "desc": "Unix 事实标准 shell，自动化脚本基石。",
+    "lang": "C",
+    "lic": "GPL-3.0",
+    "repo": "bash/bash",
+    "repo_url": "https://github.com/bash/bash",
+    "official": "",
+    "tags": [
+      "Shell",
+      "终端",
+      "脚本"
+    ],
+    "page": "https://kaibang.net/tools/bash.html"
+  },
+  {
+    "id": 93,
+    "name": "Make",
+    "cat": "dev",
+    "desc": "经典构建工具，Makefile 写依赖和目标。",
+    "lang": "C",
+    "lic": "GPL-3.0",
+    "repo": "make",
+    "repo_url": "https://github.com/make",
+    "official": "",
+    "tags": [
+      "构建工具",
+      "Unix",
+      "Makefile"
+    ],
+    "page": "https://kaibang.net/tools/make.html"
+  },
+  {
+    "id": 94,
+    "name": "CMake",
+    "cat": "dev",
+    "desc": "跨平台构建生成器，出 Make/Ninja/VS 工程。",
+    "lang": "C++",
+    "lic": "BSD-3-Clause",
+    "repo": "Kitware/CMake",
+    "repo_url": "https://github.com/Kitware/CMake",
+    "official": "",
+    "tags": [
+      "构建工具",
+      "CMake",
+      "跨平台"
+    ],
+    "page": "https://kaibang.net/tools/cmake.html"
+  },
+  {
+    "id": 95,
+    "name": "Cargo",
+    "cat": "dev",
+    "desc": "Rust 官方构建与包管理，Cargo.toml 管到底。",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "rust-lang/cargo",
+    "repo_url": "https://github.com/rust-lang/cargo",
+    "official": "",
+    "tags": [
+      "包管理",
+      "Rust",
+      "构建"
+    ],
+    "page": "https://kaibang.net/tools/cargo.html"
+  },
+  {
+    "id": 96,
+    "name": "Yarn",
+    "cat": "dev",
+    "desc": "Facebook 做的 JavaScript 包管理器。",
+    "lang": "JavaScript",
+    "lic": "BSD-2-Clause",
+    "repo": "yarnpkg/berry",
+    "repo_url": "https://github.com/yarnpkg/berry",
+    "official": "",
+    "tags": [
+      "包管理",
+      "JavaScript",
+      "前端"
+    ],
+    "page": "https://kaibang.net/tools/yarn.html"
+  },
+  {
+    "id": 97,
+    "name": "Babel",
+    "cat": "dev",
+    "desc": "JS 编译器，新语法转成旧环境能跑的。",
+    "lang": "JavaScript",
+    "lic": "MIT",
+    "repo": "babel/babel",
+    "repo_url": "https://github.com/babel/babel",
+    "official": "",
+    "tags": [
+      "转译",
+      "JavaScript",
+      "编译"
+    ],
+    "page": "https://kaibang.net/tools/babel.html"
+  },
+  {
+    "id": 98,
+    "name": "ESLint",
+    "cat": "dev",
+    "desc": "JS/TS 代码检查，统一团队代码风格。",
+    "lang": "JavaScript",
+    "lic": "MIT",
+    "repo": "eslint/eslint",
+    "repo_url": "https://github.com/eslint/eslint",
+    "official": "",
+    "tags": [
+      "代码检查",
+      "JavaScript",
+      "Lint"
+    ],
+    "page": "https://kaibang.net/tools/eslint.html"
+  },
+  {
+    "id": 99,
+    "name": "Prettier",
+    "cat": "dev",
+    "desc": "代码格式化，格式之争到它为止。",
+    "lang": "JavaScript",
+    "lic": "MIT",
+    "repo": "prettier/prettier",
+    "repo_url": "https://github.com/prettier/prettier",
+    "official": "",
+    "tags": [
+      "格式化",
+      "代码风格",
+      "前端"
+    ],
+    "page": "https://kaibang.net/tools/prettier.html"
+  },
+  {
+    "id": 100,
+    "name": "Vitest",
+    "cat": "dev",
+    "desc": "Vite 团队的单元测试框架，快且现代。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "vitest-dev/vitest",
+    "repo_url": "https://github.com/vitest-dev/vitest",
+    "official": "",
+    "tags": [
+      "测试",
+      "单元测试",
+      "前端"
+    ],
+    "page": "https://kaibang.net/tools/vitest.html"
+  },
+  {
+    "id": 101,
+    "name": "Gatsby",
+    "cat": "dev",
+    "desc": "React 静态站点框架，内容靠 GraphQL 拉。",
+    "lang": "JavaScript",
+    "lic": "MIT",
+    "repo": "gatsbyjs/gatsby",
+    "repo_url": "https://github.com/gatsbyjs/gatsby",
+    "official": "",
+    "tags": [
+      "静态站点",
+      "React",
+      "内容"
+    ],
+    "page": "https://kaibang.net/tools/gatsby.html"
+  },
+  {
+    "id": 102,
+    "name": "Next.js",
+    "cat": "dev",
+    "desc": "React 全栈框架，SSR/SSG/ISR 一应俱全。",
+    "lang": "JavaScript",
+    "lic": "MIT",
+    "repo": "vercel/next.js",
+    "repo_url": "https://github.com/vercel/next.js",
+    "official": "",
+    "tags": [
+      "框架",
+      "React",
+      "全栈"
+    ],
+    "page": "https://kaibang.net/tools/next-js.html"
+  },
+  {
+    "id": 103,
+    "name": "Dify",
+    "cat": "ai",
+    "desc": "LLM 应用开发平台，可视化编排带 RAG。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "langgenius/dify",
+    "repo_url": "https://github.com/langgenius/dify",
+    "official": "",
+    "tags": [
+      "LLM",
+      "应用平台",
+      "RAG"
+    ],
+    "page": "https://kaibang.net/tools/dify.html"
+  },
+  {
+    "id": 104,
+    "name": "Flowise",
+    "cat": "ai",
+    "desc": "拖拽搭 LLM 流，可视化拼 AI 应用。",
+    "lang": "TypeScript",
+    "lic": "Apache-2.0",
+    "repo": "FlowiseAI/Flowise",
+    "repo_url": "https://github.com/FlowiseAI/Flowise",
+    "official": "",
+    "tags": [
+      "LLM",
+      "流构建",
+      "可视化"
+    ],
+    "page": "https://kaibang.net/tools/flowise.html"
+  },
+  {
+    "id": 105,
+    "name": "n8n",
+    "cat": "ai",
+    "desc": "可自托管的工作流自动化平台，AI 节点多。",
+    "lang": "TypeScript",
+    "lic": "Sustainable Use License",
+    "repo": "n8n-io/n8n",
+    "repo_url": "https://github.com/n8n-io/n8n",
+    "official": "",
+    "tags": [
+      "自动化",
+      "工作流",
+      "AI"
+    ],
+    "page": "https://kaibang.net/tools/n8n.html"
+  },
+  {
+    "id": 106,
+    "name": "Replicate",
+    "cat": "ai",
+    "desc": "托管模型推理平台，一个 API 调各家模型。",
+    "lang": "Python",
+    "lic": "Proprietary",
+    "repo": "replicate",
+    "repo_url": "https://github.com/replicate",
+    "official": "https://replicate.com/",
+    "tags": [
+      "推理",
+      "模型托管",
+      "API"
+    ],
+    "page": "https://kaibang.net/tools/replicate.html"
+  },
+  {
+    "id": 107,
+    "name": "Modal",
+    "cat": "ai",
+    "desc": "云端 AI 计算平台，Serverless 跑 GPU 任务。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "modal-labs/modal-client",
+    "repo_url": "https://github.com/modal-labs/modal-client",
+    "official": "",
+    "tags": [
+      "计算",
+      "GPU",
+      "Serverless"
+    ],
+    "page": "https://kaibang.net/tools/modal.html"
+  },
+  {
+    "id": 108,
+    "name": "Weights & Biases",
+    "cat": "ai",
+    "desc": "ML 实验跟踪与模型管理工具，团队常用。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "wandb/wandb",
+    "repo_url": "https://github.com/wandb/wandb",
+    "official": "",
+    "tags": [
+      "实验跟踪",
+      "ML",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/weights-biases.html"
+  },
+  {
+    "id": 109,
+    "name": "MLflow",
+    "cat": "ai",
+    "desc": "ML 生命周期管理框架，开源可自托管。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "mlflow/mlflow",
+    "repo_url": "https://github.com/mlflow/mlflow",
+    "official": "",
+    "tags": [
+      "ML",
+      "实验管理",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/mlflow.html"
+  },
+  {
+    "id": 110,
+    "name": "DVC",
+    "cat": "ai",
+    "desc": "数据版本控制工具，给数据集上 Git。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "iterative/dvc",
+    "repo_url": "https://github.com/iterative/dvc",
+    "official": "",
+    "tags": [
+      "数据",
+      "版本控制",
+      "ML"
+    ],
+    "page": "https://kaibang.net/tools/dvc.html"
+  },
+  {
+    "id": 111,
+    "name": "LangSmith",
+    "cat": "ai",
+    "desc": "LangChain 的 LLM 应用可观测与评估平台。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "langchain-ai/langsmith-sdk",
+    "repo_url": "https://github.com/langchain-ai/langsmith-sdk",
+    "official": "",
+    "tags": [
+      "可观测",
+      "评估",
+      "LLM"
+    ],
+    "page": "https://kaibang.net/tools/langsmith.html"
+  },
+  {
+    "id": 112,
+    "name": "Langfuse",
+    "cat": "ai",
+    "desc": "开源 LLM 可观测平台，追踪加评估。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "langfuse/langfuse",
+    "repo_url": "https://github.com/langfuse/langfuse",
+    "official": "",
+    "tags": [
+      "可观测",
+      "评估",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/langfuse.html"
+  },
+  {
+    "id": 113,
+    "name": "Helicone",
+    "cat": "ai",
+    "desc": "LLM API 网关与可观测，成本统一监控。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "Helicone/helicone",
+    "repo_url": "https://github.com/Helicone/helicone",
+    "official": "",
+    "tags": [
+      "可观测",
+      "API",
+      "成本"
+    ],
+    "page": "https://kaibang.net/tools/helicone.html"
+  },
+  {
+    "id": 114,
+    "name": "LiteLLM",
+    "cat": "ai",
+    "desc": "统一 LLM API 网关，一个接口调上百家模型。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "BerriAI/litellm",
+    "repo_url": "https://github.com/BerriAI/litellm",
+    "official": "",
+    "tags": [
+      "网关",
+      "多模型",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/litellm.html"
+  },
+  {
+    "id": 115,
+    "name": "OpenRouter",
+    "cat": "ai",
+    "desc": "聚合 LLM API，一个 key 调用各家模型。",
+    "lang": "TypeScript",
+    "lic": "Proprietary",
+    "repo": "openrouter",
+    "repo_url": "https://github.com/openrouter",
+    "official": "https://openrouter.ai/",
+    "tags": [
+      "多模型",
+      "聚合",
+      "API"
+    ],
+    "page": "https://kaibang.net/tools/openrouter.html"
+  },
+  {
+    "id": 116,
+    "name": "Ray",
+    "cat": "ai",
+    "desc": "分布式计算框架，ML 训练与推理的引擎。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "ray-project/ray",
+    "repo_url": "https://github.com/ray-project/ray",
+    "official": "",
+    "tags": [
+      "分布式",
+      "ML",
+      "计算"
+    ],
+    "page": "https://kaibang.net/tools/ray.html"
+  },
+  {
+    "id": 117,
+    "name": "Baseten",
+    "cat": "ai",
+    "desc": "模型推理部署平台，托管 GPU 推理服务。",
+    "lang": "Python",
+    "lic": "Proprietary",
+    "repo": "baseten",
+    "repo_url": "https://github.com/baseten",
+    "official": "https://www.baseten.co/",
+    "tags": [
+      "推理",
+      "部署",
+      "GPU"
+    ],
+    "page": "https://kaibang.net/tools/baseten.html"
+  },
+  {
+    "id": 118,
+    "name": "Together AI",
+    "cat": "ai",
+    "desc": "开源模型推理云，托管开源 LLM。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "togethercomputer/together",
+    "repo_url": "https://github.com/togethercomputer/together",
+    "official": "",
+    "tags": [
+      "推理",
+      "开源模型",
+      "云"
+    ],
+    "page": "https://kaibang.net/tools/together-ai.html"
+  },
+  {
+    "id": 119,
+    "name": "Anyscale",
+    "cat": "ai",
+    "desc": "Ray 云平台，分布式 ML 托管服务。",
+    "lang": "Python",
+    "lic": "Proprietary",
+    "repo": "anyscale",
+    "repo_url": "https://github.com/anyscale",
+    "official": "https://www.anyscale.com/",
+    "tags": [
+      "分布式",
+      "ML",
+      "托管"
+    ],
+    "page": "https://kaibang.net/tools/anyscale.html"
+  },
+  {
+    "id": 120,
+    "name": "Lightning AI",
+    "cat": "ai",
+    "desc": "PyTorch Lightning 生态，训练框架与云。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "Lightning-AI/pytorch-lightning",
+    "repo_url": "https://github.com/Lightning-AI/pytorch-lightning",
+    "official": "",
+    "tags": [
+      "ML",
+      "训练",
+      "PyTorch"
+    ],
+    "page": "https://kaibang.net/tools/lightning-ai.html"
+  },
+  {
+    "id": 121,
+    "name": "BentoML",
+    "cat": "ai",
+    "desc": "模型服务框架，把 ML 模型打包成 API。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "bentoml/BentoML",
+    "repo_url": "https://github.com/bentoml/BentoML",
+    "official": "",
+    "tags": [
+      "模型服务",
+      "MLOps",
+      "部署"
+    ],
+    "page": "https://kaibang.net/tools/bentoml.html"
+  },
+  {
+    "id": 122,
+    "name": "DeepEval",
+    "cat": "ai",
+    "desc": "LLM 评估框架，像 pytest 那样测 LLM。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "confident-ai/deepeval",
+    "repo_url": "https://github.com/confident-ai/deepeval",
+    "official": "",
+    "tags": [
+      "评估",
+      "LLM",
+      "测试"
+    ],
+    "page": "https://kaibang.net/tools/deepeval.html"
+  },
+  {
+    "id": 123,
+    "name": "Ragas",
+    "cat": "ai",
+    "desc": "RAG 应用评估框架，专测检索增强质量。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "explodinggradients/ragas",
+    "repo_url": "https://github.com/explodinggradients/ragas",
+    "official": "",
+    "tags": [
+      "评估",
+      "RAG",
+      "LLM"
+    ],
+    "page": "https://kaibang.net/tools/ragas.html"
+  },
+  {
+    "id": 124,
+    "name": "Braintrust",
+    "cat": "ai",
+    "desc": "LLM 评估与实验平台，提示模型放一起比。",
+    "lang": "TypeScript",
+    "lic": "Proprietary",
+    "repo": "braintrust",
+    "repo_url": "https://github.com/braintrust",
+    "official": "https://www.braintrust.dev/",
+    "tags": [
+      "评估",
+      "实验",
+      "LLM"
+    ],
+    "page": "https://kaibang.net/tools/braintrust.html"
+  },
+  {
+    "id": 125,
+    "name": "Humanloop",
+    "cat": "ai",
+    "desc": "LLM 应用开发评估平台，提示能版本化。",
+    "lang": "TypeScript",
+    "lic": "Proprietary",
+    "repo": "humanloop",
+    "repo_url": "https://github.com/humanloop",
+    "official": "https://humanloop.com/",
+    "tags": [
+      "评估",
+      "提示",
+      "LLM"
+    ],
+    "page": "https://kaibang.net/tools/humanloop.html"
+  },
+  {
+    "id": 126,
+    "name": "Phoenix",
+    "cat": "ai",
+    "desc": "Arize 的 LLM 可观测与评估平台，开源。",
+    "lang": "Python",
+    "lic": "Elastic License",
+    "repo": "Arize-ai/phoenix",
+    "repo_url": "https://github.com/Arize-ai/phoenix",
+    "official": "",
+    "tags": [
+      "可观测",
+      "评估",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/phoenix.html"
+  },
+  {
+    "id": 127,
+    "name": "TruLens",
+    "cat": "ai",
+    "desc": "给 LLM 输出打分的评估框架，靠反馈函数。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "truera/trulens",
+    "repo_url": "https://github.com/truera/trulens",
+    "official": "",
+    "tags": [
+      "评估",
+      "LLM",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/trulens.html"
+  },
+  {
+    "id": 128,
+    "name": "Giskard",
+    "cat": "ai",
+    "desc": "给 ML 和 LLM 做安全测试，专找模型漏洞。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "Giskard-AI/giskard",
+    "repo_url": "https://github.com/Giskard-AI/giskard",
+    "official": "",
+    "tags": [
+      "安全",
+      "测试",
+      "ML"
+    ],
+    "page": "https://kaibang.net/tools/giskard.html"
+  },
+  {
+    "id": 129,
+    "name": "PromptLayer",
+    "cat": "ai",
+    "desc": "给 LLM 提示做版本管理的观测平台。",
+    "lang": "TypeScript",
+    "lic": "Proprietary",
+    "repo": "promptlayer",
+    "repo_url": "https://github.com/promptlayer",
+    "official": "https://www.promptlayer.com/",
+    "tags": [
+      "提示",
+      "可观测",
+      "LLM"
+    ],
+    "page": "https://kaibang.net/tools/promptlayer.html"
+  },
+  {
+    "id": 130,
+    "name": "Galileo",
+    "cat": "ai",
+    "desc": "生产环境 LLM 应用的评估与监控。",
+    "lang": "Python",
+    "lic": "Proprietary",
+    "repo": "galileo",
+    "repo_url": "https://github.com/galileo",
+    "official": "https://galileo-ai.com/",
+    "tags": [
+      "评估",
+      "监控",
+      "LLM"
+    ],
+    "page": "https://kaibang.net/tools/galileo.html"
+  },
+  {
+    "id": 131,
+    "name": "Patronus AI",
+    "cat": "ai",
+    "desc": "LLM 输出质量与安全的专业评估。",
+    "lang": "Python",
+    "lic": "Proprietary",
+    "repo": "patronus-ai",
+    "repo_url": "https://github.com/patronus-ai",
+    "official": "https://www.patronus.ai/",
+    "tags": [
+      "评估",
+      "幻觉",
+      "LLM"
+    ],
+    "page": "https://kaibang.net/tools/patronus-ai.html"
+  },
+  {
+    "id": 132,
+    "name": "Haystack",
+    "cat": "ai",
+    "desc": "开源 RAG 框架，拼管道做搜索问答。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "deepset-ai/haystack",
+    "repo_url": "https://github.com/deepset-ai/haystack",
+    "official": "",
+    "tags": [
+      "RAG",
+      "搜索",
+      "LLM"
+    ],
+    "page": "https://kaibang.net/tools/haystack.html"
+  },
+  {
+    "id": 133,
+    "name": "Cohere",
+    "cat": "ai",
+    "desc": "主打企业市场的 LLM API，RAG 与嵌入见长。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "cohere-ai/cohere-python",
+    "repo_url": "https://github.com/cohere-ai/cohere-python",
+    "official": "",
+    "tags": [
+      "LLM",
+      "API",
+      "企业"
+    ],
+    "page": "https://kaibang.net/tools/cohere.html"
+  },
+  {
+    "id": 134,
+    "name": "Mistral",
+    "cat": "ai",
+    "desc": "欧洲来的开源大模型，Mistral 系列。",
+    "lang": "Python",
+    "lic": "Mistral Research Model License",
+    "repo": "mistralai/mistral-src",
+    "repo_url": "https://github.com/mistralai/mistral-src",
+    "official": "",
+    "tags": [
+      "LLM",
+      "开源",
+      "模型"
+    ],
+    "page": "https://kaibang.net/tools/mistral.html"
+  },
+  {
+    "id": 135,
+    "name": "Llama",
+    "cat": "ai",
+    "desc": "Meta 的开源大模型系列，Llama 2/3。",
+    "lang": "Python",
+    "lic": "Llama Community License",
+    "repo": "meta-llama/llama-models",
+    "repo_url": "https://github.com/meta-llama/llama-models",
+    "official": "",
+    "tags": [
+      "LLM",
+      "开源",
+      "Meta"
+    ],
+    "page": "https://kaibang.net/tools/llama.html"
+  },
+  {
+    "id": 136,
+    "name": "Gemini",
+    "cat": "ai",
+    "desc": "Google 的多模态 LLM 系列。",
+    "lang": "Python",
+    "lic": "Proprietary",
+    "repo": "google-gemini/gemini-api",
+    "repo_url": "https://github.com/google-gemini/gemini-api",
+    "official": "https://gemini.google.com/",
+    "tags": [
+      "LLM",
+      "多模态",
+      "Google"
+    ],
+    "page": "https://kaibang.net/tools/gemini.html"
+  },
+  {
+    "id": 137,
+    "name": "DeepSeek",
+    "cat": "ai",
+    "desc": "中国公司的开源大模型，性价比高。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "deepseek-ai/DeepSeek-V3",
+    "repo_url": "https://github.com/deepseek-ai/DeepSeek-V3",
+    "official": "",
+    "tags": [
+      "LLM",
+      "开源",
+      "中国"
+    ],
+    "page": "https://kaibang.net/tools/deepseek.html"
+  },
+  {
+    "id": 138,
+    "name": "Figma",
+    "cat": "design",
+    "desc": "浏览器里跑的设计工具，多人同时编辑。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "figma/figma",
+    "repo_url": "https://github.com/figma/figma",
+    "official": "https://www.figma.com/",
+    "tags": [
+      "界面设计",
+      "协作",
+      "原型"
+    ],
+    "page": "https://kaibang.net/tools/figma.html"
+  },
+  {
+    "id": 139,
+    "name": "Sketch",
+    "cat": "design",
+    "desc": "macOS 老牌界面设计工具，矢量编辑。",
+    "lang": "Objective-C",
+    "lic": "Proprietary",
+    "repo": "sketch-hq/sketch-api",
+    "repo_url": "https://github.com/sketch-hq/sketch-api",
+    "official": "https://www.sketch.com/",
+    "tags": [
+      "界面设计",
+      "macOS",
+      "矢量"
+    ],
+    "page": "https://kaibang.net/tools/sketch.html"
+  },
+  {
+    "id": 140,
+    "name": "Adobe XD",
+    "cat": "design",
+    "desc": "Adobe 家的界面设计与原型工具。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "adobe/xd",
+    "repo_url": "https://github.com/adobe/xd",
+    "official": "https://www.adobe.com/products/xd.html",
+    "tags": [
+      "界面设计",
+      "原型",
+      "Adobe"
+    ],
+    "page": "https://kaibang.net/tools/adobe-xd.html"
+  },
+  {
+    "id": 141,
+    "name": "Canva",
+    "cat": "design",
+    "desc": "在线平面设计，模板多，不用设计功底。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "canva/canva",
+    "repo_url": "https://github.com/canva/canva",
+    "official": "https://www.canva.com/",
+    "tags": [
+      "平面设计",
+      "模板",
+      "在线"
+    ],
+    "page": "https://kaibang.net/tools/canva.html"
+  },
+  {
+    "id": 142,
+    "name": "Framer",
+    "cat": "design",
+    "desc": "React 驱动，设计完直接发布成网站。",
+    "lang": "TypeScript",
+    "lic": "Proprietary",
+    "repo": "framer/framer",
+    "repo_url": "https://github.com/framer/framer",
+    "official": "https://www.framer.com/",
+    "tags": [
+      "建站",
+      "设计",
+      "React"
+    ],
+    "page": "https://kaibang.net/tools/framer.html"
+  },
+  {
+    "id": 143,
+    "name": "Webflow",
+    "cat": "design",
+    "desc": "可视化建站，设计界面直接生成网站。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "webflow/webflow",
+    "repo_url": "https://github.com/webflow/webflow",
+    "official": "https://webflow.com/",
+    "tags": [
+      "建站",
+      "无代码",
+      "CMS"
+    ],
+    "page": "https://kaibang.net/tools/webflow.html"
+  },
+  {
+    "id": 144,
+    "name": "Miro",
+    "cat": "design",
+    "desc": "在线白板，远程团队画图开会。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "mirohq/miro",
+    "repo_url": "https://github.com/mirohq/miro",
+    "official": "https://miro.com/",
+    "tags": [
+      "白板",
+      "协作",
+      "工作坊"
+    ],
+    "page": "https://kaibang.net/tools/miro.html"
+  },
+  {
+    "id": 145,
+    "name": "Whimsical",
+    "cat": "design",
+    "desc": "轻量在线工具，流程图线框图快速出。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "whimsical/whimsical",
+    "repo_url": "https://github.com/whimsical/whimsical",
+    "official": "https://whimsical.com/",
+    "tags": [
+      "流程图",
+      "线框图",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/whimsical.html"
+  },
+  {
+    "id": 146,
+    "name": "FigJam",
+    "cat": "design",
+    "desc": "Figma 家的白板，头脑风暴专用。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "figma/figjam",
+    "repo_url": "https://github.com/figma/figjam",
+    "official": "https://www.figma.com/figjam/",
+    "tags": [
+      "白板",
+      "头脑风暴",
+      "Figma"
+    ],
+    "page": "https://kaibang.net/tools/figjam.html"
+  },
+  {
+    "id": 147,
+    "name": "Affinity Designer",
+    "cat": "design",
+    "desc": "Serif 的矢量设计软件，一次买断。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "serif/affinity",
+    "repo_url": "https://github.com/serif/affinity",
+    "official": "https://affinity.serif.com/designer/",
+    "tags": [
+      "矢量",
+      "插画",
+      "买断"
+    ],
+    "page": "https://kaibang.net/tools/affinity-designer.html"
+  },
+  {
+    "id": 148,
+    "name": "Affinity Photo",
+    "cat": "design",
+    "desc": "Serif 的位图编辑，一次买断。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "serif/affinity",
+    "repo_url": "https://github.com/serif/affinity",
+    "official": "https://affinity.serif.com/photo/",
+    "tags": [
+      "位图",
+      "照片",
+      "买断"
+    ],
+    "page": "https://kaibang.net/tools/affinity-photo.html"
+  },
+  {
+    "id": 149,
+    "name": "Affinity Publisher",
+    "cat": "design",
+    "desc": "Serif 的排版软件，一次买断。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "serif/affinity",
+    "repo_url": "https://github.com/serif/affinity",
+    "official": "https://affinity.serif.com/publisher/",
+    "tags": [
+      "排版",
+      "书籍",
+      "买断"
+    ],
+    "page": "https://kaibang.net/tools/affinity-publisher.html"
+  },
+  {
+    "id": 150,
+    "name": "Adobe Illustrator",
+    "cat": "design",
+    "desc": "矢量图形设计的老资格，行业标准。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "adobe/illustrator",
+    "repo_url": "https://github.com/adobe/illustrator",
+    "official": "https://www.adobe.com/products/illustrator.html",
+    "tags": [
+      "矢量",
+      "插画",
+      "Adobe"
+    ],
+    "page": "https://kaibang.net/tools/adobe-illustrator.html"
+  },
+  {
+    "id": 151,
+    "name": "Adobe Photoshop",
+    "cat": "design",
+    "desc": "位图图像处理的标准，摄影设计都离不开。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "adobe/photoshop",
+    "repo_url": "https://github.com/adobe/photoshop",
+    "official": "https://www.adobe.com/products/photoshop.html",
+    "tags": [
+      "图像处理",
+      "合成",
+      "Adobe"
+    ],
+    "page": "https://kaibang.net/tools/adobe-photoshop.html"
+  },
+  {
+    "id": 152,
+    "name": "Adobe InDesign",
+    "cat": "design",
+    "desc": "排版行业标准，书籍杂志报纸宣传册。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "adobe/indesign",
+    "repo_url": "https://github.com/adobe/indesign",
+    "official": "https://www.adobe.com/products/indesign.html",
+    "tags": [
+      "排版",
+      "出版",
+      "Adobe"
+    ],
+    "page": "https://kaibang.net/tools/adobe-indesign.html"
+  },
+  {
+    "id": 153,
+    "name": "Adobe Lightroom",
+    "cat": "design",
+    "desc": "摄影师的照片管理与 RAW 调色。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "adobe/lightroom",
+    "repo_url": "https://github.com/adobe/lightroom",
+    "official": "https://www.adobe.com/products/photoshop-lightroom.html",
+    "tags": [
+      "摄影",
+      "调色",
+      "RAW"
+    ],
+    "page": "https://kaibang.net/tools/adobe-lightroom.html"
+  },
+  {
+    "id": 154,
+    "name": "Procreate",
+    "cat": "design",
+    "desc": "iPad 上的专业绘画应用。",
+    "lang": "Swift",
+    "lic": "Proprietary",
+    "repo": "procreate/procreate",
+    "repo_url": "https://github.com/procreate/procreate",
+    "official": "https://procreate.art/",
+    "tags": [
+      "绘画",
+      "iPad",
+      "插画"
+    ],
+    "page": "https://kaibang.net/tools/procreate.html"
+  },
+  {
+    "id": 155,
+    "name": "Adobe After Effects",
+    "cat": "design",
+    "desc": "动效与视频特效的行业标准。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "adobe/after-effects",
+    "repo_url": "https://github.com/adobe/after-effects",
+    "official": "https://www.adobe.com/products/aftereffects.html",
+    "tags": [
+      "动效",
+      "特效",
+      "Adobe"
+    ],
+    "page": "https://kaibang.net/tools/adobe-after-effects.html"
+  },
+  {
+    "id": 156,
+    "name": "Adobe Acrobat",
+    "cat": "design",
+    "desc": "PDF 编辑、转换与签名的标准工具。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "adobe/acrobat",
+    "repo_url": "https://github.com/adobe/acrobat",
+    "official": "https://www.adobe.com/acrobat.html",
+    "tags": [
+      "PDF",
+      "编辑",
+      "Adobe"
+    ],
+    "page": "https://kaibang.net/tools/adobe-acrobat.html"
+  },
+  {
+    "id": 157,
+    "name": "Jira",
+    "cat": "prod",
+    "desc": "Atlassian 的项目跟踪，敏捷标配。",
+    "lang": "Java",
+    "lic": "Proprietary",
+    "repo": "atlassian/jira",
+    "repo_url": "https://github.com/atlassian/jira",
+    "official": "https://www.atlassian.com/software/jira",
+    "tags": [
+      "项目管理",
+      "敏捷",
+      "看板"
+    ],
+    "page": "https://kaibang.net/tools/jira.html"
+  },
+  {
+    "id": 158,
+    "name": "Linear",
+    "cat": "prod",
+    "desc": "主打速度和设计感的现代项目管理。",
+    "lang": "TypeScript",
+    "lic": "Proprietary",
+    "repo": "linear/linear",
+    "repo_url": "https://github.com/linear/linear",
+    "official": "https://linear.app/",
+    "tags": [
+      "项目管理",
+      "issue",
+      "现代"
+    ],
+    "page": "https://kaibang.net/tools/linear.html"
+  },
+  {
+    "id": 159,
+    "name": "Notion",
+    "cat": "prod",
+    "desc": "笔记、文档、数据库、项目管理拼一处。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "notionhq/notion",
+    "repo_url": "https://github.com/notionhq/notion",
+    "official": "https://www.notion.so/",
+    "tags": [
+      "笔记",
+      "知识库",
+      "一体化"
+    ],
+    "page": "https://kaibang.net/tools/notion.html"
+  },
+  {
+    "id": 160,
+    "name": "ClickUp",
+    "cat": "prod",
+    "desc": "任务、文档、目标、聊天塞进一个应用。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "clickup/clickup",
+    "repo_url": "https://github.com/clickup/clickup",
+    "official": "https://clickup.com/",
+    "tags": [
+      "任务管理",
+      "多功能",
+      "看板"
+    ],
+    "page": "https://kaibang.net/tools/clickup.html"
+  },
+  {
+    "id": 161,
+    "name": "Asana",
+    "cat": "prod",
+    "desc": "任务与项目管理，谁在干什么一目了然。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "asana/asana",
+    "repo_url": "https://github.com/asana/asana",
+    "official": "https://asana.com/",
+    "tags": [
+      "任务管理",
+      "项目",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/asana.html"
+  },
+  {
+    "id": 162,
+    "name": "Monday.com",
+    "cat": "prod",
+    "desc": "彩色表格管项目，工作流拖出来就行。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "mondaycom/monday",
+    "repo_url": "https://github.com/mondaycom/monday",
+    "official": "https://monday.com/",
+    "tags": [
+      "工作管理",
+      "可视化",
+      "定制"
+    ],
+    "page": "https://kaibang.net/tools/monday-com.html"
+  },
+  {
+    "id": 163,
+    "name": "Trello",
+    "cat": "prod",
+    "desc": "看板管理入门款，卡片拖来拖去。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "trello/trello",
+    "repo_url": "https://github.com/trello/trello",
+    "official": "https://trello.com/",
+    "tags": [
+      "看板",
+      "任务",
+      "简单"
+    ],
+    "page": "https://kaibang.net/tools/trello.html"
+  },
+  {
+    "id": 164,
+    "name": "Basecamp",
+    "cat": "prod",
+    "desc": "37signals 出品，反复杂的项目管理。",
+    "lang": "Ruby",
+    "lic": "Proprietary",
+    "repo": "37signals/basecamp",
+    "repo_url": "https://github.com/37signals/basecamp",
+    "official": "https://basecamp.com/",
+    "tags": [
+      "项目管理",
+      "简洁",
+      "营地"
+    ],
+    "page": "https://kaibang.net/tools/basecamp.html"
+  },
+  {
+    "id": 165,
+    "name": "Airtable",
+    "cat": "prod",
+    "desc": "表格的外表，数据库的内核。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "airtable/airtable",
+    "repo_url": "https://github.com/airtable/airtable",
+    "official": "https://www.airtable.com/",
+    "tags": [
+      "数据库",
+      "表格",
+      "数据"
+    ],
+    "page": "https://kaibang.net/tools/airtable.html"
+  },
+  {
+    "id": 166,
+    "name": "Confluence",
+    "cat": "prod",
+    "desc": "Atlassian 家的团队知识库与维基。",
+    "lang": "Java",
+    "lic": "Proprietary",
+    "repo": "atlassian/confluence",
+    "repo_url": "https://github.com/atlassian/confluence",
+    "official": "https://www.atlassian.com/software/confluence",
+    "tags": [
+      "知识库",
+      "文档",
+      "Atlassian"
+    ],
+    "page": "https://kaibang.net/tools/confluence.html"
+  },
+  {
+    "id": 167,
+    "name": "Slack",
+    "cat": "prod",
+    "desc": "团队沟通靠频道，集成一大堆。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "slack/slack",
+    "repo_url": "https://github.com/slack/slack",
+    "official": "https://slack.com/",
+    "tags": [
+      "通讯",
+      "协作",
+      "集成"
+    ],
+    "page": "https://kaibang.net/tools/slack.html"
+  },
+  {
+    "id": 168,
+    "name": "Microsoft Teams",
+    "cat": "prod",
+    "desc": "微软的办公协作平台，聊天会议文件一体。",
+    "lang": "C#",
+    "lic": "Proprietary",
+    "repo": "microsoft/teams",
+    "repo_url": "https://github.com/microsoft/teams",
+    "official": "https://www.microsoft.com/microsoft-365/microsoft-teams/",
+    "tags": [
+      "协作",
+      "会议",
+      "微软"
+    ],
+    "page": "https://kaibang.net/tools/microsoft-teams.html"
+  },
+  {
+    "id": 169,
+    "name": "Zoom",
+    "cat": "prod",
+    "desc": "视频会议与网络研讨会，稳定是招牌。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "zoom/zoom",
+    "repo_url": "https://github.com/zoom/zoom",
+    "official": "https://zoom.us/",
+    "tags": [
+      "视频会议",
+      "会议",
+      "远程"
+    ],
+    "page": "https://kaibang.net/tools/zoom.html"
+  },
+  {
+    "id": 170,
+    "name": "Loom",
+    "cat": "prod",
+    "desc": "录一段屏幕视频代替开会讲解。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "loom/loom",
+    "repo_url": "https://github.com/loom/loom",
+    "official": "https://www.loom.com/",
+    "tags": [
+      "视频",
+      "录屏",
+      "异步"
+    ],
+    "page": "https://kaibang.net/tools/loom.html"
+  },
+  {
+    "id": 171,
+    "name": "Google Workspace",
+    "cat": "prod",
+    "desc": "Gmail、Docs、Drive 的云端办公全家桶。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "googleworkspace/workspace",
+    "repo_url": "https://github.com/googleworkspace/workspace",
+    "official": "https://workspace.google.com/",
+    "tags": [
+      "办公",
+      "云端",
+      "谷歌"
+    ],
+    "page": "https://kaibang.net/tools/google-workspace.html"
+  },
+  {
+    "id": 172,
+    "name": "Microsoft 365",
+    "cat": "prod",
+    "desc": "Word、Excel、PPT，办公套件的默认项。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "microsoft/365",
+    "repo_url": "https://github.com/microsoft/365",
+    "official": "https://www.microsoft.com/microsoft-365/",
+    "tags": [
+      "办公",
+      "套件",
+      "微软"
+    ],
+    "page": "https://kaibang.net/tools/microsoft-365.html"
+  },
+  {
+    "id": 173,
+    "name": "Todoist",
+    "cat": "prod",
+    "desc": "待办清单，打个句子它就懂日期优先级。",
+    "lang": "Swift",
+    "lic": "Proprietary",
+    "repo": "todoist/todoist",
+    "repo_url": "https://github.com/todoist/todoist",
+    "official": "https://todoist.com/",
+    "tags": [
+      "待办",
+      "清单",
+      "自然语言"
+    ],
+    "page": "https://kaibang.net/tools/todoist.html"
+  },
+  {
+    "id": 174,
+    "name": "Tally",
+    "cat": "prod",
+    "desc": "无代码做表单问卷，够用就好。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "tallyso/tally",
+    "repo_url": "https://github.com/tallyso/tally",
+    "official": "https://tally.so/",
+    "tags": [
+      "表单",
+      "问卷",
+      "无代码"
+    ],
+    "page": "https://kaibang.net/tools/tally.html"
+  },
+  {
+    "id": 175,
+    "name": "Nginx",
+    "cat": "sys",
+    "desc": "高并发 Web 服务器兼反向代理。",
+    "lang": "C",
+    "lic": "BSD-2-Clause",
+    "repo": "nginx/nginx",
+    "repo_url": "https://github.com/nginx/nginx",
+    "official": "",
+    "tags": [
+      "Web服务器",
+      "代理",
+      "高并发"
+    ],
+    "page": "https://kaibang.net/tools/nginx.html"
+  },
+  {
+    "id": 176,
+    "name": "Apache",
+    "cat": "sys",
+    "desc": "老牌 Web 服务器，模块化配置。",
+    "lang": "C",
+    "lic": "Apache-2.0",
+    "repo": "apache/httpd",
+    "repo_url": "https://github.com/apache/httpd",
+    "official": "",
+    "tags": [
+      "Web服务器",
+      "模块",
+      "经典"
+    ],
+    "page": "https://kaibang.net/tools/apache.html"
+  },
+  {
+    "id": 177,
+    "name": "Elasticsearch",
+    "cat": "sys",
+    "desc": "分布式全文搜索与分析引擎。",
+    "lang": "Java",
+    "lic": "AGPL-3.0",
+    "repo": "elastic/elasticsearch",
+    "repo_url": "https://github.com/elastic/elasticsearch",
+    "official": "",
+    "tags": [
+      "搜索",
+      "日志",
+      "分布式"
+    ],
+    "page": "https://kaibang.net/tools/elasticsearch.html"
+  },
+  {
+    "id": 178,
+    "name": "Kafka",
+    "cat": "sys",
+    "desc": "高吞吐的事件流平台，数据管道标配。",
+    "lang": "Java",
+    "lic": "Apache-2.0",
+    "repo": "apache/kafka",
+    "repo_url": "https://github.com/apache/kafka",
+    "official": "",
+    "tags": [
+      "消息队列",
+      "流处理",
+      "分布式"
+    ],
+    "page": "https://kaibang.net/tools/kafka.html"
+  },
+  {
+    "id": 179,
+    "name": "RabbitMQ",
+    "cat": "sys",
+    "desc": "AMQP 消息队列，模式多，成熟。",
+    "lang": "Erlang",
+    "lic": "MPL-2.0",
+    "repo": "rabbitmq/rabbitmq-server",
+    "repo_url": "https://github.com/rabbitmq/rabbitmq-server",
+    "official": "",
+    "tags": [
+      "消息队列",
+      "AMQP",
+      "企业"
+    ],
+    "page": "https://kaibang.net/tools/rabbitmq.html"
+  },
+  {
+    "id": 180,
+    "name": "systemd",
+    "cat": "sys",
+    "desc": "Linux 的 init，服务日志一把抓。",
+    "lang": "C",
+    "lic": "LGPL-2.1",
+    "repo": "systemd/systemd",
+    "repo_url": "https://github.com/systemd/systemd",
+    "official": "",
+    "tags": [
+      "init",
+      "进程管理",
+      "Linux"
+    ],
+    "page": "https://kaibang.net/tools/systemd.html"
+  },
+  {
+    "id": 181,
+    "name": "OpenSSH",
+    "cat": "sys",
+    "desc": "SSH 的开源实现，远程登录与传输。",
+    "lang": "C",
+    "lic": "BSD",
+    "repo": "openssh/openssh-portable",
+    "repo_url": "https://github.com/openssh/openssh-portable",
+    "official": "",
+    "tags": [
+      "SSH",
+      "远程",
+      "安全"
+    ],
+    "page": "https://kaibang.net/tools/openssh.html"
+  },
+  {
+    "id": 182,
+    "name": "nftables",
+    "cat": "sys",
+    "desc": "iptables 的现代替代，配置更利落。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "",
+    "repo_url": "",
+    "official": "https://www.netfilter.org/projects/nftables/index.html",
+    "tags": [
+      "防火墙",
+      "包过滤",
+      "Linux"
+    ],
+    "page": "https://kaibang.net/tools/nftables.html"
+  },
+  {
+    "id": 183,
+    "name": "firewalld",
+    "cat": "sys",
+    "desc": "动态调规则的 Linux 防火墙守护。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "firewalld/firewalld",
+    "repo_url": "https://github.com/firewalld/firewalld",
+    "official": "",
+    "tags": [
+      "防火墙",
+      "守护",
+      "区域"
+    ],
+    "page": "https://kaibang.net/tools/firewalld.html"
+  },
+  {
+    "id": 184,
+    "name": "journald",
+    "cat": "sys",
+    "desc": "systemd 的日志系统，存的是二进制。",
+    "lang": "C",
+    "lic": "LGPL-2.1",
+    "repo": "systemd/systemd",
+    "repo_url": "https://github.com/systemd/systemd",
+    "official": "",
+    "tags": [
+      "日志",
+      "守护",
+      "systemd"
+    ],
+    "page": "https://kaibang.net/tools/journald.html"
+  },
+  {
+    "id": 185,
+    "name": "curl",
+    "cat": "net",
+    "desc": "命令行进网络取数据，协议一大把。",
+    "lang": "C",
+    "lic": "curl",
+    "repo": "curl/curl",
+    "repo_url": "https://github.com/curl/curl",
+    "official": "",
+    "tags": [
+      "传输",
+      "下载",
+      "命令行"
+    ],
+    "page": "https://kaibang.net/tools/curl.html"
+  },
+  {
+    "id": 186,
+    "name": "wget",
+    "cat": "net",
+    "desc": "命令行下载，断点续传，还能整站镜像。",
+    "lang": "C",
+    "lic": "GPL-3.0",
+    "repo": "mirror/wget",
+    "repo_url": "https://github.com/mirror/wget",
+    "official": "",
+    "tags": [
+      "下载",
+      "断点",
+      "递归"
+    ],
+    "page": "https://kaibang.net/tools/wget.html"
+  },
+  {
+    "id": 187,
+    "name": "netcat",
+    "cat": "net",
+    "desc": "网络调试的瑞士军刀，端口收发都行。",
+    "lang": "C",
+    "lic": "BSD",
+    "repo": "",
+    "repo_url": "",
+    "official": "https://en.wikipedia.org/wiki/Netcat",
+    "tags": [
+      "端口",
+      "TCP",
+      "调试"
+    ],
+    "page": "https://kaibang.net/tools/netcat.html"
+  },
+  {
+    "id": 188,
+    "name": "ping",
+    "cat": "net",
+    "desc": "网络通不通，先 ping 一下",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "iputils/iputils",
+    "repo_url": "https://github.com/iputils/iputils",
+    "official": "",
+    "tags": [
+      "连通性",
+      "ICMP",
+      "测试"
+    ],
+    "page": "https://kaibang.net/tools/ping.html"
+  },
+  {
+    "id": 189,
+    "name": "traceroute",
+    "cat": "net",
+    "desc": "逐跳显示数据包走的路线与延迟。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "",
+    "repo_url": "",
+    "official": "https://traceroute.sourceforge.net/",
+    "tags": [
+      "路径",
+      "逐跳",
+      "跟踪"
+    ],
+    "page": "https://kaibang.net/tools/traceroute.html"
+  },
+  {
+    "id": 190,
+    "name": "dig",
+    "cat": "net",
+    "desc": "DNS 查询工具，输出完整响应。",
+    "lang": "C",
+    "lic": "BSD",
+    "repo": "ISC-projects/bind9",
+    "repo_url": "https://github.com/ISC-projects/bind9",
+    "official": "",
+    "tags": [
+      "DNS",
+      "查询",
+      "调试"
+    ],
+    "page": "https://kaibang.net/tools/dig.html"
+  },
+  {
+    "id": 191,
+    "name": "tcpdump",
+    "cat": "net",
+    "desc": "命令行抓包工具，网络协议分析。",
+    "lang": "C",
+    "lic": "BSD",
+    "repo": "the-tcpdump-group/tcpdump",
+    "repo_url": "https://github.com/the-tcpdump-group/tcpdump",
+    "official": "",
+    "tags": [
+      "抓包",
+      "协议",
+      "过滤"
+    ],
+    "page": "https://kaibang.net/tools/tcpdump.html"
+  },
+  {
+    "id": 192,
+    "name": "WireGuard",
+    "cat": "net",
+    "desc": "新一代 VPN 协议，内核态实现。",
+    "lang": "Rust",
+    "lic": "GPL-2.0",
+    "repo": "WireGuard/WireGuard",
+    "repo_url": "https://github.com/WireGuard/WireGuard",
+    "official": "",
+    "tags": [
+      "VPN",
+      "加密",
+      "内核"
+    ],
+    "page": "https://kaibang.net/tools/wireguard.html"
+  },
+  {
+    "id": 193,
+    "name": "OpenVPN",
+    "cat": "net",
+    "desc": "老牌企业级 VPN，远程访问常用。",
+    "lang": "C",
+    "lic": "LGPL-2.1",
+    "repo": "OpenVPN/OpenVPN",
+    "repo_url": "https://github.com/OpenVPN/OpenVPN",
+    "official": "",
+    "tags": [
+      "VPN",
+      "企业",
+      "TLS"
+    ],
+    "page": "https://kaibang.net/tools/openvpn.html"
+  },
+  {
+    "id": 194,
+    "name": "iperf3",
+    "cat": "net",
+    "desc": "网络带宽测试工具，TCP/UDP。",
+    "lang": "C",
+    "lic": "BSD",
+    "repo": "esnet/iperf",
+    "repo_url": "https://github.com/esnet/iperf",
+    "official": "",
+    "tags": [
+      "带宽",
+      "性能",
+      "测试"
+    ],
+    "page": "https://kaibang.net/tools/iperf3.html"
+  },
+  {
+    "id": 195,
+    "name": "nslookup",
+    "cat": "net",
+    "desc": "DNS 查询命令，简单直接。",
+    "lang": "C",
+    "lic": "BSD",
+    "repo": "ISC-projects/bind9",
+    "repo_url": "https://github.com/ISC-projects/bind9",
+    "official": "",
+    "tags": [
+      "DNS",
+      "查询",
+      "命令"
+    ],
+    "page": "https://kaibang.net/tools/nslookup.html"
+  },
+  {
+    "id": 196,
+    "name": "ip",
+    "cat": "net",
+    "desc": "iproute2 的网络配置与监控命令。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "iproute2/iproute2",
+    "repo_url": "https://github.com/iproute2/iproute2",
+    "official": "",
+    "tags": [
+      "网络",
+      "路由",
+      "Linux"
+    ],
+    "page": "https://kaibang.net/tools/ip.html"
+  },
+  {
+    "id": 197,
+    "name": "DaVinci Resolve",
+    "cat": "media",
+    "desc": "剪辑、调色、音频、特效一个软件做完。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "blackmagicdesign/DaVinci-Resolve-Studio",
+    "repo_url": "https://github.com/blackmagicdesign/DaVinci-Resolve-Studio",
+    "official": "https://www.blackmagicdesign.com/products/davinciresolve",
+    "tags": [
+      "视频",
+      "调色",
+      "专业"
+    ],
+    "page": "https://kaibang.net/tools/davinci-resolve.html"
+  },
+  {
+    "id": 198,
+    "name": "Shotcut",
+    "cat": "media",
+    "desc": "开源视频编辑器，跨平台。",
+    "lang": "C++",
+    "lic": "GPL-3.0",
+    "repo": "mltframework/shotcut",
+    "repo_url": "https://github.com/mltframework/shotcut",
+    "official": "",
+    "tags": [
+      "视频",
+      "编辑",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/shotcut.html"
+  },
+  {
+    "id": 199,
+    "name": "ffmpeg",
+    "cat": "media",
+    "desc": "音视频处理瑞士军刀，命令行。",
+    "lang": "C",
+    "lic": "LGPL-2.1",
+    "repo": "FFmpeg/FFmpeg",
+    "repo_url": "https://github.com/FFmpeg/FFmpeg",
+    "official": "",
+    "tags": [
+      "音视频",
+      "转码",
+      "命令行"
+    ],
+    "page": "https://kaibang.net/tools/ffmpeg.html"
+  },
+  {
+    "id": 200,
+    "name": "GStreamer",
+    "cat": "media",
+    "desc": "多媒体处理框架，流式管道。",
+    "lang": "C",
+    "lic": "LGPL-2.1",
+    "repo": "GStreamer/gstreamer",
+    "repo_url": "https://github.com/GStreamer/gstreamer",
+    "official": "",
+    "tags": [
+      "多媒体",
+      "框架",
+      "流"
+    ],
+    "page": "https://kaibang.net/tools/gstreamer.html"
+  },
+  {
+    "id": 201,
+    "name": "mp3gain",
+    "cat": "media",
+    "desc": "音频响度归一化，批量处理。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "",
+    "repo_url": "",
+    "official": "http://mp3gain.sourceforge.net/",
+    "tags": [
+      "音频",
+      "响度",
+      "归一化"
+    ],
+    "page": "https://kaibang.net/tools/mp3gain.html"
+  },
+  {
+    "id": 202,
+    "name": "ImageMagick",
+    "cat": "media",
+    "desc": "图像处理瑞士军刀，命令行。",
+    "lang": "C",
+    "lic": "Apache-2.0",
+    "repo": "ImageMagick/ImageMagick",
+    "repo_url": "https://github.com/ImageMagick/ImageMagick",
+    "official": "",
+    "tags": [
+      "图像",
+      "处理",
+      "命令行"
+    ],
+    "page": "https://kaibang.net/tools/imagemagick.html"
+  },
+  {
+    "id": 203,
+    "name": "IINA",
+    "cat": "media",
+    "desc": "macOS 现代视频播放器，基于 mpv。",
+    "lang": "Swift",
+    "lic": "GPL-3.0",
+    "repo": "iina/iina",
+    "repo_url": "https://github.com/iina/iina",
+    "official": "",
+    "tags": [
+      "播放器",
+      "macOS",
+      "mpv"
+    ],
+    "page": "https://kaibang.net/tools/iina.html"
+  },
+  {
+    "id": 204,
+    "name": "Kodi",
+    "cat": "media",
+    "desc": "开源媒体中心，数字娱乐中枢。",
+    "lang": "C++",
+    "lic": "GPL-2.0",
+    "repo": "xbmc/xbmc",
+    "repo_url": "https://github.com/xbmc/xbmc",
+    "official": "",
+    "tags": [
+      "媒体中心",
+      "娱乐",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/kodi.html"
+  },
+  {
+    "id": 205,
+    "name": "Plex",
+    "cat": "media",
+    "desc": "个人媒体服务器，多端播放。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "plexinc/pms",
+    "repo_url": "https://github.com/plexinc/pms",
+    "official": "https://www.plex.tv/",
+    "tags": [
+      "媒体服务器",
+      "影音",
+      "转码"
+    ],
+    "page": "https://kaibang.net/tools/plex.html"
+  },
+  {
+    "id": 206,
+    "name": "Emby",
+    "cat": "media",
+    "desc": "个人媒体服务器，Plex 替代。",
+    "lang": "C#",
+    "lic": "Proprietary",
+    "repo": "emby/emby",
+    "repo_url": "https://github.com/emby/emby",
+    "official": "https://emby.media/",
+    "tags": [
+      "媒体服务器",
+      "影音",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/emby.html"
+  },
+  {
+    "id": 207,
+    "name": "Aegisub",
+    "cat": "media",
+    "desc": "专业字幕编辑器，开源。",
+    "lang": "C++",
+    "lic": "GPL-2.0",
+    "repo": "Aegisub/Aegisub",
+    "repo_url": "https://github.com/Aegisub/Aegisub",
+    "official": "",
+    "tags": [
+      "字幕",
+      "编辑",
+      "时间轴"
+    ],
+    "page": "https://kaibang.net/tools/aegisub.html"
+  },
+  {
+    "id": 208,
+    "name": "Subtitle Edit",
+    "cat": "media",
+    "desc": "字幕编辑与翻译工具，多语言。",
+    "lang": "C#",
+    "lic": "GPL-2.0",
+    "repo": "SubtitleEdit/subtitleedit",
+    "repo_url": "https://github.com/SubtitleEdit/subtitleedit",
+    "official": "",
+    "tags": [
+      "字幕",
+      "翻译",
+      "OCR"
+    ],
+    "page": "https://kaibang.net/tools/subtitle-edit.html"
+  },
+  {
+    "id": 209,
+    "name": "Traefik",
+    "cat": "host",
+    "desc": "云原生反向代理与负载均衡。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "traefik/traefik",
+    "repo_url": "https://github.com/traefik/traefik",
+    "official": "",
+    "tags": [
+      "反向代理",
+      "容器",
+      "HTTPS"
+    ],
+    "page": "https://kaibang.net/tools/traefik.html"
+  },
+  {
+    "id": 210,
+    "name": "Gitea",
+    "cat": "host",
+    "desc": "轻量自托管 Git 平台，快速。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "go-gitea/gitea",
+    "repo_url": "https://github.com/go-gitea/gitea",
+    "official": "",
+    "tags": [
+      "Git",
+      "自托管",
+      "轻量"
+    ],
+    "page": "https://kaibang.net/tools/gitea.html"
+  },
+  {
+    "id": 211,
+    "name": "Forgejo",
+    "cat": "host",
+    "desc": "Gitea 社区分支，去中心化。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "",
+    "repo_url": "",
+    "official": "https://forgejo.org/",
+    "tags": [
+      "Git",
+      "社区",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/forgejo.html"
+  },
+  {
+    "id": 212,
+    "name": "Gogs",
+    "cat": "host",
+    "desc": "简单自托管 Git 服务，自举。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "gogs/gogs",
+    "repo_url": "https://github.com/gogs/gogs",
+    "official": "",
+    "tags": [
+      "Git",
+      "自托管",
+      "简单"
+    ],
+    "page": "https://kaibang.net/tools/gogs.html"
+  },
+  {
+    "id": 213,
+    "name": "MinIO",
+    "cat": "host",
+    "desc": "高性能 S3 兼容对象存储。",
+    "lang": "Go",
+    "lic": "AGPL-3.0",
+    "repo": "minio/minio",
+    "repo_url": "https://github.com/minio/minio",
+    "official": "",
+    "tags": [
+      "对象存储",
+      "S3",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/minio.html"
+  },
+  {
+    "id": 214,
+    "name": "Filebrowser",
+    "cat": "host",
+    "desc": "轻量 Web 文件管理器，自托管。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "filebrowser/filebrowser",
+    "repo_url": "https://github.com/filebrowser/filebrowser",
+    "official": "",
+    "tags": [
+      "文件管理",
+      "Web",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/filebrowser.html"
+  },
+  {
+    "id": 215,
+    "name": "Cloudreve",
+    "cat": "host",
+    "desc": "自托管网盘，存储后端多种。",
+    "lang": "Go",
+    "lic": "AGPL-3.0",
+    "repo": "Cloudreve/Cloudreve",
+    "repo_url": "https://github.com/Cloudreve/Cloudreve",
+    "official": "",
+    "tags": [
+      "网盘",
+      "存储",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/cloudreve.html"
+  },
+  {
+    "id": 216,
+    "name": "Harbor",
+    "cat": "host",
+    "desc": "企业级容器镜像仓库，CNCF。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "goharbor/harbor",
+    "repo_url": "https://github.com/goharbor/harbor",
+    "official": "",
+    "tags": [
+      "镜像仓库",
+      "容器",
+      "CNCF"
+    ],
+    "page": "https://kaibang.net/tools/harbor.html"
+  },
+  {
+    "id": 217,
+    "name": "Rancher",
+    "cat": "host",
+    "desc": "Kubernetes 管理平台，多集群。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "rancher/rancher",
+    "repo_url": "https://github.com/rancher/rancher",
+    "official": "",
+    "tags": [
+      "K8s",
+      "管理",
+      "多集群"
+    ],
+    "page": "https://kaibang.net/tools/rancher.html"
+  },
+  {
+    "id": 218,
+    "name": "Loki",
+    "cat": "host",
+    "desc": "轻量日志聚合系统，Grafana 出品。",
+    "lang": "Go",
+    "lic": "AGPL-3.0",
+    "repo": "grafana/loki",
+    "repo_url": "https://github.com/grafana/loki",
+    "official": "",
+    "tags": [
+      "日志",
+      "聚合",
+      "Grafana"
+    ],
+    "page": "https://kaibang.net/tools/loki.html"
+  },
+  {
+    "id": 219,
+    "name": "Telegraf",
+    "cat": "host",
+    "desc": "轻量指标采集代理，InfluxData 维护。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "influxdata/telegraf",
+    "repo_url": "https://github.com/influxdata/telegraf",
+    "official": "",
+    "tags": [
+      "指标",
+      "采集",
+      "代理"
+    ],
+    "page": "https://kaibang.net/tools/telegraf.html"
+  },
+  {
+    "id": 220,
+    "name": "Vault",
+    "cat": "host",
+    "desc": "密钥与敏感数据管理，加密。",
+    "lang": "Go",
+    "lic": "MPL-2.0",
+    "repo": "hashicorp/vault",
+    "repo_url": "https://github.com/hashicorp/vault",
+    "official": "",
+    "tags": [
+      "密钥",
+      "加密",
+      "凭证"
+    ],
+    "page": "https://kaibang.net/tools/vault.html"
+  },
+  {
+    "id": 221,
+    "name": "Consul",
+    "cat": "host",
+    "desc": "服务发现与配置管理，KV 存储。",
+    "lang": "Go",
+    "lic": "MPL-2.0",
+    "repo": "hashicorp/consul",
+    "repo_url": "https://github.com/hashicorp/consul",
+    "official": "",
+    "tags": [
+      "服务发现",
+      "配置",
+      "多数据中心"
+    ],
+    "page": "https://kaibang.net/tools/consul.html"
+  },
+  {
+    "id": 222,
+    "name": "gum",
+    "cat": "dev",
+    "desc": "命令行 UI 组件包，几条命令搭出交互界面。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "charmbracelet/gum",
+    "repo_url": "https://github.com/charmbracelet/gum",
+    "official": "",
+    "tags": [
+      "CLI",
+      "TUI",
+      "终端"
+    ],
+    "page": "https://kaibang.net/tools/gum.html"
+  },
+  {
+    "id": 223,
+    "name": "just",
+    "cat": "dev",
+    "desc": "现代命令运行器，用 justfile 顶替 Makefile。",
+    "lang": "Rust",
+    "lic": "MIT OR Apache-2.0",
+    "repo": "casey/just",
+    "repo_url": "https://github.com/casey/just",
+    "official": "",
+    "tags": [
+      "构建工具",
+      "CLI",
+      "自动化"
+    ],
+    "page": "https://kaibang.net/tools/just.html"
+  },
+  {
+    "id": 224,
+    "name": "glow",
+    "cat": "dev",
+    "desc": "终端里漂亮地渲染 Markdown，语法高亮、响应式布局。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "charmbracelet/glow",
+    "repo_url": "https://github.com/charmbracelet/glow",
+    "official": "",
+    "tags": [
+      "Markdown",
+      "CLI",
+      "终端"
+    ],
+    "page": "https://kaibang.net/tools/glow.html"
+  },
+  {
+    "id": 225,
+    "name": "dust",
+    "cat": "sys",
+    "desc": "可视化磁盘占用分析，一眼看出哪些文件夹在吃硬盘。",
+    "lang": "Rust",
+    "lic": "MIT OR Apache-2.0",
+    "repo": "bootandy/dust",
+    "repo_url": "https://github.com/bootandy/dust",
+    "official": "",
+    "tags": [
+      "磁盘",
+      "分析",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/dust.html"
+  },
+  {
+    "id": 226,
+    "name": "entr",
+    "cat": "sys",
+    "desc": "文件一变就自动执行命令，极简的文件监听器。",
+    "lang": "C",
+    "lic": "WTFPL",
+    "repo": "eradman/entr",
+    "repo_url": "https://github.com/eradman/entr",
+    "official": "",
+    "tags": [
+      "文件监听",
+      "CLI",
+      "自动化"
+    ],
+    "page": "https://kaibang.net/tools/entr.html"
+  },
+  {
+    "id": 227,
+    "name": "lazydocker",
+    "cat": "host",
+    "desc": "终端里的 Docker TUI，容器、镜像、日志不离开终端。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "jesseduffield/lazydocker",
+    "repo_url": "https://github.com/jesseduffield/lazydocker",
+    "official": "",
+    "tags": [
+      "Docker",
+      "CLI",
+      "TUI"
+    ],
+    "page": "https://kaibang.net/tools/lazydocker.html"
+  },
+  {
+    "id": 228,
+    "name": "fastembed",
+    "cat": "ai",
+    "desc": "本地生成文本 / 图像嵌入向量，纯 CPU 可跑。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "qdrant/fastembed",
+    "repo_url": "https://github.com/qdrant/fastembed",
+    "official": "",
+    "tags": [
+      "嵌入",
+      "RAG",
+      "本地"
+    ],
+    "page": "https://kaibang.net/tools/fastembed.html"
+  },
+  {
+    "id": 229,
+    "name": "txtai",
+    "cat": "ai",
+    "desc": "嵌入、语义搜索与工作流框架，轻量可扩展。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "neuml/txtai",
+    "repo_url": "https://github.com/neuml/txtai",
+    "official": "",
+    "tags": [
+      "嵌入",
+      "搜索",
+      "RAG"
+    ],
+    "page": "https://kaibang.net/tools/txtai.html"
+  },
+  {
+    "id": 230,
+    "name": "Marp",
+    "cat": "prod",
+    "desc": "用 Markdown 写幻灯片，导出 HTML / PDF / PPTX。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "marp-team/marp",
+    "repo_url": "https://github.com/marp-team/marp",
+    "official": "",
+    "tags": [
+      "演示",
+      "Markdown",
+      "幻灯片"
+    ],
+    "page": "https://kaibang.net/tools/marp.html"
+  },
+  {
+    "id": 231,
+    "name": "tldraw",
+    "cat": "design",
+    "desc": "开源白板 SDK，搭建协作白板与绘图工具。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "tldraw/tldraw",
+    "repo_url": "https://github.com/tldraw/tldraw",
+    "official": "",
+    "tags": [
+      "白板",
+      "SDK",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/tldraw.html"
+  },
+  {
+    "id": 232,
+    "name": "bat",
+    "cat": "dev",
+    "desc": "长了翅膀的 cat，语法高亮、git 集成、带分页。",
+    "lang": "Rust",
+    "lic": "MIT OR Apache-2.0",
+    "repo": "sharkdp/bat",
+    "repo_url": "https://github.com/sharkdp/bat",
+    "official": "",
+    "tags": [
+      "CLI",
+      "文件查看",
+      "终端"
+    ],
+    "page": "https://kaibang.net/tools/bat.html"
+  },
+  {
+    "id": 233,
+    "name": "fd",
+    "cat": "dev",
+    "desc": "简单、快速、友好的 find 替代品。",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "sharkdp/fd",
+    "repo_url": "https://github.com/sharkdp/fd",
+    "official": "",
+    "tags": [
+      "CLI",
+      "搜索",
+      "文件"
+    ],
+    "page": "https://kaibang.net/tools/fd.html"
+  },
+  {
+    "id": 234,
+    "name": "zoxide",
+    "cat": "dev",
+    "desc": "跳转到你常用目录，更聪明的 cd。",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "ajeetdsouza/zoxide",
+    "repo_url": "https://github.com/ajeetdsouza/zoxide",
+    "official": "",
+    "tags": [
+      "CLI",
+      "Shell",
+      "效率"
+    ],
+    "page": "https://kaibang.net/tools/zoxide.html"
+  },
+  {
+    "id": 235,
+    "name": "sd",
+    "cat": "dev",
+    "desc": "简单安全的 sed 替代品，语法更易读。",
+    "lang": "Rust",
+    "lic": "MIT OR Apache-2.0",
+    "repo": "chmln/sd",
+    "repo_url": "https://github.com/chmln/sd",
+    "official": "",
+    "tags": [
+      "CLI",
+      "文本",
+      "替换"
+    ],
+    "page": "https://kaibang.net/tools/sd.html"
+  },
+  {
+    "id": 236,
+    "name": "procs",
+    "cat": "dev",
+    "desc": "现代的 ps 替代品，信息丰富、带树状视图。",
+    "lang": "Rust",
+    "lic": "MIT OR Apache-2.0",
+    "repo": "dalance/procs",
+    "repo_url": "https://github.com/dalance/procs",
+    "official": "",
+    "tags": [
+      "CLI",
+      "进程",
+      "系统"
+    ],
+    "page": "https://kaibang.net/tools/procs.html"
+  },
+  {
+    "id": 237,
+    "name": "atuin",
+    "cat": "dev",
+    "desc": "跨设备同步、可搜索的 shell 历史管理器。",
+    "lang": "Rust",
+    "lic": "AGPL-3.0",
+    "repo": "atuinsh/atuin",
+    "repo_url": "https://github.com/atuinsh/atuin",
+    "official": "",
+    "tags": [
+      "CLI",
+      "Shell",
+      "历史"
+    ],
+    "page": "https://kaibang.net/tools/atuin.html"
+  },
+  {
+    "id": 238,
+    "name": "mise",
+    "cat": "dev",
+    "desc": "替代 asdf / rbenv / nvm / pyenv 的版本管理器。",
+    "lang": "Rust",
+    "lic": "MIT OR Apache-2.0",
+    "repo": "jdx/mise",
+    "repo_url": "https://github.com/jdx/mise",
+    "official": "",
+    "tags": [
+      "CLI",
+      "版本管理",
+      "开发"
+    ],
+    "page": "https://kaibang.net/tools/mise.html"
+  },
+  {
+    "id": 239,
+    "name": "lsd",
+    "cat": "dev",
+    "desc": "现代的 ls 替代品，彩色、图标、树状视图。",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "lsd-rs/lsd",
+    "repo_url": "https://github.com/lsd-rs/lsd",
+    "official": "",
+    "tags": [
+      "CLI",
+      "文件",
+      "终端"
+    ],
+    "page": "https://kaibang.net/tools/lsd.html"
+  },
+  {
+    "id": 240,
+    "name": "tokei",
+    "cat": "dev",
+    "desc": "统计各种语言的代码行数，简单快速。",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "XAMPPRocky/tokei",
+    "repo_url": "https://github.com/XAMPPRocky/tokei",
+    "official": "",
+    "tags": [
+      "CLI",
+      "统计",
+      "代码"
+    ],
+    "page": "https://kaibang.net/tools/tokei.html"
+  },
+  {
+    "id": 241,
+    "name": "xh",
+    "cat": "dev",
+    "desc": "现代的 curl 替代品，JSON 优先、输出更友好。",
+    "lang": "Rust",
+    "lic": "MIT OR Apache-2.0",
+    "repo": "ducaale/xh",
+    "repo_url": "https://github.com/ducaale/xh",
+    "official": "",
+    "tags": [
+      "CLI",
+      "HTTP",
+      "API"
+    ],
+    "page": "https://kaibang.net/tools/xh.html"
+  },
+  {
+    "id": 242,
+    "name": "watchexec",
+    "cat": "dev",
+    "desc": "文件变化就执行命令，带丰富过滤的跨平台监听器。",
+    "lang": "Rust",
+    "lic": "MIT OR Apache-2.0",
+    "repo": "watchexec/watchexec",
+    "repo_url": "https://github.com/watchexec/watchexec",
+    "official": "",
+    "tags": [
+      "CLI",
+      "文件监听",
+      "自动化"
+    ],
+    "page": "https://kaibang.net/tools/watchexec.html"
+  },
+  {
+    "id": 243,
+    "name": "taskwarrior",
+    "cat": "prod",
+    "desc": "命令行任务管理器，命令就能管待办。",
+    "lang": "C++",
+    "lic": "MIT",
+    "repo": "GothenburgBitFactory/taskwarrior",
+    "repo_url": "https://github.com/GothenburgBitFactory/taskwarrior",
+    "official": "",
+    "tags": [
+      "CLI",
+      "任务",
+      "效率"
+    ],
+    "page": "https://kaibang.net/tools/taskwarrior.html"
+  },
+  {
+    "id": 244,
+    "name": "micro",
+    "cat": "dev",
+    "desc": "带熟悉界面的终端编辑器，支持鼠标与跨会话撤销。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "micro-editor/micro",
+    "repo_url": "https://github.com/micro-editor/micro",
+    "official": "",
+    "tags": [
+      "CLI",
+      "编辑器",
+      "终端"
+    ],
+    "page": "https://kaibang.net/tools/micro.html"
+  },
+  {
+    "id": 245,
+    "name": "nnn",
+    "cat": "dev",
+    "desc": "快的终端文件管理器，占用不到 200KB。",
+    "lang": "C",
+    "lic": "MIT",
+    "repo": "jarun/nnn",
+    "repo_url": "https://github.com/jarun/nnn",
+    "official": "",
+    "tags": [
+      "CLI",
+      "文件管理器",
+      "终端"
+    ],
+    "page": "https://kaibang.net/tools/nnn.html"
+  },
+  {
+    "id": 246,
+    "name": "tldr",
+    "cat": "dev",
+    "desc": "社区驱动的 man 页，简洁实用的命令示例。",
+    "lang": "JavaScript",
+    "lic": "CC-BY-SA-4.0",
+    "repo": "tldr-pages/tldr",
+    "repo_url": "https://github.com/tldr-pages/tldr",
+    "official": "",
+    "tags": [
+      "CLI",
+      "文档",
+      "学习"
+    ],
+    "page": "https://kaibang.net/tools/tldr.html"
+  },
+  {
+    "id": 247,
+    "name": "polars",
+    "cat": "ai",
+    "desc": "数据框库，惰性求值 + 并行，比 pandas 快得多。",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "pola-rs/polars",
+    "repo_url": "https://github.com/pola-rs/polars",
+    "official": "",
+    "tags": [
+      "数据框",
+      "数据",
+      "分析"
+    ],
+    "page": "https://kaibang.net/tools/polars.html"
+  },
+  {
+    "id": 248,
+    "name": "btop",
+    "cat": "sys",
+    "desc": "漂亮的系统监视器，CPU / 内存 / 磁盘 / 网络一目了然。",
+    "lang": "C++",
+    "lic": "MIT",
+    "repo": "aristocratos/btop",
+    "repo_url": "https://github.com/aristocratos/btop",
+    "official": "",
+    "tags": [
+      "系统监视",
+      "TUI",
+      "运维"
+    ],
+    "page": "https://kaibang.net/tools/btop.html"
+  },
+  {
+    "id": 249,
+    "name": "glances",
+    "cat": "sys",
+    "desc": "跨平台系统监视器，也支持 Web 与 API。",
+    "lang": "Python",
+    "lic": "WTFPL",
+    "repo": "nicolargo/glances",
+    "repo_url": "https://github.com/nicolargo/glances",
+    "official": "",
+    "tags": [
+      "系统监视",
+      "Web",
+      "运维"
+    ],
+    "page": "https://kaibang.net/tools/glances.html"
+  },
+  {
+    "id": 250,
+    "name": "iotop",
+    "cat": "sys",
+    "desc": "I/O 版的 top，实时显示每个进程的磁盘读写。",
+    "lang": "Python",
+    "lic": "GPL-2.0",
+    "repo": "Tomas-M/iotop",
+    "repo_url": "https://github.com/Tomas-M/iotop",
+    "official": "",
+    "tags": [
+      "系统监视",
+      "I/O",
+      "运维"
+    ],
+    "page": "https://kaibang.net/tools/iotop.html"
+  },
+  {
+    "id": 251,
+    "name": "nethogs",
+    "cat": "net",
+    "desc": "显示每个进程的网络带宽占用，按进程的 iftop。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "raboof/nethogs",
+    "repo_url": "https://github.com/raboof/nethogs",
+    "official": "",
+    "tags": [
+      "网络",
+      "监视",
+      "运维"
+    ],
+    "page": "https://kaibang.net/tools/nethogs.html"
+  },
+  {
+    "id": 252,
+    "name": "gping",
+    "cat": "net",
+    "desc": "把 ping 的延迟实时画成图。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "orf/gping",
+    "repo_url": "https://github.com/orf/gping",
+    "official": "",
+    "tags": [
+      "网络",
+      "Ping",
+      "监控"
+    ],
+    "page": "https://kaibang.net/tools/gping.html"
+  },
+  {
+    "id": 253,
+    "name": "Audacity",
+    "cat": "media",
+    "desc": "开源多轨音频编辑器，录音、剪辑、混音都行。",
+    "lang": "C++",
+    "lic": "GPL-2.0",
+    "repo": "audacity/audacity",
+    "repo_url": "https://github.com/audacity/audacity",
+    "official": "",
+    "tags": [
+      "音频",
+      "剪辑",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/audacity.html"
+  },
+  {
+    "id": 254,
+    "name": "duf",
+    "cat": "sys",
+    "desc": "人类可读的 df，磁盘占用排成彩色表格。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "muesli/duf",
+    "repo_url": "https://github.com/muesli/duf",
+    "official": "",
+    "tags": [
+      "磁盘",
+      "CLI",
+      "系统"
+    ],
+    "page": "https://kaibang.net/tools/duf.html"
+  },
+  {
+    "id": 255,
+    "name": "masscan",
+    "cat": "net",
+    "desc": "端口扫描器，扫一遍全网开放端口只要几分钟。",
+    "lang": "C",
+    "lic": "BSD-2-Clause",
+    "repo": "masscan/masscan",
+    "repo_url": "https://github.com/masscan/masscan",
+    "official": "",
+    "tags": [
+      "安全",
+      "扫描",
+      "网络"
+    ],
+    "page": "https://kaibang.net/tools/masscan.html"
+  },
+  {
+    "id": 256,
+    "name": "frp",
+    "cat": "net",
+    "desc": "反向代理工具，把内网服务暴露到公网。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "fatedier/frp",
+    "repo_url": "https://github.com/fatedier/frp",
+    "official": "",
+    "tags": [
+      "代理",
+      "隧道",
+      "运维"
+    ],
+    "page": "https://kaibang.net/tools/frp.html"
+  },
+  {
+    "id": 257,
+    "name": "sing-box",
+    "cat": "net",
+    "desc": "通用代理平台，协议多，规则路由细。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "SagerNet/sing-box",
+    "repo_url": "https://github.com/SagerNet/sing-box",
+    "official": "",
+    "tags": [
+      "代理",
+      "网络",
+      "平台"
+    ],
+    "page": "https://kaibang.net/tools/sing-box.html"
+  },
+  {
+    "id": 258,
+    "name": "rclone",
+    "cat": "host",
+    "desc": "云存储的瑞士军刀，一条命令管多种网盘。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "rclone/rclone",
+    "repo_url": "https://github.com/rclone/rclone",
+    "official": "",
+    "tags": [
+      "云存储",
+      "同步",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/rclone.html"
+  },
+  {
+    "id": 259,
+    "name": "borg",
+    "cat": "host",
+    "desc": "备份工具，去重、加密，增量加版本化。",
+    "lang": "Python",
+    "lic": "BSD-2-Clause",
+    "repo": "borgbackup/borg",
+    "repo_url": "https://github.com/borgbackup/borg",
+    "official": "",
+    "tags": [
+      "备份",
+      "加密",
+      "版本化"
+    ],
+    "page": "https://kaibang.net/tools/borg.html"
+  },
+  {
+    "id": 260,
+    "name": "duckdb",
+    "cat": "ai",
+    "desc": "进程内分析数据库，直接对文件跑 SQL。",
+    "lang": "C++",
+    "lic": "MIT",
+    "repo": "duckdb/duckdb",
+    "repo_url": "https://github.com/duckdb/duckdb",
+    "official": "",
+    "tags": [
+      "数据库",
+      "分析",
+      "SQL"
+    ],
+    "page": "https://kaibang.net/tools/duckdb.html"
+  },
+  {
+    "id": 261,
+    "name": "lancedb",
+    "cat": "ai",
+    "desc": "嵌入式向量数据库，在你的进程里直接跑。",
+    "lang": "Rust",
+    "lic": "Apache-2.0",
+    "repo": "lancedb/lancedb",
+    "repo_url": "https://github.com/lancedb/lancedb",
+    "official": "",
+    "tags": [
+      "向量数据库",
+      "嵌入式",
+      "AI"
+    ],
+    "page": "https://kaibang.net/tools/lancedb.html"
+  },
+  {
+    "id": 262,
+    "name": "sentence-transformers",
+    "cat": "ai",
+    "desc": "句子嵌入库，简单 API 把文本编码成向量。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "UKPLab/sentence-transformers",
+    "repo_url": "https://github.com/UKPLab/sentence-transformers",
+    "official": "",
+    "tags": [
+      "嵌入",
+      "NLP",
+      "AI"
+    ],
+    "page": "https://kaibang.net/tools/sentence-transformers.html"
+  },
+  {
+    "id": 263,
+    "name": "meilisearch",
+    "cat": "ai",
+    "desc": "即时搜索引擎，拼写容错，跑起来就快。",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "meilisearch/meilisearch",
+    "repo_url": "https://github.com/meilisearch/meilisearch",
+    "official": "",
+    "tags": [
+      "搜索",
+      "引擎",
+      "全文"
+    ],
+    "page": "https://kaibang.net/tools/meilisearch.html"
+  },
+  {
+    "id": 264,
+    "name": "typesense",
+    "cat": "ai",
+    "desc": "快、容错拼写的搜索引擎，API 好上手。",
+    "lang": "C++",
+    "lic": "GPL-3.0",
+    "repo": "typesense/typesense",
+    "repo_url": "https://github.com/typesense/typesense",
+    "official": "",
+    "tags": [
+      "搜索",
+      "引擎",
+      "全文"
+    ],
+    "page": "https://kaibang.net/tools/typesense.html"
+  },
+  {
+    "id": 265,
+    "name": "openshot",
+    "cat": "design",
+    "desc": "免费开源的视频编辑器，好上手，功能齐。",
+    "lang": "Python",
+    "lic": "GPL-3.0",
+    "repo": "OpenShot/openshot-qt",
+    "repo_url": "https://github.com/OpenShot/openshot-qt",
+    "official": "",
+    "tags": [
+      "视频剪辑",
+      "NLE"
+    ],
+    "page": "https://kaibang.net/tools/openshot.html"
+  },
+  {
+    "id": 266,
+    "name": "shotcut",
+    "cat": "design",
+    "desc": "跨平台开源视频编辑器，多轨，吃的格式广。",
+    "lang": "C++",
+    "lic": "GPL-3.0",
+    "repo": "mltframework/shotcut",
+    "repo_url": "https://github.com/mltframework/shotcut",
+    "official": "",
+    "tags": [
+      "视频剪辑",
+      "NLE"
+    ],
+    "page": "https://kaibang.net/tools/shotcut-2.html"
+  },
+  {
+    "id": 267,
+    "name": "ardour",
+    "cat": "media",
+    "desc": "专业数字音频工作站（DAW），多轨录音混音。",
+    "lang": "C++",
+    "lic": "GPL-2.0",
+    "repo": "Ardour/ardour",
+    "repo_url": "https://github.com/Ardour/ardour",
+    "official": "",
+    "tags": [
+      "音频",
+      "DAW",
+      "音乐"
+    ],
+    "page": "https://kaibang.net/tools/ardour.html"
+  },
+  {
+    "id": 268,
+    "name": "processing",
+    "cat": "design",
+    "desc": "创意编程平台，写代码做交互和视觉作品。",
+    "lang": "Java",
+    "lic": "LGPL-2.1",
+    "repo": "processing/processing4",
+    "repo_url": "https://github.com/processing/processing4",
+    "official": "",
+    "tags": [
+      "创意编程",
+      "艺术",
+      "设计"
+    ],
+    "page": "https://kaibang.net/tools/processing.html"
+  },
+  {
+    "id": 269,
+    "name": "godot",
+    "cat": "design",
+    "desc": "免费开源游戏引擎，2D、3D 都行。",
+    "lang": "C++",
+    "lic": "MIT",
+    "repo": "godotengine/godot",
+    "repo_url": "https://github.com/godotengine/godot",
+    "official": "",
+    "tags": [
+      "游戏引擎",
+      "2D",
+      "3D"
+    ],
+    "page": "https://kaibang.net/tools/godot.html"
+  },
+  {
+    "id": 270,
+    "name": "Iconoir",
+    "cat": "design",
+    "desc": "开源线性图标库，2500 多枚图标，风格统一。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "iconoir-icons/iconoir",
+    "repo_url": "https://github.com/iconoir-icons/iconoir",
+    "official": "https://iconoir.com/",
+    "tags": [
+      "图标",
+      "UI设计",
+      "SVG"
+    ],
+    "page": "https://kaibang.net/tools/iconoir.html"
+  },
+  {
+    "id": 271,
+    "name": "Colormind",
+    "cat": "design",
+    "desc": "开源配色工具，机器学习生成和谐配色。",
+    "lang": "TypeScript",
+    "lic": "Apache-2.0",
+    "repo": "",
+    "repo_url": "",
+    "official": "http://colormind.io/",
+    "tags": [
+      "配色",
+      "设计",
+      "可访问性"
+    ],
+    "page": "https://kaibang.net/tools/colormind.html"
+  },
+  {
+    "id": 272,
+    "name": "Promptfoo",
+    "cat": "ai",
+    "desc": "LLM 提示词测试评估框架，上线前系统验证。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "promptfoo/promptfoo",
+    "repo_url": "https://github.com/promptfoo/promptfoo",
+    "official": "",
+    "tags": [
+      "提示词",
+      "LLM评估",
+      "测试"
+    ],
+    "page": "https://kaibang.net/tools/promptfoo.html"
+  },
+  {
+    "id": 273,
+    "name": "Stirling-PDF",
+    "cat": "prod",
+    "desc": "自托管 PDF 工具箱，合并拆分转换加密都有。",
+    "lang": "Java",
+    "lic": "MIT",
+    "repo": "Stirling-Tools/Stirling-PDF",
+    "repo_url": "https://github.com/Stirling-Tools/Stirling-PDF",
+    "official": "",
+    "tags": [
+      "PDF",
+      "办公",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/stirling-pdf.html"
+  },
+  {
+    "id": 274,
+    "name": "Freeplane",
+    "cat": "prod",
+    "desc": "开源思维导图工具，梳理复杂的知识结构。",
+    "lang": "Java",
+    "lic": "GPL-2.0",
+    "repo": "freeplane/freeplane",
+    "repo_url": "https://github.com/freeplane/freeplane",
+    "official": "",
+    "tags": [
+      "思维导图",
+      "知识管理",
+      "头脑风暴"
+    ],
+    "page": "https://kaibang.net/tools/freeplane.html"
+  },
+  {
+    "id": 275,
+    "name": "Logseq",
+    "cat": "prod",
+    "desc": "开源双链大纲笔记，数据放本地，隐私优先。",
+    "lang": "Clojure",
+    "lic": "AGPL-3.0",
+    "repo": "logseq/logseq",
+    "repo_url": "https://github.com/logseq/logseq",
+    "official": "",
+    "tags": [
+      "笔记",
+      "双链",
+      "本地优先"
+    ],
+    "page": "https://kaibang.net/tools/logseq.html"
+  },
+  {
+    "id": 276,
+    "name": "FreshRSS",
+    "cat": "host",
+    "desc": "自托管 RSS 阅读器，信息流自己说了算。",
+    "lang": "PHP",
+    "lic": "AGPL-3.0",
+    "repo": "FreshRSS/FreshRSS",
+    "repo_url": "https://github.com/FreshRSS/FreshRSS",
+    "official": "",
+    "tags": [
+      "RSS",
+      "信息聚合",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/freshrss.html"
+  },
+  {
+    "id": 277,
+    "name": "Portainer",
+    "cat": "host",
+    "desc": "Docker 与 Kubernetes 的图形化管理面板。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "portainer/portainer",
+    "repo_url": "https://github.com/portainer/portainer",
+    "official": "",
+    "tags": [
+      "Docker",
+      "容器管理",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/portainer.html"
+  },
+  {
+    "id": 278,
+    "name": "Hugo",
+    "cat": "host",
+    "desc": "静态站点生成器，一个二进制构出整个网站。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "gohugoio/hugo",
+    "repo_url": "https://github.com/gohugoio/hugo",
+    "official": "",
+    "tags": [
+      "博客",
+      "静态站",
+      "建站"
+    ],
+    "page": "https://kaibang.net/tools/hugo.html"
+  },
+  {
+    "id": 279,
+    "name": "Audacious",
+    "cat": "media",
+    "desc": "轻量跨平台音乐播放器，界面干净，插件扩展。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "audacious-media-player/audacious",
+    "repo_url": "https://github.com/audacious-media-player/audacious",
+    "official": "",
+    "tags": [
+      "音乐",
+      "播放器",
+      "轻量"
+    ],
+    "page": "https://kaibang.net/tools/audacious.html"
+  },
+  {
+    "id": 280,
+    "name": "delta",
+    "cat": "dev",
+    "desc": "给 git diff 加语法高亮和行内对比。",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "dandavison/delta",
+    "repo_url": "https://github.com/dandavison/delta",
+    "official": "",
+    "tags": [
+      "git",
+      "diff",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/delta.html"
+  },
+  {
+    "id": 281,
+    "name": "eza",
+    "cat": "dev",
+    "desc": "ls 的现代替代，树形视图加语法高亮。",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "eza-community/eza",
+    "repo_url": "https://github.com/eza-community/eza",
+    "official": "",
+    "tags": [
+      "文件管理",
+      "TUI",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/eza.html"
+  },
+  {
+    "id": 282,
+    "name": "broot",
+    "cat": "dev",
+    "desc": "树形目录浏览器，全程键盘操作。",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "Canop/broot",
+    "repo_url": "https://github.com/Canop/broot",
+    "official": "",
+    "tags": [
+      "文件管理",
+      "TUI",
+      "导航"
+    ],
+    "page": "https://kaibang.net/tools/broot.html"
+  },
+  {
+    "id": 283,
+    "name": "scc",
+    "cat": "dev",
+    "desc": "代码行数统计，比 tokei 还快。",
+    "lang": "C",
+    "lic": "GPL-3.0",
+    "repo": "boyter/scc",
+    "repo_url": "https://github.com/boyter/scc",
+    "official": "",
+    "tags": [
+      "代码统计",
+      "CLI",
+      "分析"
+    ],
+    "page": "https://kaibang.net/tools/scc.html"
+  },
+  {
+    "id": 284,
+    "name": "gitui",
+    "cat": "dev",
+    "desc": "终端里的 git 客户端，Rust 写的 TUI。",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "extrawurst/gitui",
+    "repo_url": "https://github.com/extrawurst/gitui",
+    "official": "",
+    "tags": [
+      "git",
+      "TUI",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/gitui.html"
+  },
+  {
+    "id": 285,
+    "name": "tig",
+    "cat": "dev",
+    "desc": "在终端里浏览 git 仓库历史。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "",
+    "repo_url": "",
+    "official": "https://jonas.github.io/tig/",
+    "tags": [
+      "git",
+      "TUI",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/tig.html"
+  },
+  {
+    "id": 286,
+    "name": "uv",
+    "cat": "dev",
+    "desc": "Python 包与环境管理器，Rust 编写。",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "astral-sh/uv",
+    "repo_url": "https://github.com/astral-sh/uv",
+    "official": "",
+    "tags": [
+      "包管理",
+      "Python",
+      "Rust"
+    ],
+    "page": "https://kaibang.net/tools/uv.html"
+  },
+  {
+    "id": 287,
+    "name": "pyenv",
+    "cat": "dev",
+    "desc": "一台机器装多个 Python 版本，随便切。",
+    "lang": "Shell",
+    "lic": "MIT",
+    "repo": "pyenv/pyenv",
+    "repo_url": "https://github.com/pyenv/pyenv",
+    "official": "",
+    "tags": [
+      "版本管理",
+      "Python",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/pyenv.html"
+  },
+  {
+    "id": 288,
+    "name": "nvm",
+    "cat": "dev",
+    "desc": "Node.js 多版本共存，一条命令切换。",
+    "lang": "Shell",
+    "lic": "MIT",
+    "repo": "nvm-sh/nvm",
+    "repo_url": "https://github.com/nvm-sh/nvm",
+    "official": "",
+    "tags": [
+      "版本管理",
+      "Node.js",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/nvm.html"
+  },
+  {
+    "id": 289,
+    "name": "asdf",
+    "cat": "dev",
+    "desc": "一个工具管所有运行时的版本。",
+    "lang": "Ruby",
+    "lic": "MIT",
+    "repo": "asdf-vm/asdf",
+    "repo_url": "https://github.com/asdf-vm/asdf",
+    "official": "",
+    "tags": [
+      "版本管理",
+      "多语言",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/asdf.html"
+  },
+  {
+    "id": 290,
+    "name": "direnv",
+    "cat": "dev",
+    "desc": "进目录自动加载环境变量。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "direnv/direnv",
+    "repo_url": "https://github.com/direnv/direnv",
+    "official": "",
+    "tags": [
+      "环境变量",
+      "CLI",
+      "Unix"
+    ],
+    "page": "https://kaibang.net/tools/direnv.html"
+  },
+  {
+    "id": 291,
+    "name": "pre-commit",
+    "cat": "dev",
+    "desc": "git 钩子框架，提交前跑一遍检查。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "pre-commit/pre-commit",
+    "repo_url": "https://github.com/pre-commit/pre-commit",
+    "official": "",
+    "tags": [
+      "git",
+      "钩子",
+      "质量"
+    ],
+    "page": "https://kaibang.net/tools/pre-commit.html"
+  },
+  {
+    "id": 292,
+    "name": "shellcheck",
+    "cat": "dev",
+    "desc": "静态分析 Shell 脚本，揪出潜在 bug。",
+    "lang": "Haskell",
+    "lic": "GPL-3.0",
+    "repo": "koalaman/shellcheck",
+    "repo_url": "https://github.com/koalaman/shellcheck",
+    "official": "",
+    "tags": [
+      "Shell",
+      "Lint",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/shellcheck.html"
+  },
+  {
+    "id": 293,
+    "name": "act",
+    "cat": "dev",
+    "desc": "在本地跑 GitHub Actions 工作流。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "nektos/act",
+    "repo_url": "https://github.com/nektos/act",
+    "official": "",
+    "tags": [
+      "CI/CD",
+      "GitHub Actions",
+      "本地"
+    ],
+    "page": "https://kaibang.net/tools/act.html"
+  },
+  {
+    "id": 294,
+    "name": "strace",
+    "cat": "dev",
+    "desc": "跟踪 Linux 系统调用，疑难问题看得清。",
+    "lang": "C",
+    "lic": "ISC",
+    "repo": "strace/strace",
+    "repo_url": "https://github.com/strace/strace",
+    "official": "",
+    "tags": [
+      "调试",
+      "系统调用",
+      "Linux"
+    ],
+    "page": "https://kaibang.net/tools/strace.html"
+  },
+  {
+    "id": 295,
+    "name": "valgrind",
+    "cat": "dev",
+    "desc": "查内存错误，顺带做性能分析。",
+    "lang": "C++",
+    "lic": "GPL-2.0",
+    "repo": "",
+    "repo_url": "",
+    "official": "https://valgrind.org/",
+    "tags": [
+      "调试",
+      "内存",
+      "分析"
+    ],
+    "page": "https://kaibang.net/tools/valgrind.html"
+  },
+  {
+    "id": 296,
+    "name": "GDB",
+    "cat": "dev",
+    "desc": "GNU 调试器，C/C++ 调试的标配。",
+    "lang": "C++",
+    "lic": "GPL-3.0",
+    "repo": "gdb",
+    "repo_url": "https://github.com/gdb",
+    "official": "",
+    "tags": [
+      "调试",
+      "C/C++",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/gdb.html"
+  },
+  {
+    "id": 297,
+    "name": "perf",
+    "cat": "dev",
+    "desc": "Linux 自带的性能分析器，靠硬件计数器采样。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "torvalds/linux",
+    "repo_url": "https://github.com/torvalds/linux",
+    "official": "",
+    "tags": [
+      "性能",
+      "分析",
+      "Linux"
+    ],
+    "page": "https://kaibang.net/tools/perf.html"
+  },
+  {
+    "id": 298,
+    "name": "fff",
+    "cat": "dev",
+    "desc": "模糊找文件，比 find 快得多。",
+    "lang": "C",
+    "lic": "GPL-3.0",
+    "repo": "dylanaraps/fff",
+    "repo_url": "https://github.com/dylanaraps/fff",
+    "official": "",
+    "tags": [
+      "文件查找",
+      "CLI",
+      "模糊匹配"
+    ],
+    "page": "https://kaibang.net/tools/fff.html"
+  },
+  {
+    "id": 299,
+    "name": "Chroma",
+    "cat": "ai",
+    "desc": "开源向量数据库，AI 应用里常见。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "chroma-core/chroma",
+    "repo_url": "https://github.com/chroma-core/chroma",
+    "official": "",
+    "tags": [
+      "向量库",
+      "RAG",
+      "AI"
+    ],
+    "page": "https://kaibang.net/tools/chroma.html"
+  },
+  {
+    "id": 300,
+    "name": "Weaviate",
+    "cat": "ai",
+    "desc": "云原生向量数据库，支持混合搜索。",
+    "lang": "Go",
+    "lic": "BSD-3-Clause",
+    "repo": "weaviate/weaviate",
+    "repo_url": "https://github.com/weaviate/weaviate",
+    "official": "",
+    "tags": [
+      "向量库",
+      "搜索",
+      "AI"
+    ],
+    "page": "https://kaibang.net/tools/weaviate.html"
+  },
+  {
+    "id": 301,
+    "name": "Milvus",
+    "cat": "ai",
+    "desc": "分布式向量数据库，检索十亿级向量。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "milvus-io/milvus",
+    "repo_url": "https://github.com/milvus-io/milvus",
+    "official": "",
+    "tags": [
+      "向量库",
+      "分布式",
+      "AI"
+    ],
+    "page": "https://kaibang.net/tools/milvus.html"
+  },
+  {
+    "id": 302,
+    "name": "FAISS",
+    "cat": "ai",
+    "desc": "Meta 开源的相似性搜索库，向量检索快。",
+    "lang": "C++",
+    "lic": "MIT",
+    "repo": "facebookresearch/faiss",
+    "repo_url": "https://github.com/facebookresearch/faiss",
+    "official": "",
+    "tags": [
+      "向量检索",
+      "搜索",
+      "库"
+    ],
+    "page": "https://kaibang.net/tools/faiss.html"
+  },
+  {
+    "id": 303,
+    "name": "PEFT",
+    "cat": "ai",
+    "desc": "参数高效微调库，LoRA 等方法都在。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "huggingface/peft",
+    "repo_url": "https://github.com/huggingface/peft",
+    "official": "",
+    "tags": [
+      "微调",
+      "LLM",
+      "库"
+    ],
+    "page": "https://kaibang.net/tools/peft.html"
+  },
+  {
+    "id": 304,
+    "name": "Axolotl",
+    "cat": "ai",
+    "desc": "LLM 微调框架，YAML 配置驱动训练。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "axolotl-ai-cloud/axolotl",
+    "repo_url": "https://github.com/axolotl-ai-cloud/axolotl",
+    "official": "",
+    "tags": [
+      "微调",
+      "LLM",
+      "训练"
+    ],
+    "page": "https://kaibang.net/tools/axolotl.html"
+  },
+  {
+    "id": 305,
+    "name": "Unsloth",
+    "cat": "ai",
+    "desc": "LLM 微调提速 2 倍，还省显存。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "unslothai/unsloth",
+    "repo_url": "https://github.com/unslothai/unsloth",
+    "official": "",
+    "tags": [
+      "微调",
+      "加速",
+      "LLM"
+    ],
+    "page": "https://kaibang.net/tools/unsloth.html"
+  },
+  {
+    "id": 306,
+    "name": "Cline",
+    "cat": "ai",
+    "desc": "VS Code 里的开源 AI 编码代理。",
+    "lang": "TypeScript",
+    "lic": "Apache-2.0",
+    "repo": "cline/cline",
+    "repo_url": "https://github.com/cline/cline",
+    "official": "",
+    "tags": [
+      "编码",
+      "Agent",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/cline.html"
+  },
+  {
+    "id": 307,
+    "name": "Aider",
+    "cat": "ai",
+    "desc": "终端里的 AI 编码助手，Git 原生。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "Aider-AI/aider",
+    "repo_url": "https://github.com/Aider-AI/aider",
+    "official": "",
+    "tags": [
+      "编码",
+      "终端",
+      "Git"
+    ],
+    "page": "https://kaibang.net/tools/aider.html"
+  },
+  {
+    "id": 308,
+    "name": "Open Interpreter",
+    "cat": "ai",
+    "desc": "让大模型在你电脑上跑代码。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "OpenInterpreter/open-interpreter",
+    "repo_url": "https://github.com/OpenInterpreter/open-interpreter",
+    "official": "",
+    "tags": [
+      "执行",
+      "代码",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/open-interpreter.html"
+  },
+  {
+    "id": 309,
+    "name": "CrewAI",
+    "cat": "ai",
+    "desc": "多 Agent 协作框架，像组一个 AI 团队。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "crewAIInc/crewAI",
+    "repo_url": "https://github.com/crewAIInc/crewAI",
+    "official": "",
+    "tags": [
+      "Agent",
+      "多智能体",
+      "框架"
+    ],
+    "page": "https://kaibang.net/tools/crewai.html"
+  },
+  {
+    "id": 310,
+    "name": "AutoGen",
+    "cat": "ai",
+    "desc": "微软出的多 Agent 对话框架。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "microsoft/autogen",
+    "repo_url": "https://github.com/microsoft/autogen",
+    "official": "",
+    "tags": [
+      "Agent",
+      "多智能体",
+      "微软"
+    ],
+    "page": "https://kaibang.net/tools/autogen.html"
+  },
+  {
+    "id": 311,
+    "name": "LangGraph",
+    "cat": "ai",
+    "desc": "LangChain 的状态图 Agent 框架。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "langchain-ai/langgraph",
+    "repo_url": "https://github.com/langchain-ai/langgraph",
+    "official": "",
+    "tags": [
+      "Agent",
+      "状态图",
+      "框架"
+    ],
+    "page": "https://kaibang.net/tools/langgraph.html"
+  },
+  {
+    "id": 312,
+    "name": "faster-whisper",
+    "cat": "ai",
+    "desc": "CTranslate2 加速的 Whisper，快 4 倍。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "SYSTRAN/faster-whisper",
+    "repo_url": "https://github.com/SYSTRAN/faster-whisper",
+    "official": "",
+    "tags": [
+      "语音转写",
+      "加速",
+      "Whisper"
+    ],
+    "page": "https://kaibang.net/tools/faster-whisper.html"
+  },
+  {
+    "id": 313,
+    "name": "LibreOffice Draw",
+    "cat": "design",
+    "desc": "LibreOffice 套件里的画图排版组件。",
+    "lang": "C++",
+    "lic": "GPL-3.0",
+    "repo": "LibreOffice/core",
+    "repo_url": "https://github.com/LibreOffice/core",
+    "official": "",
+    "tags": [
+      "画图",
+      "排版",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/libreoffice-draw.html"
+  },
+  {
+    "id": 314,
+    "name": "drawpile",
+    "cat": "design",
+    "desc": "开源协作绘画，多人同画一块画布。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "drawpile/Drawpile",
+    "repo_url": "https://github.com/drawpile/Drawpile",
+    "official": "",
+    "tags": [
+      "绘画",
+      "协作",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/drawpile.html"
+  },
+  {
+    "id": 315,
+    "name": "MyPaint",
+    "cat": "design",
+    "desc": "开源绘画工具，笔刷手感自然。",
+    "lang": "Python",
+    "lic": "GPL-3.0",
+    "repo": "mypaint/mypaint",
+    "repo_url": "https://github.com/mypaint/mypaint",
+    "official": "",
+    "tags": [
+      "绘画",
+      "笔刷",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/mypaint.html"
+  },
+  {
+    "id": 316,
+    "name": "Pinta",
+    "cat": "design",
+    "desc": "轻量位图编辑器，GIMP 的简化版。",
+    "lang": "C#",
+    "lic": "MIT",
+    "repo": "PintaProject/Pinta",
+    "repo_url": "https://github.com/PintaProject/Pinta",
+    "official": "",
+    "tags": [
+      "修图",
+      "轻量",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/pinta.html"
+  },
+  {
+    "id": 317,
+    "name": "Spline",
+    "cat": "design",
+    "desc": "浏览器里的 3D 设计工具，不写代码搭场景。",
+    "lang": "TypeScript",
+    "lic": "Proprietary",
+    "repo": "spline-dev/spline",
+    "repo_url": "https://github.com/spline-dev/spline",
+    "official": "https://spline.design/",
+    "tags": [
+      "3D",
+      "无代码",
+      "设计"
+    ],
+    "page": "https://kaibang.net/tools/spline.html"
+  },
+  {
+    "id": 318,
+    "name": "Lucidchart",
+    "cat": "design",
+    "desc": "企业常用的在线流程图、架构图工具。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "lucid/lucidchart",
+    "repo_url": "https://github.com/lucid/lucidchart",
+    "official": "https://www.lucidchart.com/",
+    "tags": [
+      "流程图",
+      "架构",
+      "企业"
+    ],
+    "page": "https://kaibang.net/tools/lucidchart.html"
+  },
+  {
+    "id": 319,
+    "name": "Creately",
+    "cat": "design",
+    "desc": "在线白板加流程图，团队实时共创。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "creately/creately",
+    "repo_url": "https://github.com/creately/creately",
+    "official": "https://creately.com/",
+    "tags": [
+      "白板",
+      "流程图",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/creately.html"
+  },
+  {
+    "id": 320,
+    "name": "SmartDraw",
+    "cat": "design",
+    "desc": "模板驱动的在线图表、流程图工具。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "smartdraw/smartdraw",
+    "repo_url": "https://github.com/smartdraw/smartdraw",
+    "official": "https://www.smartdraw.com/",
+    "tags": [
+      "图表",
+      "流程图",
+      "模板"
+    ],
+    "page": "https://kaibang.net/tools/smartdraw.html"
+  },
+  {
+    "id": 321,
+    "name": "Prezi",
+    "cat": "design",
+    "desc": "缩放画布做非线性演示，不按页翻。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "prezi/prezi",
+    "repo_url": "https://github.com/prezi/prezi",
+    "official": "https://prezi.com/",
+    "tags": [
+      "演示",
+      "动画",
+      "非线性"
+    ],
+    "page": "https://kaibang.net/tools/prezi.html"
+  },
+  {
+    "id": 322,
+    "name": "Shortcut",
+    "cat": "prod",
+    "desc": "面向工程团队的现代 issue 跟踪工具。",
+    "lang": "TypeScript",
+    "lic": "Proprietary",
+    "repo": "shortcut/shortcut",
+    "repo_url": "https://github.com/shortcut/shortcut",
+    "official": "https://shortcut.com/",
+    "tags": [
+      "issue",
+      "工程",
+      "跟踪"
+    ],
+    "page": "https://kaibang.net/tools/shortcut.html"
+  },
+  {
+    "id": 323,
+    "name": "Height",
+    "cat": "prod",
+    "desc": "工程项目管理，issue 和文档一体。",
+    "lang": "TypeScript",
+    "lic": "Proprietary",
+    "repo": "height/height",
+    "repo_url": "https://github.com/height/height",
+    "official": "https://height.app/",
+    "tags": [
+      "工程",
+      "issue",
+      "文档"
+    ],
+    "page": "https://kaibang.net/tools/height.html"
+  },
+  {
+    "id": 324,
+    "name": "Wrike",
+    "cat": "prod",
+    "desc": "面向中大型团队的项目管理与自动化。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "wrike/wrike",
+    "repo_url": "https://github.com/wrike/wrike",
+    "official": "https://www.wrike.com/",
+    "tags": [
+      "项目管理",
+      "自动化",
+      "企业"
+    ],
+    "page": "https://kaibang.net/tools/wrike.html"
+  },
+  {
+    "id": 325,
+    "name": "Motion",
+    "cat": "prod",
+    "desc": "AI 自动排任务、排会议的工具。",
+    "lang": "Swift",
+    "lic": "Proprietary",
+    "repo": "motionapp/motion",
+    "repo_url": "https://github.com/motionapp/motion",
+    "official": "https://www.motionapp.com/",
+    "tags": [
+      "排期",
+      "AI",
+      "生产力"
+    ],
+    "page": "https://kaibang.net/tools/motion.html"
+  },
+  {
+    "id": 326,
+    "name": "Productboard",
+    "cat": "prod",
+    "desc": "产品团队管需求、定路线图的工具。",
+    "lang": "JavaScript",
+    "lic": "Proprietary",
+    "repo": "productboard/productboard",
+    "repo_url": "https://github.com/productboard/productboard",
+    "official": "https://www.productboard.com/",
+    "tags": [
+      "产品",
+      "路线图",
+      "需求"
+    ],
+    "page": "https://kaibang.net/tools/productboard.html"
+  },
+  {
+    "id": 327,
+    "name": "Focalboard",
+    "cat": "prod",
+    "desc": "Mattermost 出品的开源看板工具。",
+    "lang": "Go",
+    "lic": "AGPL-3.0",
+    "repo": "mattermost/focalboard",
+    "repo_url": "https://github.com/mattermost/focalboard",
+    "official": "",
+    "tags": [
+      "看板",
+      "开源",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/focalboard.html"
+  },
+  {
+    "id": 328,
+    "name": "Taiga",
+    "cat": "prod",
+    "desc": "Scrum 和看板都支持的开源敏捷工具。",
+    "lang": "Python",
+    "lic": "MPL-2.0",
+    "repo": "taigaio/taiga-back",
+    "repo_url": "https://github.com/taigaio/taiga-back",
+    "official": "",
+    "tags": [
+      "敏捷",
+      "看板",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/taiga.html"
+  },
+  {
+    "id": 329,
+    "name": "rsync",
+    "cat": "sys",
+    "desc": "只传差异的文件同步工具。",
+    "lang": "C",
+    "lic": "GPL-3.0",
+    "repo": "WayneD/rsync",
+    "repo_url": "https://github.com/WayneD/rsync",
+    "official": "",
+    "tags": [
+      "同步",
+      "传输",
+      "增量"
+    ],
+    "page": "https://kaibang.net/tools/rsync.html"
+  },
+  {
+    "id": 330,
+    "name": "LVM",
+    "cat": "sys",
+    "desc": "Linux 的逻辑卷层，磁盘伸缩灵活。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "lvmteam/lvm2",
+    "repo_url": "https://github.com/lvmteam/lvm2",
+    "official": "",
+    "tags": [
+      "磁盘",
+      "卷管理",
+      "Linux"
+    ],
+    "page": "https://kaibang.net/tools/lvm.html"
+  },
+  {
+    "id": 331,
+    "name": "libbpf",
+    "cat": "sys",
+    "desc": "eBPF 的核心用户态库。",
+    "lang": "C",
+    "lic": "LGPL-2.1",
+    "repo": "libbpf/libbpf",
+    "repo_url": "https://github.com/libbpf/libbpf",
+    "official": "",
+    "tags": [
+      "eBPF",
+      "内核",
+      "可观测"
+    ],
+    "page": "https://kaibang.net/tools/libbpf.html"
+  },
+  {
+    "id": 332,
+    "name": "procps",
+    "cat": "sys",
+    "desc": "ps、top、free 的来源，进程工具集。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "procps-ng/procps",
+    "repo_url": "https://github.com/procps-ng/procps",
+    "official": "",
+    "tags": [
+      "进程",
+      "监控",
+      "工具集"
+    ],
+    "page": "https://kaibang.net/tools/procps.html"
+  },
+  {
+    "id": 333,
+    "name": "sysstat",
+    "cat": "sys",
+    "desc": "sar、iostat 等性能统计工具集。",
+    "lang": "C",
+    "lic": "LGPL-2.1",
+    "repo": "sysstat/sysstat",
+    "repo_url": "https://github.com/sysstat/sysstat",
+    "official": "",
+    "tags": [
+      "性能",
+      "统计",
+      "监控"
+    ],
+    "page": "https://kaibang.net/tools/sysstat.html"
+  },
+  {
+    "id": 334,
+    "name": "dmesg",
+    "cat": "sys",
+    "desc": "读内核环形缓冲区的日志。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "util-linux/util-linux",
+    "repo_url": "https://github.com/util-linux/util-linux",
+    "official": "",
+    "tags": [
+      "内核",
+      "日志",
+      "调试"
+    ],
+    "page": "https://kaibang.net/tools/dmesg.html"
+  },
+  {
+    "id": 335,
+    "name": "ltrace",
+    "cat": "sys",
+    "desc": "跟踪库函数调用，strace 的搭档。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "",
+    "repo_url": "",
+    "official": "https://ltrace.org/",
+    "tags": [
+      "调试",
+      "库调用",
+      "跟踪"
+    ],
+    "page": "https://kaibang.net/tools/ltrace.html"
+  },
+  {
+    "id": 336,
+    "name": "lsof",
+    "cat": "sys",
+    "desc": "谁占了端口、锁了文件，列给你看。",
+    "lang": "C",
+    "lic": "BSD",
+    "repo": "lsof-org/lsof",
+    "repo_url": "https://github.com/lsof-org/lsof",
+    "official": "",
+    "tags": [
+      "诊断",
+      "端口",
+      "文件"
+    ],
+    "page": "https://kaibang.net/tools/lsof.html"
+  },
+  {
+    "id": 337,
+    "name": "inotify-tools",
+    "cat": "sys",
+    "desc": "基于 inotify 的文件变化监控。",
+    "lang": "C",
+    "lic": "GPL-3.0",
+    "repo": "inotify-tools/inotify-tools",
+    "repo_url": "https://github.com/inotify-tools/inotify-tools",
+    "official": "",
+    "tags": [
+      "文件监控",
+      "事件",
+      "自动化"
+    ],
+    "page": "https://kaibang.net/tools/inotify-tools.html"
+  },
+  {
+    "id": 338,
+    "name": "btrfs-progs",
+    "cat": "sys",
+    "desc": "创建与管理 Btrfs 的工具集。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "kdave/btrfs-progs",
+    "repo_url": "https://github.com/kdave/btrfs-progs",
+    "official": "",
+    "tags": [
+      "文件系统",
+      "Btrfs",
+      "管理"
+    ],
+    "page": "https://kaibang.net/tools/btrfs-progs.html"
+  },
+  {
+    "id": 339,
+    "name": "mtr",
+    "cat": "net",
+    "desc": "跟踪路径，持续盯每跳。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "",
+    "repo_url": "",
+    "official": "https://www.bitwizard.nl/mtr/",
+    "tags": [
+      "路径",
+      "监控",
+      "丢包"
+    ],
+    "page": "https://kaibang.net/tools/mtr.html"
+  },
+  {
+    "id": 340,
+    "name": "socat",
+    "cat": "net",
+    "desc": "netcat 加强版，双向转发随便接。",
+    "lang": "C",
+    "lic": "GPL-3.0",
+    "repo": "",
+    "repo_url": "",
+    "official": "http://www.dest-unreach.org/socat/",
+    "tags": [
+      "转发",
+      "多协议",
+      "调试"
+    ],
+    "page": "https://kaibang.net/tools/socat.html"
+  },
+  {
+    "id": 341,
+    "name": "ethtool",
+    "cat": "net",
+    "desc": "网卡参数查看与设置。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "ethtool/ethtool",
+    "repo_url": "https://github.com/ethtool/ethtool",
+    "official": "",
+    "tags": [
+      "网卡",
+      "诊断",
+      "Linux"
+    ],
+    "page": "https://kaibang.net/tools/ethtool.html"
+  },
+  {
+    "id": 342,
+    "name": "fping",
+    "cat": "net",
+    "desc": "一次并行 ping 一批主机。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "schweikert/fping",
+    "repo_url": "https://github.com/schweikert/fping",
+    "official": "",
+    "tags": [
+      "ping",
+      "并行",
+      "检测"
+    ],
+    "page": "https://kaibang.net/tools/fping.html"
+  },
+  {
+    "id": 343,
+    "name": "ZeroTier",
+    "cat": "net",
+    "desc": "把分散设备拉进同一个虚拟 LAN。",
+    "lang": "C++",
+    "lic": "GPL-2.0",
+    "repo": "zerotier/ZeroTierOne",
+    "repo_url": "https://github.com/zerotier/ZeroTierOne",
+    "official": "",
+    "tags": [
+      "组网",
+      "虚拟LAN",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/zerotier.html"
+  },
+  {
+    "id": 344,
+    "name": "Headscale",
+    "cat": "net",
+    "desc": "自建 WireGuard 控制平面，告别官方云。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "juanfont/headscale",
+    "repo_url": "https://github.com/juanfont/headscale",
+    "official": "",
+    "tags": [
+      "VPN",
+      "WireGuard",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/headscale.html"
+  },
+  {
+    "id": 345,
+    "name": "net-tools",
+    "cat": "net",
+    "desc": "ifconfig、netstat 那套老工具。",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "",
+    "repo_url": "",
+    "official": "https://sourceforge.net/projects/net-tools/",
+    "tags": [
+      "网络",
+      "工具集",
+      "传统"
+    ],
+    "page": "https://kaibang.net/tools/net-tools.html"
+  },
+  {
+    "id": 346,
+    "name": "LMMS",
+    "cat": "media",
+    "desc": "开源 DAW，做电子音乐。",
+    "lang": "C++",
+    "lic": "GPL-3.0",
+    "repo": "LMMS/lmms",
+    "repo_url": "https://github.com/LMMS/lmms",
+    "official": "",
+    "tags": [
+      "音乐",
+      "DAW",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/lmms.html"
+  },
+  {
+    "id": 347,
+    "name": "MuseScore",
+    "cat": "media",
+    "desc": "开源的五线谱编辑与播放。",
+    "lang": "C++",
+    "lic": "GPL-3.0",
+    "repo": "MuseScore/MuseScore",
+    "repo_url": "https://github.com/MuseScore/MuseScore",
+    "official": "",
+    "tags": [
+      "乐谱",
+      "记谱",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/musescore.html"
+  },
+  {
+    "id": 348,
+    "name": "TuxGuitar",
+    "cat": "media",
+    "desc": "开源的吉他六线谱编辑器。",
+    "lang": "Java",
+    "lic": "GPL-2.0",
+    "repo": "",
+    "repo_url": "",
+    "official": "https://tuxguitar.com/",
+    "tags": [
+      "吉他",
+      "六线谱",
+      "编辑"
+    ],
+    "page": "https://kaibang.net/tools/tuxguitar.html"
+  },
+  {
+    "id": 349,
+    "name": "REAPER",
+    "cat": "media",
+    "desc": "轻快的专业 DAW，扩展性好。",
+    "lang": "C++",
+    "lic": "Proprietary",
+    "repo": "cockos/reaper",
+    "repo_url": "https://github.com/cockos/reaper",
+    "official": "https://www.reaper.fm/",
+    "tags": [
+      "音频",
+      "DAW",
+      "专业"
+    ],
+    "page": "https://kaibang.net/tools/reaper.html"
+  },
+  {
+    "id": 350,
+    "name": "GarageBand",
+    "cat": "media",
+    "desc": "Apple 自家入门 DAW。",
+    "lang": "Objective-C",
+    "lic": "Proprietary",
+    "repo": "apple/GarageBand",
+    "repo_url": "https://github.com/apple/GarageBand",
+    "official": "https://www.apple.com/mac/garageband/",
+    "tags": [
+      "音乐",
+      "入门",
+      "Apple"
+    ],
+    "page": "https://kaibang.net/tools/garageband.html"
+  },
+  {
+    "id": 351,
+    "name": "Logic Pro",
+    "cat": "media",
+    "desc": "Apple 的专业 DAW。",
+    "lang": "Swift",
+    "lic": "Proprietary",
+    "repo": "apple/Logic-Pro",
+    "repo_url": "https://github.com/apple/Logic-Pro",
+    "official": "https://www.apple.com/logic-pro/",
+    "tags": [
+      "音乐",
+      "DAW",
+      "专业"
+    ],
+    "page": "https://kaibang.net/tools/logic-pro.html"
+  },
+  {
+    "id": 352,
+    "name": "Piper",
+    "cat": "media",
+    "desc": "跑得轻的本地 TTS，多语言离线。",
+    "lang": "C++",
+    "lic": "MIT",
+    "repo": "rhasspy/piper",
+    "repo_url": "https://github.com/rhasspy/piper",
+    "official": "",
+    "tags": [
+      "TTS",
+      "语音",
+      "本地"
+    ],
+    "page": "https://kaibang.net/tools/piper.html"
+  },
+  {
+    "id": 353,
+    "name": "Matterbridge",
+    "cat": "media",
+    "desc": "把各家 IM 串起来的聊天桥。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "42wim/matterbridge",
+    "repo_url": "https://github.com/42wim/matterbridge",
+    "official": "",
+    "tags": [
+      "聊天",
+      "桥接",
+      "多平台"
+    ],
+    "page": "https://kaibang.net/tools/matterbridge.html"
+  },
+  {
+    "id": 354,
+    "name": "Podman",
+    "cat": "host",
+    "desc": "无守护进程，兼容 Docker 的容器引擎。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "containers/podman",
+    "repo_url": "https://github.com/containers/podman",
+    "official": "",
+    "tags": [
+      "容器",
+      "无守护",
+      "rootless"
+    ],
+    "page": "https://kaibang.net/tools/podman.html"
+  },
+  {
+    "id": 355,
+    "name": "LXD",
+    "cat": "host",
+    "desc": "Canonical 的系统容器与虚拟机管理。",
+    "lang": "Go",
+    "lic": "LGPL-3.0",
+    "repo": "canonical/lxd",
+    "repo_url": "https://github.com/canonical/lxd",
+    "official": "",
+    "tags": [
+      "容器",
+      "虚拟化",
+      "集群"
+    ],
+    "page": "https://kaibang.net/tools/lxd.html"
+  },
+  {
+    "id": 356,
+    "name": "Incus",
+    "cat": "host",
+    "desc": "LXD 的社区分支，社区共治。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "lxc/incus",
+    "repo_url": "https://github.com/lxc/incus",
+    "official": "",
+    "tags": [
+      "容器",
+      "社区",
+      "去中心化"
+    ],
+    "page": "https://kaibang.net/tools/incus.html"
+  },
+  {
+    "id": 357,
+    "name": "Proxmox",
+    "cat": "host",
+    "desc": "KVM 加 LXC 的开源虚拟化平台。",
+    "lang": "Perl",
+    "lic": "AGPL-3.0",
+    "repo": "proxmox/pve-manager",
+    "repo_url": "https://github.com/proxmox/pve-manager",
+    "official": "",
+    "tags": [
+      "虚拟化",
+      "KVM",
+      "集群"
+    ],
+    "page": "https://kaibang.net/tools/proxmox.html"
+  },
+  {
+    "id": 358,
+    "name": "Cockpit",
+    "cat": "host",
+    "desc": "浏览器里管 Linux 服务器。",
+    "lang": "TypeScript",
+    "lic": "LGPL-2.1",
+    "repo": "cockpit-project/cockpit",
+    "repo_url": "https://github.com/cockpit-project/cockpit",
+    "official": "",
+    "tags": [
+      "服务器",
+      "Web管理",
+      "监控"
+    ],
+    "page": "https://kaibang.net/tools/cockpit.html"
+  },
+  {
+    "id": 359,
+    "name": "Webmin",
+    "cat": "host",
+    "desc": "老资格的 Linux Web 管理面板。",
+    "lang": "Perl",
+    "lic": "GPL-2.0",
+    "repo": "webmin/webmin",
+    "repo_url": "https://github.com/webmin/webmin",
+    "official": "",
+    "tags": [
+      "Web管理",
+      "面板",
+      "经典"
+    ],
+    "page": "https://kaibang.net/tools/webmin.html"
+  },
+  {
+    "id": 360,
+    "name": "AppFlowy",
+    "cat": "prod",
+    "desc": "本地优先的开源 Notion 替代，文档、数据库与协作都在",
+    "lang": "Rust",
+    "lic": "AGPL-3.0",
+    "repo": "AppFlowy-IO/AppFlowy",
+    "repo_url": "https://github.com/AppFlowy-IO/AppFlowy",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/appflowy.html"
+  },
+  {
+    "id": 361,
+    "name": "AFFiNE",
+    "cat": "prod",
+    "desc": "开源 Notion 替代，文档与无限白板一体",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "toeverything/AFFiNE",
+    "repo_url": "https://github.com/toeverything/AFFiNE",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/affine.html"
+  },
+  {
+    "id": 362,
+    "name": "SiYuan",
+    "cat": "prod",
+    "desc": "思源笔记，本地优先的双链块级知识库",
+    "lang": "Go",
+    "lic": "AGPL-3.0",
+    "repo": "siyuan-note/siyuan",
+    "repo_url": "https://github.com/siyuan-note/siyuan",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/siyuan.html"
+  },
+  {
+    "id": 363,
+    "name": "Anytype",
+    "cat": "prod",
+    "desc": "本地优先、端到端加密的知识管理与协作空间",
+    "lang": "Go",
+    "lic": "GPL-3.0",
+    "repo": "anyproto/anytype-heart",
+    "repo_url": "https://github.com/anyproto/anytype-heart",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/anytype.html"
+  },
+  {
+    "id": 364,
+    "name": "Standard Notes",
+    "cat": "prod",
+    "desc": "端到端加密、隐私优先的笔记应用",
+    "lang": "TypeScript",
+    "lic": "GPL-3.0",
+    "repo": "standardnotes/app",
+    "repo_url": "https://github.com/standardnotes/app",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/standard-notes.html"
+  },
+  {
+    "id": 365,
+    "name": "Notesnook",
+    "cat": "prod",
+    "desc": "端到端加密的跨平台笔记应用",
+    "lang": "TypeScript",
+    "lic": "GPL-3.0",
+    "repo": "streetwriters/notesnook",
+    "repo_url": "https://github.com/streetwriters/notesnook",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/notesnook.html"
+  },
+  {
+    "id": 366,
+    "name": "Vikunja",
+    "cat": "prod",
+    "desc": "开源 Todoist 替代，任务与项目管理",
+    "lang": "Go",
+    "lic": "AGPL-3.0",
+    "repo": "go-vikunja/vikunja",
+    "repo_url": "https://github.com/go-vikunja/vikunja",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/vikunja.html"
+  },
+  {
+    "id": 367,
+    "name": "Timewarrior",
+    "cat": "prod",
+    "desc": "命令行时间追踪工具",
+    "lang": "Cpp",
+    "lic": "MIT",
+    "repo": "GothenburgBitFactory/timewarrior",
+    "repo_url": "https://github.com/GothenburgBitFactory/timewarrior",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/timewarrior.html"
+  },
+  {
+    "id": 368,
+    "name": "Kimai",
+    "cat": "prod",
+    "desc": "开源时间追踪与项目记账",
+    "lang": "PHP",
+    "lic": "MIT",
+    "repo": "kimai/kimai",
+    "repo_url": "https://github.com/kimai/kimai",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/kimai.html"
+  },
+  {
+    "id": 369,
+    "name": "Grocy",
+    "cat": "prod",
+    "desc": "自托管家庭库存与杂货管理",
+    "lang": "PHP",
+    "lic": "MIT",
+    "repo": "grocy/grocy",
+    "repo_url": "https://github.com/grocy/grocy",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/grocy.html"
+  },
+  {
+    "id": 370,
+    "name": "Homarr",
+    "cat": "prod",
+    "desc": "自托管服务仪表盘与导航",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "homarr-labs/homarr",
+    "repo_url": "https://github.com/homarr-labs/homarr",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/homarr.html"
+  },
+  {
+    "id": 371,
+    "name": "Kutt",
+    "cat": "prod",
+    "desc": "自托管短链接服务",
+    "lang": "JavaScript",
+    "lic": "MIT",
+    "repo": "thedevs-network/kutt",
+    "repo_url": "https://github.com/thedevs-network/kutt",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/kutt.html"
+  },
+  {
+    "id": 372,
+    "name": "HedgeDoc",
+    "cat": "prod",
+    "desc": "自托管协作 Markdown 笔记",
+    "lang": "TypeScript",
+    "lic": "AGPL-3.0",
+    "repo": "hedgedoc/hedgedoc",
+    "repo_url": "https://github.com/hedgedoc/hedgedoc",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/hedgedoc.html"
+  },
+  {
+    "id": 373,
+    "name": "Outline",
+    "cat": "prod",
+    "desc": "自托管团队协作知识库",
+    "lang": "TypeScript",
+    "lic": "BSD-3-Clause",
+    "repo": "outline/outline",
+    "repo_url": "https://github.com/outline/outline",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/outline.html"
+  },
+  {
+    "id": 374,
+    "name": "Docmost",
+    "cat": "prod",
+    "desc": "开源 Confluence/Notion 替代",
+    "lang": "TypeScript",
+    "lic": "AGPL-3.0",
+    "repo": "docmost/docmost",
+    "repo_url": "https://github.com/docmost/docmost",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/docmost.html"
+  },
+  {
+    "id": 375,
+    "name": "Appwrite",
+    "cat": "prod",
+    "desc": "开源后端即服务平台",
+    "lang": "TypeScript",
+    "lic": "BSD-3-Clause",
+    "repo": "appwrite/appwrite",
+    "repo_url": "https://github.com/appwrite/appwrite",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/appwrite.html"
+  },
+  {
+    "id": 376,
+    "name": "Pocketbase",
+    "cat": "prod",
+    "desc": "单个文件就是一个后端，自带 SQLite",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "pocketbase/pocketbase",
+    "repo_url": "https://github.com/pocketbase/pocketbase",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/pocketbase.html"
+  },
+  {
+    "id": 377,
+    "name": "Supabase",
+    "cat": "prod",
+    "desc": "开源的 Firebase 替代，底座是 Postgres",
+    "lang": "TypeScript",
+    "lic": "Apache-2.0",
+    "repo": "supabase/supabase",
+    "repo_url": "https://github.com/supabase/supabase",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/supabase.html"
+  },
+  {
+    "id": 378,
+    "name": "Mailcow",
+    "cat": "prod",
+    "desc": "一整套自托管邮件服务器方案",
+    "lang": "Shell",
+    "lic": "GPL-3.0",
+    "repo": "mailcow/mailcow-dockerized",
+    "repo_url": "https://github.com/mailcow/mailcow-dockerized",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/mailcow.html"
+  },
+  {
+    "id": 379,
+    "name": "Mautic",
+    "cat": "prod",
+    "desc": "开源的营销自动化平台",
+    "lang": "PHP",
+    "lic": "GPL-3.0",
+    "repo": "mautic/mautic",
+    "repo_url": "https://github.com/mautic/mautic",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/mautic.html"
+  },
+  {
+    "id": 380,
+    "name": "SuiteCRM",
+    "cat": "prod",
+    "desc": "开源 CRM，客户关系管理系统",
+    "lang": "PHP",
+    "lic": "AGPL-3.0",
+    "repo": "SuiteCRM/SuiteCRM",
+    "repo_url": "https://github.com/SuiteCRM/SuiteCRM",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/suitecrm.html"
+  },
+  {
+    "id": 381,
+    "name": "ERPNext",
+    "cat": "prod",
+    "desc": "开源企业资源计划（ERP）系统",
+    "lang": "Python",
+    "lic": "GPL-3.0",
+    "repo": "frappe/erpnext",
+    "repo_url": "https://github.com/frappe/erpnext",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/erpnext.html"
+  },
+  {
+    "id": 382,
+    "name": "Celluloid",
+    "cat": "media",
+    "desc": "基于 mpv 的 GNOME 原生播放器",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "celluloid-player/celluloid",
+    "repo_url": "https://github.com/celluloid-player/celluloid",
+    "official": "",
+    "tags": [
+      "媒体",
+      "播放",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/celluloid.html"
+  },
+  {
+    "id": 383,
+    "name": "SMPlayer",
+    "cat": "media",
+    "desc": "老牌跨平台全能播放器",
+    "lang": "CPP",
+    "lic": "GPL-2.0",
+    "repo": "smplayer-dev/smplayer",
+    "repo_url": "https://github.com/smplayer-dev/smplayer",
+    "official": "",
+    "tags": [
+      "媒体",
+      "播放",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/smplayer.html"
+  },
+  {
+    "id": 384,
+    "name": "Helm",
+    "cat": "media",
+    "desc": "开源合成器兼音频工作站",
+    "lang": "CPP",
+    "lic": "BSD-3-Clause",
+    "repo": "mtytel/helm",
+    "repo_url": "https://github.com/mtytel/helm",
+    "official": "",
+    "tags": [
+      "媒体",
+      "播放",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/helm.html"
+  },
+  {
+    "id": 385,
+    "name": "Surge",
+    "cat": "media",
+    "desc": "开源软件合成器",
+    "lang": "CPP",
+    "lic": "GPL-3.0",
+    "repo": "surge-synthesizer/surge",
+    "repo_url": "https://github.com/surge-synthesizer/surge",
+    "official": "",
+    "tags": [
+      "媒体",
+      "播放",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/surge.html"
+  },
+  {
+    "id": 386,
+    "name": "Mixxx",
+    "cat": "media",
+    "desc": "开源的 DJ 混音软件",
+    "lang": "CPP",
+    "lic": "GPL-2.0",
+    "repo": "mixxxdj/mixxx",
+    "repo_url": "https://github.com/mixxxdj/mixxx",
+    "official": "",
+    "tags": [
+      "媒体",
+      "播放",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/mixxx.html"
+  },
+  {
+    "id": 387,
+    "name": "Nomacs",
+    "cat": "media",
+    "desc": "轻快的开源图像查看器",
+    "lang": "CPP",
+    "lic": "GPL-2.0",
+    "repo": "nomacs/nomacs",
+    "repo_url": "https://github.com/nomacs/nomacs",
+    "official": "",
+    "tags": [
+      "媒体",
+      "播放",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/nomacs.html"
+  },
+  {
+    "id": 388,
+    "name": "KeePassXC",
+    "cat": "net",
+    "desc": "开源跨平台的密码管理器",
+    "lang": "CPP",
+    "lic": "GPL-2.0",
+    "repo": "keepassxreboot/keepassxc",
+    "repo_url": "https://github.com/keepassxreboot/keepassxc",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/keepassxc.html"
+  },
+  {
+    "id": 389,
+    "name": "KeePass",
+    "cat": "net",
+    "desc": "经典老牌开源密码管理器",
+    "lang": "CPP",
+    "lic": "GPL-2.0",
+    "repo": "keepassx/keepassx",
+    "repo_url": "https://github.com/keepassx/keepassx",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/keepass.html"
+  },
+  {
+    "id": 390,
+    "name": "Vaultwarden",
+    "cat": "net",
+    "desc": "轻量的 Bitwarden 兼容服务端",
+    "lang": "Rust",
+    "lic": "AGPL-3.0",
+    "repo": "dani-garcia/vaultwarden",
+    "repo_url": "https://github.com/dani-garcia/vaultwarden",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/vaultwarden.html"
+  },
+  {
+    "id": 391,
+    "name": "Gophish",
+    "cat": "net",
+    "desc": "开源钓鱼演练框架",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "gophish/gophish",
+    "repo_url": "https://github.com/gophish/gophish",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/gophish.html"
+  },
+  {
+    "id": 392,
+    "name": "Metasploit",
+    "cat": "net",
+    "desc": "开源渗透测试框架",
+    "lang": "Ruby",
+    "lic": "BSD-3-Clause",
+    "repo": "rapid7/metasploit-framework",
+    "repo_url": "https://github.com/rapid7/metasploit-framework",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/metasploit.html"
+  },
+  {
+    "id": 393,
+    "name": "OWASP ZAP",
+    "cat": "net",
+    "desc": "开源 Web 应用安全扫描器",
+    "lang": "Java",
+    "lic": "Apache-2.0",
+    "repo": "zaproxy/zaproxy",
+    "repo_url": "https://github.com/zaproxy/zaproxy",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/owasp-zap.html"
+  },
+  {
+    "id": 394,
+    "name": "Nikto",
+    "cat": "net",
+    "desc": "Web 服务器漏洞扫描器",
+    "lang": "Perl",
+    "lic": "GPL-2.0",
+    "repo": "sullo/nikto",
+    "repo_url": "https://github.com/sullo/nikto",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/nikto.html"
+  },
+  {
+    "id": 395,
+    "name": "OpenVAS",
+    "cat": "net",
+    "desc": "开源的漏洞评估系统",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "greenbone/gvmd",
+    "repo_url": "https://github.com/greenbone/gvmd",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/openvas.html"
+  },
+  {
+    "id": 396,
+    "name": "Suricata",
+    "cat": "net",
+    "desc": "高性能网络 IDS/IPS",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "OISF/suricata",
+    "repo_url": "https://github.com/OISF/suricata",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/suricata.html"
+  },
+  {
+    "id": 397,
+    "name": "Snort",
+    "cat": "net",
+    "desc": "经典网络入侵检测系统",
+    "lang": "CPP",
+    "lic": "GPL-2.0",
+    "repo": "snort3/snort3",
+    "repo_url": "https://github.com/snort3/snort3",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/snort.html"
+  },
+  {
+    "id": 398,
+    "name": "AdGuard Home",
+    "cat": "net",
+    "desc": "自托管 DNS 广告过滤",
+    "lang": "Go",
+    "lic": "GPL-3.0",
+    "repo": "AdguardTeam/AdGuardHome",
+    "repo_url": "https://github.com/AdguardTeam/AdGuardHome",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/adguard-home.html"
+  },
+  {
+    "id": 399,
+    "name": "Pi-hole",
+    "cat": "net",
+    "desc": "自托管 DNS 广告拦截",
+    "lang": "Shell",
+    "lic": "EUPL-1.2",
+    "repo": "pi-hole/pi-hole",
+    "repo_url": "https://github.com/pi-hole/pi-hole",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/pi-hole.html"
+  },
+  {
+    "id": 400,
+    "name": "blocky",
+    "cat": "net",
+    "desc": "自托管 DNS 代理与广告过滤",
+    "lang": "Go",
+    "lic": "GPL-3.0",
+    "repo": "0xERR0R/blocky",
+    "repo_url": "https://github.com/0xERR0R/blocky",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/blocky.html"
+  },
+  {
+    "id": 401,
+    "name": "mitmproxy",
+    "cat": "net",
+    "desc": "交互式 HTTP 调试代理",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "mitmproxy/mitmproxy",
+    "repo_url": "https://github.com/mitmproxy/mitmproxy",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/mitmproxy.html"
+  },
+  {
+    "id": 402,
+    "name": "OpenWrt",
+    "cat": "net",
+    "desc": "开源路由器操作系统",
+    "lang": "Shell",
+    "lic": "GPL-2.0",
+    "repo": "openwrt/openwrt",
+    "repo_url": "https://github.com/openwrt/openwrt",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/openwrt.html"
+  },
+  {
+    "id": 403,
+    "name": "Ranger",
+    "cat": "sys",
+    "desc": "终端文件管理器",
+    "lang": "Python",
+    "lic": "GPL-3.0",
+    "repo": "ranger/ranger",
+    "repo_url": "https://github.com/ranger/ranger",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/ranger.html"
+  },
+  {
+    "id": 404,
+    "name": "Lf",
+    "cat": "sys",
+    "desc": "快速终端文件管理器",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "gokcehan/lf",
+    "repo_url": "https://github.com/gokcehan/lf",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/lf.html"
+  },
+  {
+    "id": 405,
+    "name": "Gdu",
+    "cat": "sys",
+    "desc": "快速磁盘使用分析工具",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "dundee/gdu",
+    "repo_url": "https://github.com/dundee/gdu",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/gdu.html"
+  },
+  {
+    "id": 406,
+    "name": "Bottom",
+    "cat": "sys",
+    "desc": "跨平台图形化系统监控",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "ClementTsang/bottom",
+    "repo_url": "https://github.com/ClementTsang/bottom",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/bottom.html"
+  },
+  {
+    "id": 407,
+    "name": "vnStat",
+    "cat": "sys",
+    "desc": "网络流量统计工具",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "vergoh/vnstat",
+    "repo_url": "https://github.com/vergoh/vnstat",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/vnstat.html"
+  },
+  {
+    "id": 408,
+    "name": "LibreSpeed",
+    "cat": "sys",
+    "desc": "自托管开源网速测试",
+    "lang": "Go",
+    "lic": "LGPL-3.0",
+    "repo": "librespeed/speedtest",
+    "repo_url": "https://github.com/librespeed/speedtest",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/librespeed.html"
+  },
+  {
+    "id": 409,
+    "name": "Neofetch",
+    "cat": "sys",
+    "desc": "系统信息展示工具",
+    "lang": "Shell",
+    "lic": "MIT",
+    "repo": "dylanaraps/neofetch",
+    "repo_url": "https://github.com/dylanaraps/neofetch",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/neofetch.html"
+  },
+  {
+    "id": 410,
+    "name": "Fastfetch",
+    "cat": "sys",
+    "desc": "neofetch 的 C 语言重写",
+    "lang": "C",
+    "lic": "MIT",
+    "repo": "fastfetch-cli/fastfetch",
+    "repo_url": "https://github.com/fastfetch-cli/fastfetch",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/fastfetch.html"
+  },
+  {
+    "id": 411,
+    "name": "Gotop",
+    "cat": "sys",
+    "desc": "终端图形化系统监控",
+    "lang": "Go",
+    "lic": "GPL-3.0",
+    "repo": "cjbassi/gotop",
+    "repo_url": "https://github.com/cjbassi/gotop",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/gotop.html"
+  },
+  {
+    "id": 412,
+    "name": "Atop",
+    "cat": "sys",
+    "desc": "高级系统性能监控",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "Atoptool/atop",
+    "repo_url": "https://github.com/Atoptool/atop",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/atop.html"
+  },
+  {
+    "id": 413,
+    "name": "VidCutter",
+    "cat": "media",
+    "desc": "开源视频剪辑与分割工具",
+    "lang": "CPP",
+    "lic": "GPL-3.0",
+    "repo": "ozmartian/vidcutter",
+    "repo_url": "https://github.com/ozmartian/vidcutter",
+    "official": "",
+    "tags": [
+      "媒体",
+      "播放",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/vidcutter.html"
+  },
+  {
+    "id": 414,
+    "name": "LosslessCut",
+    "cat": "media",
+    "desc": "无损视频剪辑工具",
+    "lang": "TypeScript",
+    "lic": "GPL-3.0",
+    "repo": "mifi/lossless-cut",
+    "repo_url": "https://github.com/mifi/lossless-cut",
+    "official": "",
+    "tags": [
+      "媒体",
+      "播放",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/losslesscut.html"
+  },
+  {
+    "id": 415,
+    "name": "Pitivi",
+    "cat": "media",
+    "desc": "GNOME 视频编辑器",
+    "lang": "Python",
+    "lic": "GPL-2.0",
+    "repo": "GNOME/pitivi",
+    "repo_url": "https://github.com/GNOME/pitivi",
+    "official": "",
+    "tags": [
+      "媒体",
+      "播放",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/pitivi.html"
+  },
+  {
+    "id": 416,
+    "name": "WaveSurfer",
+    "cat": "media",
+    "desc": "音频波形可视化库",
+    "lang": "JavaScript",
+    "lic": "BSD-3-Clause",
+    "repo": "katspaugh/wavesurfer.js",
+    "repo_url": "https://github.com/katspaugh/wavesurfer.js",
+    "official": "",
+    "tags": [
+      "媒体",
+      "播放",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/wavesurfer.html"
+  },
+  {
+    "id": 417,
+    "name": "Pure Data",
+    "cat": "media",
+    "desc": "可视化音频编程环境",
+    "lang": "C",
+    "lic": "BSD-3-Clause",
+    "repo": "pure-data/pure-data",
+    "repo_url": "https://github.com/pure-data/pure-data",
+    "official": "",
+    "tags": [
+      "媒体",
+      "播放",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/pure-data.html"
+  },
+  {
+    "id": 418,
+    "name": "Clementine",
+    "cat": "media",
+    "desc": "跨平台音乐播放器",
+    "lang": "CPP",
+    "lic": "GPL-2.0",
+    "repo": "clementine-player/Clementine",
+    "repo_url": "https://github.com/clementine-player/Clementine",
+    "official": "",
+    "tags": [
+      "媒体",
+      "播放",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/clementine.html"
+  },
+  {
+    "id": 419,
+    "name": "Quod Libet",
+    "cat": "media",
+    "desc": "音乐管理与播放工具",
+    "lang": "Python",
+    "lic": "GPL-2.0",
+    "repo": "quodlibet/quodlibet",
+    "repo_url": "https://github.com/quodlibet/quodlibet",
+    "official": "",
+    "tags": [
+      "媒体",
+      "播放",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/quod-libet.html"
+  },
+  {
+    "id": 420,
+    "name": "EasyTAG",
+    "cat": "media",
+    "desc": "音频标签编辑器",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "GNOME/easytag",
+    "repo_url": "https://github.com/GNOME/easytag",
+    "official": "",
+    "tags": [
+      "媒体",
+      "播放",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/easytag.html"
+  },
+  {
+    "id": 421,
+    "name": "Picard",
+    "cat": "media",
+    "desc": "音乐标签与元数据管理工具",
+    "lang": "Python",
+    "lic": "GPL-2.0",
+    "repo": "metabrainz/picard",
+    "repo_url": "https://github.com/metabrainz/picard",
+    "official": "",
+    "tags": [
+      "媒体",
+      "播放",
+      "开源"
+    ],
+    "page": "https://kaibang.net/tools/picard.html"
+  },
+  {
+    "id": 422,
+    "name": "Loupe",
+    "cat": "sys",
+    "desc": "GNOME 图像查看器",
+    "lang": "Rust",
+    "lic": "GPL-3.0",
+    "repo": "GNOME/loupe",
+    "repo_url": "https://github.com/GNOME/loupe",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/loupe.html"
+  },
+  {
+    "id": 423,
+    "name": "Eog",
+    "cat": "sys",
+    "desc": "GNOME 图像查看器",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "GNOME/eog",
+    "repo_url": "https://github.com/GNOME/eog",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/eog.html"
+  },
+  {
+    "id": 424,
+    "name": "GThumb",
+    "cat": "sys",
+    "desc": "图像查看与管理器",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "GNOME/gthumb",
+    "repo_url": "https://github.com/GNOME/gthumb",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/gthumb.html"
+  },
+  {
+    "id": 425,
+    "name": "Shotwell",
+    "cat": "sys",
+    "desc": "照片管理与导入工具",
+    "lang": "Vala",
+    "lic": "LGPL-2.1",
+    "repo": "GNOME/shotwell",
+    "repo_url": "https://github.com/GNOME/shotwell",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/shotwell.html"
+  },
+  {
+    "id": 426,
+    "name": "Darktable",
+    "cat": "sys",
+    "desc": "开源 RAW 照片处理",
+    "lang": "C",
+    "lic": "GPL-3.0",
+    "repo": "darktable-org/darktable",
+    "repo_url": "https://github.com/darktable-org/darktable",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/darktable.html"
+  },
+  {
+    "id": 427,
+    "name": "RawTherapee",
+    "cat": "sys",
+    "desc": "RAW 照片处理软件",
+    "lang": "CPP",
+    "lic": "GPL-3.0",
+    "repo": "RawTherapee/RawTherapee",
+    "repo_url": "https://github.com/RawTherapee/RawTherapee",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/rawtherapee.html"
+  },
+  {
+    "id": 428,
+    "name": "Digikam",
+    "cat": "sys",
+    "desc": "数字照片管理工具",
+    "lang": "CPP",
+    "lic": "GPL-2.0",
+    "repo": "KDE/digikam",
+    "repo_url": "https://github.com/KDE/digikam",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/digikam.html"
+  },
+  {
+    "id": 429,
+    "name": "KPhotoAlbum",
+    "cat": "sys",
+    "desc": "KDE 的照片管理工具",
+    "lang": "CPP",
+    "lic": "GPL-2.0",
+    "repo": "KDE/kphotoalbum",
+    "repo_url": "https://github.com/KDE/kphotoalbum",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/kphotoalbum.html"
+  },
+  {
+    "id": 430,
+    "name": "Photoprism",
+    "cat": "sys",
+    "desc": "自托管 AI 照片管理",
+    "lang": "Go",
+    "lic": "AGPL-3.0",
+    "repo": "photoprism/photoprism",
+    "repo_url": "https://github.com/photoprism/photoprism",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/photoprism.html"
+  },
+  {
+    "id": 431,
+    "name": "Immich",
+    "cat": "sys",
+    "desc": "自托管照片与视频备份",
+    "lang": "TypeScript",
+    "lic": "AGPL-3.0",
+    "repo": "immich-app/immich",
+    "repo_url": "https://github.com/immich-app/immich",
+    "official": "",
+    "tags": [
+      "系统",
+      "终端",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/immich.html"
+  },
+  {
+    "id": 432,
+    "name": "Zulip",
+    "cat": "prod",
+    "desc": "开源团队聊天与协作",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "zulip/zulip",
+    "repo_url": "https://github.com/zulip/zulip",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/zulip.html"
+  },
+  {
+    "id": 433,
+    "name": "Mattermost",
+    "cat": "prod",
+    "desc": "开源 Slack 替代团队消息",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "mattermost/mattermost",
+    "repo_url": "https://github.com/mattermost/mattermost",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/mattermost.html"
+  },
+  {
+    "id": 434,
+    "name": "Rocket.Chat",
+    "cat": "prod",
+    "desc": "开源 Slack 替代团队聊天",
+    "lang": "JavaScript",
+    "lic": "MIT",
+    "repo": "RocketChat/Rocket.Chat",
+    "repo_url": "https://github.com/RocketChat/Rocket.Chat",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/rocket-chat.html"
+  },
+  {
+    "id": 435,
+    "name": "Element",
+    "cat": "prod",
+    "desc": "Matrix 协议聊天客户端",
+    "lang": "TypeScript",
+    "lic": "Apache-2.0",
+    "repo": "element-hq/element-web",
+    "repo_url": "https://github.com/element-hq/element-web",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/element.html"
+  },
+  {
+    "id": 436,
+    "name": "Nextcloud Talk",
+    "cat": "prod",
+    "desc": "Nextcloud 视频会议",
+    "lang": "JavaScript",
+    "lic": "AGPL-3.0",
+    "repo": "nextcloud/spreed",
+    "repo_url": "https://github.com/nextcloud/spreed",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/nextcloud-talk.html"
+  },
+  {
+    "id": 437,
+    "name": "Jitsi Meet",
+    "cat": "prod",
+    "desc": "开源视频会议",
+    "lang": "JavaScript",
+    "lic": "Apache-2.0",
+    "repo": "jitsi/jitsi-meet",
+    "repo_url": "https://github.com/jitsi/jitsi-meet",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/jitsi-meet.html"
+  },
+  {
+    "id": 438,
+    "name": "BigBlueButton",
+    "cat": "prod",
+    "desc": "开源的在线虚拟教室",
+    "lang": "Java",
+    "lic": "LGPL-3.0",
+    "repo": "bigbluebutton/bigbluebutton",
+    "repo_url": "https://github.com/bigbluebutton/bigbluebutton",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/bigbluebutton.html"
+  },
+  {
+    "id": 439,
+    "name": "Moodle",
+    "cat": "prod",
+    "desc": "全球最常见的开源 LMS",
+    "lang": "PHP",
+    "lic": "GPL-3.0",
+    "repo": "moodle/moodle",
+    "repo_url": "https://github.com/moodle/moodle",
+    "official": "",
+    "tags": [
+      "效率",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/moodle.html"
+  },
+  {
+    "id": 440,
+    "name": "ClamAV",
+    "cat": "net",
+    "desc": "开源杀毒引擎",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "Cisco-Talos/clamav",
+    "repo_url": "https://github.com/Cisco-Talos/clamav",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/clamav.html"
+  },
+  {
+    "id": 441,
+    "name": "Yara",
+    "cat": "net",
+    "desc": "恶意样本识别与分类",
+    "lang": "C",
+    "lic": "BSD-3-Clause",
+    "repo": "VirusTotal/yara",
+    "repo_url": "https://github.com/VirusTotal/yara",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/yara.html"
+  },
+  {
+    "id": 442,
+    "name": "TheHarvester",
+    "cat": "net",
+    "desc": "邮箱与域名信息收集",
+    "lang": "Python",
+    "lic": "GPL-2.0",
+    "repo": "laramies/theHarvester",
+    "repo_url": "https://github.com/laramies/theHarvester",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/theharvester.html"
+  },
+  {
+    "id": 443,
+    "name": "BeEF",
+    "cat": "net",
+    "desc": "浏览器攻击框架",
+    "lang": "Ruby",
+    "lic": "GPL-2.0",
+    "repo": "beefproject/beef",
+    "repo_url": "https://github.com/beefproject/beef",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/beef.html"
+  },
+  {
+    "id": 444,
+    "name": "Kismet",
+    "cat": "net",
+    "desc": "无线网络的探测与入侵检测",
+    "lang": "CPP",
+    "lic": "GPL-2.0",
+    "repo": "kismetwireless/kismet",
+    "repo_url": "https://github.com/kismetwireless/kismet",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/kismet.html"
+  },
+  {
+    "id": 445,
+    "name": "Aircrack-ng",
+    "cat": "net",
+    "desc": "WiFi 安全审计工具",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "aircrack-ng/aircrack-ng",
+    "repo_url": "https://github.com/aircrack-ng/aircrack-ng",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/aircrack-ng.html"
+  },
+  {
+    "id": 446,
+    "name": "Hashcat",
+    "cat": "net",
+    "desc": "密码恢复工具",
+    "lang": "C",
+    "lic": "MIT",
+    "repo": "hashcat/hashcat",
+    "repo_url": "https://github.com/hashcat/hashcat",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/hashcat.html"
+  },
+  {
+    "id": 447,
+    "name": "John the Ripper",
+    "cat": "net",
+    "desc": "经典离线密码破解",
+    "lang": "C",
+    "lic": "GPL-2.0",
+    "repo": "openwall/john",
+    "repo_url": "https://github.com/openwall/john",
+    "official": "",
+    "tags": [
+      "网络",
+      "安全",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/john-the-ripper.html"
+  },
+  {
+    "id": 448,
+    "name": "Mermaid",
+    "cat": "dev",
+    "desc": "用文本写流程图、时序图、甘特图，Markdown 里直接嵌图。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "mermaid-js/mermaid",
+    "repo_url": "https://github.com/mermaid-js/mermaid",
+    "official": "",
+    "tags": [
+      "图表",
+      "Markdown",
+      "文档"
+    ],
+    "page": "https://kaibang.net/tools/mermaid.html"
+  },
+  {
+    "id": 449,
+    "name": "PlantUML",
+    "cat": "dev",
+    "desc": "老牌文本绘图工具，UML 全家桶和架构图都能画。",
+    "lang": "Java",
+    "lic": "MIT / GPL / LGPL",
+    "repo": "plantuml/plantuml",
+    "repo_url": "https://github.com/plantuml/plantuml",
+    "official": "",
+    "tags": [
+      "图表",
+      "UML",
+      "文档"
+    ],
+    "page": "https://kaibang.net/tools/plantuml.html"
+  },
+  {
+    "id": 450,
+    "name": "Graphviz",
+    "cat": "dev",
+    "desc": "图可视化的底层引擎，用 DOT 语言描述节点与边。",
+    "lang": "C",
+    "lic": "Graphviz",
+    "repo": "graphviz/graphviz",
+    "repo_url": "https://github.com/graphviz/graphviz",
+    "official": "",
+    "tags": [
+      "图表",
+      "CLI",
+      "依赖分析"
+    ],
+    "page": "https://kaibang.net/tools/graphviz.html"
+  },
+  {
+    "id": 451,
+    "name": "Apache ECharts",
+    "cat": "dev",
+    "desc": "中文生态最成熟的开源图表库，扛得住大数据量交互图表。",
+    "lang": "TypeScript",
+    "lic": "Apache-2.0",
+    "repo": "apache/echarts",
+    "repo_url": "https://github.com/apache/echarts",
+    "official": "",
+    "tags": [
+      "图表",
+      "前端",
+      "数据可视化"
+    ],
+    "page": "https://kaibang.net/tools/apache-echarts.html"
+  },
+  {
+    "id": 452,
+    "name": "Chart.js",
+    "cat": "dev",
+    "desc": "轻量 HTML5 Canvas 图表库，几行代码出常见图表。",
+    "lang": "JavaScript",
+    "lic": "MIT",
+    "repo": "chartjs/Chart.js",
+    "repo_url": "https://github.com/chartjs/Chart.js",
+    "official": "",
+    "tags": [
+      "图表",
+      "前端",
+      "轻量"
+    ],
+    "page": "https://kaibang.net/tools/chart-js.html"
+  },
+  {
+    "id": 453,
+    "name": "three.js",
+    "cat": "dev",
+    "desc": "网页 3D 的事实标准库，WebGL 之上的完整框架。",
+    "lang": "JavaScript",
+    "lic": "MIT",
+    "repo": "mrdoob/three.js",
+    "repo_url": "https://github.com/mrdoob/three.js",
+    "official": "",
+    "tags": [
+      "前端",
+      "3D",
+      "WebGL"
+    ],
+    "page": "https://kaibang.net/tools/three-js.html"
+  },
+  {
+    "id": 454,
+    "name": "Slidev",
+    "cat": "dev",
+    "desc": "给开发者做的幻灯片：Markdown 写稿，代码高亮一流。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "slidevjs/slidev",
+    "repo_url": "https://github.com/slidevjs/slidev",
+    "official": "",
+    "tags": [
+      "幻灯片",
+      "Markdown",
+      "前端"
+    ],
+    "page": "https://kaibang.net/tools/slidev.html"
+  },
+  {
+    "id": 455,
+    "name": "FastAPI",
+    "cat": "dev",
+    "desc": "Python 现代 Web 框架，类型注解顺带生成交互文档。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "fastapi/fastapi",
+    "repo_url": "https://github.com/fastapi/fastapi",
+    "official": "",
+    "tags": [
+      "后端",
+      "API",
+      "Python"
+    ],
+    "page": "https://kaibang.net/tools/fastapi.html"
+  },
+  {
+    "id": 456,
+    "name": "Prisma ORM",
+    "cat": "dev",
+    "desc": "TypeScript 的 ORM：schema 定义模型，类型全程贯通。",
+    "lang": "TypeScript",
+    "lic": "Apache-2.0",
+    "repo": "prisma/orm",
+    "repo_url": "https://github.com/prisma/orm",
+    "official": "",
+    "tags": [
+      "数据库",
+      "API",
+      "TypeScript"
+    ],
+    "page": "https://kaibang.net/tools/prisma-orm.html"
+  },
+  {
+    "id": 457,
+    "name": "Lucide",
+    "cat": "design",
+    "desc": "开源图标库，Feather 的社区后继，风格统一易改。",
+    "lang": "TypeScript",
+    "lic": "ISC",
+    "repo": "lucide-icons/lucide",
+    "repo_url": "https://github.com/lucide-icons/lucide",
+    "official": "",
+    "tags": [
+      "图标",
+      "设计资源",
+      "SVG"
+    ],
+    "page": "https://kaibang.net/tools/lucide.html"
+  },
+  {
+    "id": 458,
+    "name": "Tabler Icons",
+    "cat": "design",
+    "desc": "六千多枚 MIT 许可 SVG 图标，线性与实心两套。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "tabler/tabler-icons",
+    "repo_url": "https://github.com/tabler/tabler-icons",
+    "official": "",
+    "tags": [
+      "图标",
+      "设计资源",
+      "SVG"
+    ],
+    "page": "https://kaibang.net/tools/tabler-icons.html"
+  },
+  {
+    "id": 459,
+    "name": "SVGO",
+    "cat": "design",
+    "desc": "SVG 优化器：删冗余元数据、压缩路径指令。",
+    "lang": "JavaScript",
+    "lic": "MIT",
+    "repo": "svg/svgo",
+    "repo_url": "https://github.com/svg/svgo",
+    "official": "",
+    "tags": [
+      "SVG",
+      "优化",
+      "构建"
+    ],
+    "page": "https://kaibang.net/tools/svgo.html"
+  },
+  {
+    "id": 460,
+    "name": "ImageOptim",
+    "cat": "design",
+    "desc": "macOS 上的图片批量压缩工具，以无损为主。",
+    "lang": "Swift",
+    "lic": "GPL-2.0",
+    "repo": "ImageOptim/ImageOptim",
+    "repo_url": "https://github.com/ImageOptim/ImageOptim",
+    "official": "",
+    "tags": [
+      "图片",
+      "优化",
+      "macOS"
+    ],
+    "page": "https://kaibang.net/tools/imageoptim.html"
+  },
+  {
+    "id": 461,
+    "name": "Terraform",
+    "cat": "host",
+    "desc": "用配置文件描述云资源，基础设施也能版本管理。",
+    "lang": "Go",
+    "lic": "BUSL-1.1",
+    "repo": "hashicorp/terraform",
+    "repo_url": "https://github.com/hashicorp/terraform",
+    "official": "",
+    "tags": [
+      "部署",
+      "云",
+      "DevOps"
+    ],
+    "page": "https://kaibang.net/tools/terraform.html"
+  },
+  {
+    "id": 462,
+    "name": "k9s",
+    "cat": "host",
+    "desc": "Kubernetes 的终端界面，一个窗口看遍集群。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "derailed/k9s",
+    "repo_url": "https://github.com/derailed/k9s",
+    "official": "",
+    "tags": [
+      "Kubernetes",
+      "CLI",
+      "终端"
+    ],
+    "page": "https://kaibang.net/tools/k9s.html"
+  },
+  {
+    "id": 463,
+    "name": "Argo CD",
+    "cat": "host",
+    "desc": "Kubernetes 的 GitOps 持续部署工具。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "argoproj/argo-cd",
+    "repo_url": "https://github.com/argoproj/argo-cd",
+    "official": "",
+    "tags": [
+      "Kubernetes",
+      "DevOps",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/argo-cd.html"
+  },
+  {
+    "id": 464,
+    "name": "Dokku",
+    "cat": "host",
+    "desc": "一台服务器上的自建 Heroku，git push 即部署。",
+    "lang": "Shell",
+    "lic": "MIT",
+    "repo": "dokku/dokku",
+    "repo_url": "https://github.com/dokku/dokku",
+    "official": "",
+    "tags": [
+      "部署",
+      "服务器",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/dokku.html"
+  },
+  {
+    "id": 465,
+    "name": "Coolify",
+    "cat": "host",
+    "desc": "开源自建应用托管面板，替代 Heroku / Vercel。",
+    "lang": "PHP",
+    "lic": "Apache-2.0",
+    "repo": "coollabsio/coolify",
+    "repo_url": "https://github.com/coollabsio/coolify",
+    "official": "",
+    "tags": [
+      "部署",
+      "面板",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/coolify.html"
+  },
+  {
+    "id": 466,
+    "name": "Nginx Proxy Manager",
+    "cat": "host",
+    "desc": "带 Web 界面的 Nginx 反代管理器，配域名证书点几下。",
+    "lang": "JavaScript",
+    "lic": "MIT",
+    "repo": "NginxProxyManager/nginx-proxy-manager",
+    "repo_url": "https://github.com/NginxProxyManager/nginx-proxy-manager",
+    "official": "",
+    "tags": [
+      "服务器",
+      "HTTPS",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/nginx-proxy-manager.html"
+  },
+  {
+    "id": 467,
+    "name": "Halo",
+    "cat": "host",
+    "desc": "国产开源建站工具，博客与内容站都行。",
+    "lang": "Java",
+    "lic": "GPL-3.0",
+    "repo": "halo-dev/halo",
+    "repo_url": "https://github.com/halo-dev/halo",
+    "official": "",
+    "tags": [
+      "建站",
+      "博客",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/halo.html"
+  },
+  {
+    "id": 468,
+    "name": "PeerTube",
+    "cat": "host",
+    "desc": "P2P federated 视频平台，自己搭一个「不卡的 YouTube」",
+    "lang": "TypeScript",
+    "lic": "AGPL-3.0",
+    "repo": "chocobozzz/PeerTube",
+    "repo_url": "https://github.com/chocobozzz/PeerTube",
+    "official": "",
+    "tags": [
+      "视频",
+      "自托管",
+      "联邦"
+    ],
+    "page": "https://kaibang.net/tools/peertube.html"
+  },
+  {
+    "id": 469,
+    "name": "Owncast",
+    "cat": "host",
+    "desc": "单人自托管直播服务器，OBS 推流即可开播。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "owncast/owncast",
+    "repo_url": "https://github.com/owncast/owncast",
+    "official": "",
+    "tags": [
+      "直播",
+      "自托管",
+      "视频"
+    ],
+    "page": "https://kaibang.net/tools/owncast.html"
+  },
+  {
+    "id": 470,
+    "name": "Mealie",
+    "cat": "host",
+    "desc": "自托管食谱管理：抓网页食谱，购物清单和餐食计划",
+    "lang": "Python",
+    "lic": "AGPL-3.0",
+    "repo": "mealie-recipes/mealie",
+    "repo_url": "https://github.com/mealie-recipes/mealie",
+    "official": "",
+    "tags": [
+      "自托管",
+      "生活",
+      "家庭"
+    ],
+    "page": "https://kaibang.net/tools/mealie.html"
+  },
+  {
+    "id": 471,
+    "name": "Home Assistant",
+    "cat": "host",
+    "desc": "开源自建智能家居中枢，本地控制各种品牌设备。",
+    "lang": "Python",
+    "lic": "Apache-2.0",
+    "repo": "home-assistant/core",
+    "repo_url": "https://github.com/home-assistant/core",
+    "official": "",
+    "tags": [
+      "智能家居",
+      "自托管",
+      "NAS"
+    ],
+    "page": "https://kaibang.net/tools/home-assistant.html"
+  },
+  {
+    "id": 472,
+    "name": "Keycloak",
+    "cat": "host",
+    "desc": "企业级开源身份与访问管理，SSO 与单点登录。",
+    "lang": "Java",
+    "lic": "Apache-2.0",
+    "repo": "keycloak/keycloak",
+    "repo_url": "https://github.com/keycloak/keycloak",
+    "official": "",
+    "tags": [
+      "安全",
+      "自托管",
+      "身份"
+    ],
+    "page": "https://kaibang.net/tools/keycloak.html"
+  },
+  {
+    "id": 473,
+    "name": "Authentik",
+    "cat": "host",
+    "desc": "面向自托管的认证中心，SSO、MFA、代理认证。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "goauthentik/authentik",
+    "repo_url": "https://github.com/goauthentik/authentik",
+    "official": "",
+    "tags": [
+      "安全",
+      "自托管",
+      "身份"
+    ],
+    "page": "https://kaibang.net/tools/authentik.html"
+  },
+  {
+    "id": 474,
+    "name": "Synapse",
+    "cat": "host",
+    "desc": "Matrix 协议的官方主服务器实现，自建聊天服务器。",
+    "lang": "Python",
+    "lic": "AGPL-3.0",
+    "repo": "element-hq/synapse",
+    "repo_url": "https://github.com/element-hq/synapse",
+    "official": "",
+    "tags": [
+      "通讯",
+      "自托管",
+      "安全"
+    ],
+    "page": "https://kaibang.net/tools/synapse.html"
+  },
+  {
+    "id": 475,
+    "name": "PostHog",
+    "cat": "host",
+    "desc": "开源自建的产品分析：事件、漏斗、录屏、A/B 实验。",
+    "lang": "TypeScript",
+    "lic": "MIT",
+    "repo": "posthog/posthog",
+    "repo_url": "https://github.com/posthog/posthog",
+    "official": "",
+    "tags": [
+      "分析",
+      "自托管",
+      "DevOps"
+    ],
+    "page": "https://kaibang.net/tools/posthog.html"
+  },
+  {
+    "id": 476,
+    "name": "Memos",
+    "cat": "host",
+    "desc": "自托管的碎片笔记流，界面像轻版 Twitter。",
+    "lang": "Go",
+    "lic": "MIT",
+    "repo": "usememos/memos",
+    "repo_url": "https://github.com/usememos/memos",
+    "official": "",
+    "tags": [
+      "笔记",
+      "自托管",
+      "效率"
+    ],
+    "page": "https://kaibang.net/tools/memos.html"
+  },
+  {
+    "id": 477,
+    "name": "SumatraPDF",
+    "cat": "prod",
+    "desc": "Windows 上极轻量的 PDF / EPUB / 漫画阅读器。",
+    "lang": "C++",
+    "lic": "GPL-3.0",
+    "repo": "sumatrapdfreader/sumatrapdf",
+    "repo_url": "https://github.com/sumatrapdfreader/sumatrapdf",
+    "official": "",
+    "tags": [
+      "PDF",
+      "阅读",
+      "Windows"
+    ],
+    "page": "https://kaibang.net/tools/sumatrapdf.html"
+  },
+  {
+    "id": 478,
+    "name": "calibre",
+    "cat": "prod",
+    "desc": "电子书图书馆：管理、转换、传书到阅读器。",
+    "lang": "Python",
+    "lic": "GPL-3.0",
+    "repo": "kovidgoyal/calibre",
+    "repo_url": "https://github.com/kovidgoyal/calibre",
+    "official": "",
+    "tags": [
+      "电子书",
+      "阅读",
+      "图书管理"
+    ],
+    "page": "https://kaibang.net/tools/calibre.html"
+  },
+  {
+    "id": 479,
+    "name": "KOReader",
+    "cat": "prod",
+    "desc": "开源电子书阅读器固件，墨水屏上的瑞士军刀。",
+    "lang": "C++",
+    "lic": "AGPL-3.0",
+    "repo": "koreader/koreader",
+    "repo_url": "https://github.com/koreader/koreader",
+    "official": "",
+    "tags": [
+      "电子书",
+      "阅读",
+      "墨水屏"
+    ],
+    "page": "https://kaibang.net/tools/koreader.html"
+  },
+  {
+    "id": 480,
+    "name": "OpenProject",
+    "cat": "prod",
+    "desc": "开源自建的项目管理：任务、甘特、敏捷看板。",
+    "lang": "Ruby",
+    "lic": "GPL-3.0",
+    "repo": "opf/openproject",
+    "repo_url": "https://github.com/opf/openproject",
+    "official": "",
+    "tags": [
+      "项目管理",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/openproject.html"
+  },
+  {
+    "id": 481,
+    "name": "Twenty",
+    "cat": "prod",
+    "desc": "开源自建 CRM，界面和用法接近现代 SaaS。",
+    "lang": "TypeScript",
+    "lic": "AGPL-3.0",
+    "repo": "twentyhq/twenty",
+    "repo_url": "https://github.com/twentyhq/twenty",
+    "official": "",
+    "tags": [
+      "CRM",
+      "自托管",
+      "协作"
+    ],
+    "page": "https://kaibang.net/tools/twenty.html"
+  },
+  {
+    "id": 482,
+    "name": "Firefly III",
+    "cat": "prod",
+    "desc": "自托管的个人记账系统，规则化分类与报表。",
+    "lang": "PHP",
+    "lic": "AGPL-3.0",
+    "repo": "firefly-iii/firefly-iii",
+    "repo_url": "https://github.com/firefly-iii/firefly-iii",
+    "official": "",
+    "tags": [
+      "记账",
+      "自托管",
+      "效率"
+    ],
+    "page": "https://kaibang.net/tools/firefly-iii.html"
+  },
+  {
+    "id": 483,
+    "name": "Anki",
+    "cat": "prod",
+    "desc": "间隔重复记忆卡片，背单词与备考的老牌工具。",
+    "lang": "Rust",
+    "lic": "GPL-3.0",
+    "repo": "ankitects/anki",
+    "repo_url": "https://github.com/ankitects/anki",
+    "official": "",
+    "tags": [
+      "学习",
+      "记忆",
+      "笔记"
+    ],
+    "page": "https://kaibang.net/tools/anki.html"
+  },
+  {
+    "id": 484,
+    "name": "Trilium Notes",
+    "cat": "prod",
+    "desc": "层级式个人知识库，支持脚本与关系图谱。",
+    "lang": "TypeScript",
+    "lic": "AGPL-3.0",
+    "repo": "TriliumNext/Trilium",
+    "repo_url": "https://github.com/TriliumNext/Trilium",
+    "official": "",
+    "tags": [
+      "笔记",
+      "知识库",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/trilium-notes.html"
+  },
+  {
+    "id": 485,
+    "name": "yt-dlp",
+    "cat": "media",
+    "desc": "命令行音视频下载器，支持上千个站点。",
+    "lang": "Python",
+    "lic": "Unlicense",
+    "repo": "yt-dlp/yt-dlp",
+    "repo_url": "https://github.com/yt-dlp/yt-dlp",
+    "official": "",
+    "tags": [
+      "下载",
+      "CLI",
+      "视频"
+    ],
+    "page": "https://kaibang.net/tools/yt-dlp.html"
+  },
+  {
+    "id": 486,
+    "name": "Streamlink",
+    "cat": "media",
+    "desc": "把直播流转给播放器观看，也能存成文件。",
+    "lang": "Python",
+    "lic": "BSD-2-Clause",
+    "repo": "streamlink/streamlink",
+    "repo_url": "https://github.com/streamlink/streamlink",
+    "official": "",
+    "tags": [
+      "直播",
+      "视频",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/streamlink.html"
+  },
+  {
+    "id": 487,
+    "name": "Olive",
+    "cat": "media",
+    "desc": "开源非线性视频编辑器，目标是做达芬奇之外的选择。",
+    "lang": "C++",
+    "lic": "GPL-3.0",
+    "repo": "olive-editor/olive",
+    "repo_url": "https://github.com/olive-editor/olive",
+    "official": "",
+    "tags": [
+      "视频剪辑",
+      "开源替代",
+      "创作"
+    ],
+    "page": "https://kaibang.net/tools/olive.html"
+  },
+  {
+    "id": 488,
+    "name": "Strawberry",
+    "cat": "media",
+    "desc": "本地音乐库播放器，Clementine 的延续分支。",
+    "lang": "C++",
+    "lic": "GPL-3.0",
+    "repo": "strawberrymusicplayer/strawberry",
+    "repo_url": "https://github.com/strawberrymusicplayer/strawberry",
+    "official": "",
+    "tags": [
+      "音乐",
+      "播放器",
+      "本地库"
+    ],
+    "page": "https://kaibang.net/tools/strawberry.html"
+  },
+  {
+    "id": 489,
+    "name": "whisper.cpp",
+    "cat": "ai",
+    "desc": "用 C/C++ 跑 Whisper 语音转文字，本地 CPU 也能实时。",
+    "lang": "C++",
+    "lic": "MIT",
+    "repo": "ggml-org/whisper.cpp",
+    "repo_url": "https://github.com/ggml-org/whisper.cpp",
+    "official": "",
+    "tags": [
+      "语音",
+      "本地模型",
+      "CLI"
+    ],
+    "page": "https://kaibang.net/tools/whisper-cpp.html"
+  },
+  {
+    "id": 490,
+    "name": "LlamaIndex",
+    "cat": "ai",
+    "desc": "把自有文档接给大模型的框架：索引、检索、RAG。",
+    "lang": "Python",
+    "lic": "MIT",
+    "repo": "run-llama/llama_index",
+    "repo_url": "https://github.com/run-llama/llama_index",
+    "official": "",
+    "tags": [
+      "AI",
+      "RAG",
+      "Python"
+    ],
+    "page": "https://kaibang.net/tools/llamaindex.html"
+  },
+  {
+    "id": 491,
+    "name": "Open WebUI",
+    "cat": "ai",
+    "desc": "自建的大模型对话界面，接 Ollama 与各家 API。",
+    "lang": "Python",
+    "lic": "Open WebUI License",
+    "repo": "open-webui/open-webui",
+    "repo_url": "https://github.com/open-webui/open-webui",
+    "official": "",
+    "tags": [
+      "AI",
+      "自托管",
+      "本地模型"
+    ],
+    "page": "https://kaibang.net/tools/open-webui.html"
+  },
+  {
+    "id": 492,
+    "name": "LobeHub",
+    "cat": "ai",
+    "desc": "开源的 AI 对话与智能体工作台，原名 Lobe Chat。",
+    "lang": "TypeScript",
+    "lic": "Apache-2.0",
+    "repo": "lobehub/lobehub",
+    "repo_url": "https://github.com/lobehub/lobehub",
+    "official": "",
+    "tags": [
+      "AI",
+      "客户端",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/lobehub.html"
+  },
+  {
+    "id": 493,
+    "name": "NetBird",
+    "cat": "net",
+    "desc": "开源零配置组网，把分散设备拼成一个加密内网。",
+    "lang": "Go",
+    "lic": "BSD-3-Clause",
+    "repo": "netbirdio/netbird",
+    "repo_url": "https://github.com/netbirdio/netbird",
+    "official": "",
+    "tags": [
+      "内网",
+      "VPN",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/netbird.html"
+  },
+  {
+    "id": 494,
+    "name": "Xray-core",
+    "cat": "net",
+    "desc": "代理内核，支持 VLESS / Reality / Trojan 等协议。",
+    "lang": "Go",
+    "lic": "MPL-2.0",
+    "repo": "XTLS/Xray-core",
+    "repo_url": "https://github.com/XTLS/Xray-core",
+    "official": "",
+    "tags": [
+      "网络",
+      "代理",
+      "安全"
+    ],
+    "page": "https://kaibang.net/tools/xray-core.html"
+  },
+  {
+    "id": 495,
+    "name": "qBittorrent",
+    "cat": "net",
+    "desc": "无广告的开源 BT 客户端，功能与界面平衡得好。",
+    "lang": "C++",
+    "lic": "GPL-2.0",
+    "repo": "qbittorrent/qBittorrent",
+    "repo_url": "https://github.com/qbittorrent/qBittorrent",
+    "official": "",
+    "tags": [
+      "下载",
+      "BT",
+      "跨平台"
+    ],
+    "page": "https://kaibang.net/tools/qbittorrent.html"
+  },
+  {
+    "id": 496,
+    "name": "RustDesk",
+    "cat": "net",
+    "desc": "开源自建远程桌面，替代 ToDesk / 向日葵 / TeamViewer。",
+    "lang": "Rust",
+    "lic": "AGPL-3.0",
+    "repo": "rustdesk/rustdesk",
+    "repo_url": "https://github.com/rustdesk/rustdesk",
+    "official": "",
+    "tags": [
+      "远程桌面",
+      "自托管",
+      "安全"
+    ],
+    "page": "https://kaibang.net/tools/rustdesk.html"
+  },
+  {
+    "id": 497,
+    "name": "Zellij",
+    "cat": "sys",
+    "desc": "现代终端工作区：布局、面板、插件都是默认配好的",
+    "lang": "Rust",
+    "lic": "MIT",
+    "repo": "zellij-org/zellij",
+    "repo_url": "https://github.com/zellij-org/zellij",
+    "official": "",
+    "tags": [
+      "终端",
+      "CLI",
+      "Rust"
+    ],
+    "page": "https://kaibang.net/tools/zellij.html"
+  },
+  {
+    "id": 498,
+    "name": "Netdata",
+    "cat": "sys",
+    "desc": "秒级精度的服务器监控代理，装完立刻出图表。",
+    "lang": "C",
+    "lic": "GPL-3.0",
+    "repo": "netdata/netdata",
+    "repo_url": "https://github.com/netdata/netdata",
+    "official": "",
+    "tags": [
+      "监控",
+      "服务器",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/netdata.html"
+  },
+  {
+    "id": 499,
+    "name": "VictoriaMetrics",
+    "cat": "sys",
+    "desc": "高效的时序数据库，Prometheus 的常见替代后端。",
+    "lang": "Go",
+    "lic": "Apache-2.0",
+    "repo": "VictoriaMetrics/VictoriaMetrics",
+    "repo_url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
+    "official": "",
+    "tags": [
+      "监控",
+      "数据库",
+      "自托管"
+    ],
+    "page": "https://kaibang.net/tools/victoriametrics.html"
+  },
+  {
+    "id": 500,
+    "name": "Duplicati",
+    "cat": "sys",
+    "desc": "增量加密备份到网盘与对象存储，客户端就能还原。",
+    "lang": "C#",
+    "lic": "GPL-2.0",
+    "repo": "duplicati/duplicati",
+    "repo_url": "https://github.com/duplicati/duplicati",
+    "official": "",
+    "tags": [
+      "备份",
+      "加密",
+      "存储"
+    ],
+    "page": "https://kaibang.net/tools/duplicati.html"
+  }
+]

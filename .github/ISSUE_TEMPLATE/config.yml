@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 主站 kaibang.net
+    url: https://kaibang.net/
+    about: 站点本身的体验问题请到主站仓库开 issue（数据以主站为唯一事实源）

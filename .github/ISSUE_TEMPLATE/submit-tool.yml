@@ -1,0 +1,60 @@
+name: 投稿工具 Submit a tool
+description: 想把一个开源工具收进目录？填这个 60 秒表单
+title: "[投稿] "
+labels: ["submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 工具名
+      placeholder: 例如：Ueli
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub 仓库地址（或官网）
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: cat
+    attributes:
+      label: 分类
+      options:
+        - dev（开发工具）
+        - ai（AI 与数据）
+        - design（设计与创意）
+        - sys（系统工具）
+        - prod（效率与办公）
+        - net（网络与安全）
+        - media（媒体与娱乐）
+        - host（自托管/NAS）
+    validations:
+      required: true
+  - type: input
+    id: desc
+    attributes:
+      label: 一句话描述（中文）
+      placeholder: 它解决什么场景的什么问题
+      maxlength: 80
+    validations:
+      required: true
+  - type: input
+    id: lic
+    attributes:
+      label: 许可证
+      placeholder: MIT / GPL-3.0 / Apache-2.0 …
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么值得收录（可选）
+      placeholder: 对比同类工具强在哪、你实际用它做了什么
+  - type: markdown
+    attributes:
+      value: |
+        ---
+        收录标准见 README：开源优先 / 近 12 个月活跃 / 真有用 / 一句话讲得清。
+        被拒也会给理由，不搞已读不回。
